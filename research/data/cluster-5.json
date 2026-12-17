@@ -1,0 +1,1676 @@
+[
+  {
+    "id": "ipard-iii-rural-grants",
+    "cluster": 5,
+    "chapters": [
+      11,
+      22
+    ],
+    "areas": [
+      "agriculture-food",
+      "business",
+      "finance"
+    ],
+    "who": [
+      "farmers",
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Grantet IPARD III për fermat, përpunuesit dhe bizneset rurale",
+    "title_en": "IPARD III grants for farms, processors and rural businesses",
+    "summary_sq": "Programi IPARD III i BE-së (2021–2027) u akreditua me kusht më 9 dhjetor 2026, pas bllokimit që nisi në korrik 2023 për shkak të parregullsive në IPARD II. Paketa e njoftuar nga qeveria është 102,5 milionë euro (82 milionë nga BE). AZHBR ka njoftuar thirrjen 01/2026 për masat 1, 3 dhe 7, por Komisioni thotë se thirrjet hapen vetëm kur Shqipëria të plotësojë kushtet e mbetura.",
+    "summary_en": "The EU's IPARD III programme (2021–2027) received conditional accreditation on 9 December 2026, after a freeze that started in July 2023 over IPARD II irregularities. The government announced a EUR 102.5 m package (EUR 82 m from the EU). AZHBR announced call 01/2026 for Measures 1, 3 and 7, but the Commission says calls can open only once Albania meets the remaining conditions.",
+    "enables_sq": [
+      "Fermerët do të mund të aplikojnë për grante që bashkëfinancojnë investime në fermë, përfshirë makineri (Masa 1).",
+      "Përpunuesit do të mund të aplikojnë për investime në përpunimin dhe tregtimin e produkteve bujqësore dhe të peshkut (Masa 3).",
+      "Fermat dhe bizneset rurale do të mund të marrin mbështetje për veprimtari të reja jashtë bujqësisë, si agroturizmi (Masa 7). Energjia e rinovueshme përjashtohet në këtë thirrje.",
+      "Afati për aplikim do të jetë të paktën 45 ditë nga botimi i thirrjes, me këshillim falas në qendrat rajonale të AZHBR."
+    ],
+    "enables_en": [
+      "Farmers will be able to apply for grants that co-finance on-farm investments, including machinery (Measure 1).",
+      "Processors will be able to apply for investment in processing and marketing of agricultural and fishery products (Measure 3).",
+      "Farms and rural businesses will be able to get support for diversification such as agritourism (Measure 7). Renewable energy is excluded from this call.",
+      "The application window will be at least 45 days from the call's publication, with free advice at AZHBR regional centres."
+    ],
+    "law": {
+      "name_sq": "Programi IPARD III 2021–2027, Marrëveshja Sektoriale dhe Marrëveshja e Financimit IPARD III",
+      "number": null,
+      "adopted": "2026-12-09",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2021/1529 (IPA III); IPARD III Programme for Albania"
+    },
+    "status": "adopted",
+    "status_note": "Conditional accreditation 9 Dec 2026; Financing Agreement reported for signature on 16 Dec 2026. The Commission says no call can open until the remaining conditions are met. Farmers are expected to benefit in 2027.",
+    "sources": [
+      {
+        "title": "OCNAL – Albania's IPARD III funding: government announces breakthrough, but Brussels says farmers still cannot apply (10.12.2026)",
+        "url": "https://www.ocnal.com/2026/12/albanias-ipard-iii-funding-government.html",
+        "kind": "media"
+      },
+      {
+        "title": "Hashtag.al – Zhbllokohet IPARD III, marrëveshja nënshkruhet më 16 dhjetor (11.12.2026)",
+        "url": "https://www.hashtag.al/index.php/2026/12/11/zhbllokohet-ipard-iii-salla-marreveshja-me-be-ne-nenshkruhet-me-16-dhjetor-fermeret-perfitojne-ne-2027/",
+        "kind": "media"
+      },
+      {
+        "title": "Pacensure – Në dhjetor thirrje e re nga IPARD III (thirrja 01/2026, 24.11.2026)",
+        "url": "https://www.pacensure.com/ne-dhjetor-thirrje-e-re-nga-ipard-iii-per-fermat-bujqesore-perpunuesit-dhe-bizneset-rurale/",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Council – EU common position, Accession Conference with Albania, Cluster 5 (AD 27/25, 12 Nov 2025)",
+        "url": "https://data.consilium.europa.eu/doc/document/AD-27-2025-INIT/en/pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Tirana Times – EU keeps IPARD III frozen (30.07.2025)",
+        "url": "https://www.tiranatimes.com/brussels-keeps-ipard-iii-frozen-over-corruption-and-abuse/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The EU allocation figure differs by source: EUR 112 m indicative, EUR 94 m in the 2026 Report, EUR 82 m per the government in Dec 2026. The call text, grant rates and budget per measure were not published at the time of research. The AZHBR website could not be reached (certificate error). Hashtag.al returned 403, so it is cited from search metadata."
+  },
+  {
+    "id": "national-support-scheme-2026",
+    "cluster": 5,
+    "chapters": [
+      11
+    ],
+    "areas": [
+      "agriculture-food",
+      "finance"
+    ],
+    "who": [
+      "farmers"
+    ],
+    "title_sq": "Skema Kombëtare e Mbështetjes 2026: subvencione për fermerët e regjistruar",
+    "title_en": "2026 National Support Scheme: subsidies for registered farmers",
+    "summary_sq": "Qeveria hapi skemën kombëtare të mbështetjes për bujqësinë dhe blegtorinë për vitin 2026, me rreth 5,2 miliardë lekë dhe 12 masa (9 pagesa direkte dhe 3 investime). Aplikimi nisi më 25 maj 2026. Kushtet ishin NIPT aktiv, regjistrimi në regjistrin elektronik të fermave, bagëti të matrikulluara dhe sigurime shoqërore të paguara.",
+    "summary_en": "The government opened the 2026 national support scheme for farming and livestock, worth about ALL 5.2 billion with 12 measures (9 direct payments and 3 investment measures). Applications opened on 25 May 2026. To qualify, farmers needed an active tax number (NIPT), registration in the electronic farm register, registered (ear-tagged) animals and paid-up social insurance.",
+    "enables_sq": [
+      "Fermerët me NIPT, të regjistruar në regjistrin e fermave, mund të aplikojnë online për pagesa direkte dhe grante investimi.",
+      "Në vitin 2026 blegtorët kualifikohen me gjysmën e numrit të krerëve që kërkohej më parë, dhe pagesa për krerë dyfishohet.",
+      "Fermerët që lëshojnë ose marrin vetëfaturë mund të marrin 10% të vlerës së faturës."
+    ],
+    "enables_en": [
+      "Farmers with a NIPT who are in the farm register can apply online for direct payments and investment grants.",
+      "In 2026 livestock keepers qualify with half the herd size required before, and the per-head payment is doubled.",
+      "Farmers who issue or receive self-invoices can get 10% of the invoice value back."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 9817/2007 \"Për bujqësinë dhe zhvillimin rural\", i ndryshuar, dhe VKM për Skemën Kombëtare të Mbështetjes 2026",
+      "number": "9817/2007",
+      "adopted": "2007",
+      "in_force": "2026-05-25",
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Annual scheme: the 2026 call closed (extra documents deadline 11 Sep 2026). A 2027 scheme is expected but was not found.",
+    "sources": [
+      {
+        "title": "RTSH – Skema kombëtare 2026: matrikullimi i bagëtive, kusht kryesor",
+        "url": "https://rtsh.al/skema-kombetare-2026-matrikullimi-i-bagetive-kusht-kryesor-per-perfitimin-e-mbeshtetjes/",
+        "kind": "media"
+      },
+      {
+        "title": "Javanews – Skema kombëtare 2026: nisin aplikimet, afatet dhe kriteret",
+        "url": "https://javanews.al/skema-kombetare-per-vitin-2026-nis-aplikimi-per-subvencionimin-e-fermereve-afatet-dhe-kriteret/",
+        "kind": "media"
+      },
+      {
+        "title": "Bulevard – Afati shtyhet deri më 11 shtator (31.08.2026)",
+        "url": "https://www.bulevardnews.com/2026/08/31/skemat-ne-bujqesi-shtyhet-deri-me-11-shtator-afati-per-fermeret-per-plotesim-dokumentacioni/",
+        "kind": "media"
+      },
+      {
+        "title": "Monitor – Ministri Salla: IPARD III brenda 6 muajve, masa të reja me Skemën Kombëtare (18.02.2026)",
+        "url": "https://monitor.al/ministri-salla-ipard-iii-do-hapet-brenda-6-muajve-masa-te-reja-edhe-me-skemen-kombetare/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The DCM number for the 2026 scheme was not found. This is a national scheme, not an EU-alignment law as such, but it applies the farm-register and animal-registration rules that the EU acquis needs."
+  },
+  {
+    "id": "agricultural-warehouse-receipts",
+    "cluster": 5,
+    "chapters": [
+      11
+    ],
+    "areas": [
+      "agriculture-food",
+      "finance",
+      "business"
+    ],
+    "who": [
+      "farmers",
+      "businesses"
+    ],
+    "title_sq": "Dëftesat tregtare: fermerët marrin kredi me prodhimin si kolateral",
+    "title_en": "Agricultural receipts: farmers can borrow against their harvest",
+    "summary_sq": "Ligji krijon dëftesën tregtare për produktet bujqësore, si për prodhimin e ardhshëm ashtu edhe për atë në magazinë. Dëftesa regjistrohet në një regjistër elektronik dhe përdoret si kolateral për kredi. Kuvendi e miratoi në korrik 2026.",
+    "summary_en": "The law creates agricultural receipts for both future and stored produce. The receipt is recorded in an electronic register and can be used as collateral for a loan. Parliament adopted it in July 2026.",
+    "enables_sq": [
+      "Fermerët mund të marrin hua duke vënë peng të korrat e ardhshme ose prodhimin në magazinë, pa pasur nevojë për shtëpi ose tokë si kolateral.",
+      "Dëftesa elektronike, me vulë digjitale, vlen si titull ekzekutiv: huadhënësi e ekzekuton përmes përmbaruesit, pa gjyq.",
+      "Interesi i huadhënësve jobankarë nuk mund të kalojë normën mesatare efektive mujore të kredive bankare të publikuar nga Banka e Shqipërisë.",
+      "Nëse të korrat dështojnë, pengu kalon te korrja e sezonit tjetër nga e njëjta tokë, derisa borxhi të shlyhet."
+    ],
+    "enables_en": [
+      "Farmers can borrow by pledging a future harvest or stored produce, without needing a house or land as collateral.",
+      "The digitally sealed receipt is an enforceable title: the lender can enforce it through a bailiff without going to court.",
+      "Interest charged by non-bank lenders cannot exceed the Bank of Albania's published average effective monthly bank-loan rate.",
+      "If the crop fails, the pledge passes to the next season's harvest from the same land until the debt is repaid."
+    ],
+    "law": {
+      "name_sq": "Ligji \"Për dëftesat tregtare mbi produktet bujqësore\"",
+      "number": "65/2026",
+      "adopted": "2026-07-15",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "adopted",
+    "status_note": "The e-Albania service and electronic register must be working within one year of entry into force; standard receipt formats by DCM within 6 months.",
+    "sources": [
+      {
+        "title": "RTSH – Qeveria çon në Kuvend projektligjin për dëftesat tregtare",
+        "url": "https://rtsh.al/qeveria-con-ne-kuvend-projektligjin-per-deftesat-tregtare-fermeret-mund-te-perdorin-prodhimet-si-kolateral-per-financime-dhe-kredi-te-shpejta/",
+        "kind": "media"
+      },
+      {
+        "title": "Top Channel – Dëftesë tregtare për fermerët, debate në komision (07.07.2026)",
+        "url": "https://top-channel.tv/2026/07/07/deftese-tregtare-per-fermeret-mund-te-perdorin-prodhimin-si-kolateral-per-te-marre-kredi-debate-ne-komision/",
+        "kind": "media"
+      },
+      {
+        "title": "Top Channel – Kuvendi miraton projektligjet për bujqësinë (16.07.2026)",
+        "url": "https://top-channel.tv/2026/07/16/kuvendi-miraton-projektligjet-per-bujqesine-brace-voton-kunder-opozita-bojkoton-seancen/",
+        "kind": "media"
+      },
+      {
+        "title": "Polikum – Kuvendi: akte për bujqësinë (faqja 1)",
+        "url": "https://polikum.al/legjislacioni/projektligje/bujqesi-dhe-zhvillim-rural",
+        "kind": "ngo"
+      },
+      {
+        "title": "Monitor – Dy ligje që nuk zgjidhin problemet reale të bujqësisë (critique)",
+        "url": "https://monitor.al/dy-ligje-qe-nuk-zgjidhin-problemet-reale-te-bujqesise-shqiptare/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The vote (71 for) is confirmed by Top Channel. The number 65/2026 comes from a single secondary source; the Official Gazette text was not reached. Critics say it will have little uptake without standard warehouses, futures markets or crop insurance. It is not presented as EU alignment."
+  },
+  {
+    "id": "agricultural-census-law",
+    "cluster": 5,
+    "chapters": [
+      11
+    ],
+    "areas": [
+      "agriculture-food",
+      "public-admin"
+    ],
+    "who": [
+      "farmers",
+      "public-sector"
+    ],
+    "title_sq": "Ligji për censin e bujqësisë",
+    "title_en": "Agricultural census law",
+    "summary_sq": "Ligji organizon censin e ri të bujqësisë për të gjitha njësitë ekonomike bujqësore, me të dhëna për tokën, bagëtinë dhe fuqinë punëtore. Këto të dhëna janë baza për regjistrin e fermave dhe për skemat e ardhshme të mbështetjes, si në BE.",
+    "summary_en": "The law organises a new agricultural census of all farm holdings, collecting data on land, livestock and labour. The data is the basis for the farm register and for future EU-style support schemes.",
+    "enables_sq": [
+      "Shteti do të ketë të dhëna të sakta për fermat, me të cilat mund të hartohen skema mbështetjeje dhe pagesa sipas modelit të BE-së.",
+      "Fermerët do të numërohen dhe do të hyjnë në statistikat zyrtare që përdoren për të shpërndarë fondet."
+    ],
+    "enables_en": [
+      "The state will have reliable farm data to design support schemes and EU-style payments.",
+      "Farmers will be counted in the official statistics used to target funding."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 66/2026 \"Për censin e bujqësisë\"",
+      "number": "66/2026",
+      "adopted": "2026-07-15",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "adopted",
+    "status_note": null,
+    "sources": [
+      {
+        "title": "Polikum – Kuvendi: akte për bujqësinë (faqja 1)",
+        "url": "https://polikum.al/legjislacioni/projektligje/bujqesi-dhe-zhvillim-rural",
+        "kind": "ngo"
+      },
+      {
+        "title": "Top Channel – Kuvendi miraton projektligjet për bujqësinë (16.07.2026)",
+        "url": "https://top-channel.tv/2026/07/16/kuvendi-miraton-projektligjet-per-bujqesine-brace-voton-kunder-opozita-bojkoton-seancen/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The census date and EU act (likely Regulation (EU) 2018/1091 on integrated farm statistics) were not confirmed. Its value for users is indirect."
+  },
+  {
+    "id": "agricultural-land-agrivoltaics-hydroponics",
+    "cluster": 5,
+    "chapters": [
+      11
+    ],
+    "areas": [
+      "agriculture-food",
+      "energy",
+      "property"
+    ],
+    "who": [
+      "farmers",
+      "investors",
+      "businesses"
+    ],
+    "title_sq": "Toka bujqësore: lejohen hidroponia, akuaponia, agrovoltaiku dhe energjia e erës",
+    "title_en": "Farmland: hydroponics, aquaponics, agrivoltaics and wind now allowed",
+    "summary_sq": "Ndryshimet në ligjin për mbrojtjen e tokës bujqësore përcaktojnë hidroponinë, aeroponinë dhe akuaponinë dhe lejojnë ndërtimin e infrastrukturës mbështetëse për to dhe për akuakulturën në tokë bujqësore. Ato rregullojnë gjithashtu panelet diellore mbi kultura bujqësore dhe parqet e erës në tokë me bonitet deri në klasën 8, me tarifë që shkon për bujqësinë.",
+    "summary_en": "Amendments to the agricultural-land protection law define hydroponics, aeroponics and aquaponics, and allow support infrastructure for them and for aquaculture on farmland. They also regulate solar panels combined with crops (agrivoltaics) and wind parks on land up to quality class 8, with a fee paid into the agriculture budget.",
+    "enables_sq": [
+      "Fermerët mund të ngrenë infrastrukturë për kultivim hidroponik, aeroponik ose akuaponik në tokë bujqësore.",
+      "Investitorët mund të kombinojnë panelet diellore me kultivimin, ose të ngrenë parqe ere, në tokë bujqësore deri në klasën 8, kur Këshilli i Ministrave të miratojë kriteret.",
+      "Tarifa që paguajnë operatorët e energjisë shkon në programin për bujqësinë dhe zhvillimin rural."
+    ],
+    "enables_en": [
+      "Farmers can build infrastructure for hydroponic, aeroponic or aquaponic growing on farmland.",
+      "Investors can combine solar panels with crops, or install wind parks, on farmland up to class 8 once the Council of Ministers sets the criteria.",
+      "The fee paid by energy operators goes to the agriculture and rural development programme."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 69/2026 \"Për disa ndryshime dhe shtesa në ligjin nr. 9244, datë 17.6.2004, 'Për mbrojtjen e tokës bujqësore'\"",
+      "number": "69/2026",
+      "adopted": "2026-07-15",
+      "in_force": "2026-08",
+      "gazette": "Fletorja Zyrtare nr. 167/2026",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Decree no. 438 of 29 Jul 2026; in force 15 days after publication. The DCM on agrivoltaic and wind criteria and the fee is due within 6 months (about Feb 2027).",
+    "sources": [
+      {
+        "title": "RTSH – Ndryshon ligji \"Për tokën bujqësore\": agrovoltaiku dhe energjia eolike",
+        "url": "https://rtsh.al/ndryshon-ligji-per-token-bujqesore-kuvendi-hap-rrugen-per-teknologjite-e-reja-kombinimi-i-paneleve-diellore-me-kultivimin-bujqesor-dhe-energjine-eolike/",
+        "kind": "media"
+      },
+      {
+        "title": "Top Channel – Kuvendi miraton projektligjet për bujqësinë (16.07.2026)",
+        "url": "https://top-channel.tv/2026/07/16/kuvendi-miraton-projektligjet-per-bujqesine-brace-voton-kunder-opozita-bojkoton-seancen/",
+        "kind": "media"
+      },
+      {
+        "title": "Rruga Press – Kuvendi miraton ligjin për parqet eolike në tokat bujqësore (critique)",
+        "url": "https://rrugapress.al/kuvendi-i-shqiperise-injoron-shqetesimet-miraton-ligjin-per-parqet-eolike-ne-tokat-bujqesore/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The adoption date is taken from the 15–16 July 2026 session. This is national policy, not EU alignment. It is contested: some MPs and media warn it could take good farmland out of food production."
+  },
+  {
+    "id": "organic-production-law-2024",
+    "cluster": 5,
+    "chapters": [
+      11
+    ],
+    "areas": [
+      "agriculture-food",
+      "consumer"
+    ],
+    "who": [
+      "farmers",
+      "businesses",
+      "consumers"
+    ],
+    "title_sq": "Ligji i ri për prodhimin organik (biologjik), sipas rregullave të BE-së",
+    "title_en": "New organic production law in line with EU rules",
+    "summary_sq": "Ligji nr. 104/2024 zëvendëson ligjin e vitit 2016 dhe vendos rregullat për prodhimin organik, certifikimin, përdorimin e termit \"organik\" në etiketa dhe kontrollet zyrtare. Ai është kryesisht në linjë me Rregulloren (BE) 2018/848.",
+    "summary_en": "Law 104/2024 replaces the 2016 law and sets rules for organic production, certification, use of the word \"organic\" on labels, and official controls. It is largely aligned with Regulation (EU) 2018/848.",
+    "enables_sq": [
+      "Fermerët dhe përpunuesit mund të certifikojnë produktet si organike sipas rregullave që janë kryesisht të njëjta me ato të BE-së.",
+      "Prodhuesit e certifikuar mund ta etiketojnë dhe reklamojnë produktin si organik. Përdorimi i këtij termi pa certifikim ndalohet.",
+      "Logoja organike e BE-së mbulohet edhe për produktet e importuara që i plotësojnë kërkesat."
+    ],
+    "enables_en": [
+      "Farmers and processors can certify products as organic under rules largely identical to the EU's.",
+      "Certified producers can label and advertise products as organic; using the term without certification is banned.",
+      "The law covers use of the EU organic logo, including on compliant imported products."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 104/2024 \"Për prodhimin organik, etiketimin e produkteve organike dhe kontrollin e tyre\"",
+      "number": "104/2024",
+      "adopted": "2024-09-19",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2018/848 (organic production and labelling)"
+    },
+    "status": "in_force",
+    "status_note": "Implementing legislation was still pending in the 2026 Report.",
+    "sources": [
+      {
+        "title": "European Commission – Screening report Albania, Cluster 5 (2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/26848dd9-ef1b-4711-9093-9b8e4f29972c_en?filename=20250310_CL+5_AL_V1_clean_after_ISC_FOR_AL.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Inspektorati i Përgjithshëm – njoftim (cites Law 104/2024)",
+        "url": "https://ip.gov.al/njoftim-per-shpallje-vende-vakante-216/",
+        "kind": "official"
+      },
+      {
+        "title": "Kryeministria – Projektligje të miratuara, 1 gusht 2024",
+        "url": "https://www.kryeministria.al/newsroom/projektligje-te-miratuara-ne-mbledhjen-e-keshillit-te-ministrave-date-1-gusht-2024/",
+        "kind": "official"
+      },
+      {
+        "title": "Konsultimi publik – Projektligji për prodhimin biologjik (691)",
+        "url": "https://konsultimipublik.gov.al/Konsultime/Detaje/691",
+        "kind": "official"
+      }
+    ],
+    "confidence": "high",
+    "notes": "The screening report gives 19 Sep 2024 as the adoption date; the 2025 Report says October 2024, which is likely the publication month. The entry-into-force date was not confirmed."
+  },
+  {
+    "id": "wine-law-86-2022",
+    "cluster": 5,
+    "chapters": [
+      11
+    ],
+    "areas": [
+      "agriculture-food",
+      "business"
+    ],
+    "who": [
+      "farmers",
+      "businesses",
+      "consumers"
+    ],
+    "title_sq": "Ligji për vreshtarinë dhe verën: regjistri i vreshtave dhe emërtimet e origjinës",
+    "title_en": "Viticulture and wine law: vineyard register and protected origin names",
+    "summary_sq": "Ligji nr. 86/2022 zëvendëson ligjin e vitit 1999 dhe e afron sektorin e verës me rregullat e BE-së për tregun e përbashkët. Ai krijon regjistrin e vreshtave, rregullat për praktikat enologjike, mbrojtjen e emërtimeve të origjinës (EO) dhe të treguesve gjeografikë (TGJ) për verën, si dhe rregullat e etiketimit. Në nëntor 2024 dhe dhjetor 2025 u miratuan akte zbatuese.",
+    "summary_en": "Law 86/2022 replaces the 1999 law and brings the wine sector closer to the EU common market organisation. It creates a vineyard register, rules on winemaking practices, protection of designations of origin (PDO) and geographical indications (PGI) for wine, and labelling rules. Implementing acts followed in November 2024 and December 2025.",
+    "enables_sq": [
+      "Grupet e prodhuesve mund t'i kërkojnë Komisionit të Verës mbrojtjen e një emërtimi origjine ose treguesi gjeografik për verën e tyre.",
+      "Kantinat mund të etiketojnë verën me varietetin dhe vitin e vjeljes, kur kanë certifikim sipas rregullave të BE-së.",
+      "Vreshtarët regjistrohen në regjistrin e vreshtave, i cili do të nevojitet për mbështetjen dhe kontrollet në të ardhmen.",
+      "Shqipëria ka kërkuar që verërat e saj të mbrojtura në Marrëveshjen e Stabilizim-Asociimit të regjistrohen si EOM në regjistrin e BE-së."
+    ],
+    "enables_en": [
+      "Producer groups can apply to the Wine Commission to protect a designation of origin or geographical indication for their wine.",
+      "Wineries can label grape variety and vintage under EU-style certification.",
+      "Growers are recorded in the vineyard register, which future support and controls will depend on.",
+      "Albania has asked for its SAA-protected wine names to be registered as PDOs in the EU register."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 86/2022 \"Për vreshtarinë dhe verën\"",
+      "number": "86/2022",
+      "adopted": "2022-12-22",
+      "in_force": "2023-01",
+      "gazette": null,
+      "eu_act": "Regulation (EU) No 1308/2013 (CMO); Delegated Regulations (EU) 2019/33, 2019/934, 2018/273"
+    },
+    "status": "in_force",
+    "status_note": "Decree no. 6 of 11 Jan 2023. In force 15 days after publication, but takes effect 2 years after publication (early 2025). A Nov 2024 ministerial order classifies wine grape varieties; further wine legislation was adopted in Dec 2025 (partially aligned).",
+    "sources": [
+      {
+        "title": "MBZHR – Ligji nr. 86/2022 \"Për vreshtarinë dhe verën\" (PDF)",
+        "url": "https://bujqesia.gov.al/wp-content/uploads/2023/02/Ligj-nr.86_2022-Pe%CC%88r-vreshtarine%CC%88-dhe-vere%CC%88n.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Council – EU common position, Accession Conference with Albania, Cluster 5 (AD 27/25, 12 Nov 2025)",
+        "url": "https://data.consilium.europa.eu/doc/document/AD-27-2025-INIT/en/pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Screening report Albania, Cluster 5 (2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/26848dd9-ef1b-4711-9093-9b8e4f29972c_en?filename=20250310_CL+5_AL_V1_clean_after_ISC_FOR_AL.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "The December 2025 wine act (reported by the EU) could not be identified by number."
+  },
+  {
+    "id": "quality-schemes-geographical-indications",
+    "cluster": 5,
+    "chapters": [
+      11
+    ],
+    "areas": [
+      "agriculture-food",
+      "business"
+    ],
+    "who": [
+      "farmers",
+      "businesses",
+      "consumers"
+    ],
+    "title_sq": "Skemat e cilësisë: regjistrimi i emërtimeve të origjinës dhe treguesve gjeografikë për ushqimet",
+    "title_en": "Quality schemes: registering protected origin names and geographical indications for food",
+    "summary_sq": "Ligji nr. 8/2019 përcakton si certifikohen dhe mbrohen produktet bujqësore dhe ushqimore me karakteristika të veçanta ose me traditë të gjatë, si emërtimet e origjinës, treguesit gjeografikë dhe specialitetet tradicionale. Me Ligjin nr. 66/2018 Shqipëria iu bashkua Aktit të Gjenevës të Marrëveshjes së Lisbonës.",
+    "summary_en": "Law 8/2019 sets how agricultural and food products with special characteristics or long tradition are certified and protected (designations of origin, geographical indications, traditional specialities). Law 66/2018 brought Albania into the Geneva Act of the Lisbon Agreement.",
+    "enables_sq": [
+      "Grupet e prodhuesve mund të aplikojnë për të mbrojtur emrin e një produkti vendas, si djathi, mjalti ose vaji i ullirit, si emërtim origjine ose tregues gjeografik.",
+      "Pas regjistrimit, vetëm prodhuesit që ndjekin specifikimin e produktit mund ta përdorin emrin e mbrojtur.",
+      "Përmes Aktit të Gjenevës, emërtimet shqiptare mund të kërkojnë mbrojtje ndërkombëtare."
+    ],
+    "enables_en": [
+      "Producer groups can apply to protect the name of a local product (e.g. cheese, honey, olive oil) as a designation of origin or geographical indication.",
+      "Once registered, only producers who follow the product specification can use the protected name.",
+      "Through the Geneva Act, Albanian appellations can seek international protection."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 8/2019 \"Për skemat e cilësisë së produkteve bujqësore dhe ushqimore\"; Ligji nr. 66/2018 (Akti i Gjenevës i Marrëveshjes së Lisbonës)",
+      "number": "8/2019",
+      "adopted": "2019",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) No 1151/2012 (now Regulation (EU) 2024/1143) – partial"
+    },
+    "status": "in_force",
+    "status_note": "The EU reports no progress since 2024 in aligning with the new EU GI Regulation (EU) 2024/1143.",
+    "sources": [
+      {
+        "title": "European Commission – Screening report Albania, Cluster 5 (2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/26848dd9-ef1b-4711-9093-9b8e4f29972c_en?filename=20250310_CL+5_AL_V1_clean_after_ISC_FOR_AL.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Polikum – Kuvendi: akte për bujqësinë (faqja 2)",
+        "url": "https://polikum.al/legjislacioni/projektligje/bujqesi-dhe-zhvillim-rural?page=2",
+        "kind": "ngo"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The law number is confirmed by the EU screening report, but the exact adoption date and the number of registered Albanian GIs were not found. A separate Law 111/2026 on GIs for craft and industrial products (Chapter 7) was adopted in Oct 2026 and belongs to Cluster 2."
+  },
+  {
+    "id": "beekeeping-law-2023",
+    "cluster": 5,
+    "chapters": [
+      11,
+      12
+    ],
+    "areas": [
+      "agriculture-food",
+      "consumer"
+    ],
+    "who": [
+      "farmers",
+      "consumers"
+    ],
+    "title_sq": "Ligji për bletarinë: regjistrimi i bletarëve dhe standardet e mjaltit",
+    "title_en": "Beekeeping law: beekeeper registration and honey standards",
+    "summary_sq": "Ligji nr. 20/2023 rregullon bletarinë si veprimtari me interes kombëtar. Ai vendos regjistrimin e bletarëve, raportimin e koshereve, rregullat për shtegtimin dhe transportin e bletëve, mbrojtjen nga pesticidet, etiketimin e mjaltit dhe mbrojtjen e racës vendase të bletës. Është pjesërisht në linjë me Direktivën e BE-së për mjaltin.",
+    "summary_en": "Law 20/2023 regulates beekeeping as an activity of national interest. It sets beekeeper registration, hive reporting, rules for moving and transporting bees, protection from pesticides, honey labelling, and protection of the native bee breed. It is partly aligned with the EU Honey Directive.",
+    "enables_sq": [
+      "Bletarët regjistrohen dhe raportojnë koshere, gjë që i bën të kualifikueshëm për programin e mbështetjes së bletarisë.",
+      "Bletarët mund t'i lëvizin kosheret në kullota të tjera sipas rregullave të qarta.",
+      "Mjalti etiketohet sipas rregullave të përafruara me BE-në, dhe për produktet e bletës ka skema cilësie dhe prodhim organik."
+    ],
+    "enables_en": [
+      "Beekeepers register and report hives, which makes them eligible for the beekeeping support programme.",
+      "Beekeepers can move hives to other forage areas under clear rules.",
+      "Honey is labelled under EU-aligned rules, with quality and organic schemes for bee products."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 20/2023 \"Për bletarinë\"",
+      "number": "20/2023",
+      "adopted": "2023-03-16",
+      "in_force": "2024-05-01",
+      "gazette": null,
+      "eu_act": "Directive 2001/110/EC (honey); Regulation (EU) No 1308/2013 – partial"
+    },
+    "status": "in_force",
+    "status_note": "Promulgated by decree no. 49 of 3 Apr 2023.",
+    "sources": [
+      {
+        "title": "FAOLEX – Ligj nr. 20/2023 \"Për bletarinë\" (text)",
+        "url": "https://faolex.fao.org/docs/pdf/alb215961.pdf",
+        "kind": "official"
+      }
+    ],
+    "confidence": "high",
+    "notes": "Albania was not found on the EU list of countries authorised to export honey, so this law does not by itself open the EU market to Albanian honey."
+  },
+  {
+    "id": "lpis-fsdn-farm-data",
+    "cluster": 5,
+    "chapters": [
+      11
+    ],
+    "areas": [
+      "agriculture-food",
+      "public-admin",
+      "digital"
+    ],
+    "who": [
+      "farmers",
+      "public-sector"
+    ],
+    "title_sq": "Harta e parcelave bujqësore (LPIS) dhe rrjeti i të dhënave për qëndrueshmërinë e fermave (FSDN)",
+    "title_en": "Land parcel map (LPIS) and farm sustainability data network (FSDN)",
+    "summary_sq": "Më 31 gusht 2026 një urdhër ministror ngriti Rrjetin e të Dhënave për Qëndrueshmërinë e Fermave (FSDN), i cili zëvendëson rrjetin e kontabilitetit të fermave dhe shton të dhëna mjedisore dhe sociale. Shqipëria ka siguruar edhe 8 milionë euro deri në 2028 për sistemin e identifikimit të parcelave (LPIS). Kjo është baza për pagesat për hektar sipas modelit të BE-së.",
+    "summary_en": "A ministerial order of 31 August 2026 set up the Farm Sustainability Data Network (FSDN), replacing the farm accountancy network and adding environmental and social data. Albania also set a EUR 8 m budget to 2028 for the Land Parcel Identification System (LPIS), the base for EU-style per-hectare payments.",
+    "enables_sq": [
+      "Fermat e përzgjedhura do të raportojnë të dhëna ekonomike, mjedisore dhe sociale në rrjetin e të dhënave sipas modelit të BE-së.",
+      "Kur LPIS të jetë gati, çdo parcelë bujqësore do të identifikohet në hartë. Kjo është kusht për pagesat në hektar sipas rregullave të BE-së dhe për kontrollet në terren."
+    ],
+    "enables_en": [
+      "Sampled farms will report economic, environmental and social data to an EU-model data network.",
+      "Once LPIS is ready, every farm parcel will be mapped. This is a precondition for EU-style area payments and on-the-spot checks."
+    ],
+    "law": {
+      "name_sq": "Urdhër i Ministrit të Bujqësisë dhe Zhvillimit Rural për ngritjen e FSDN (31.8.2026)",
+      "number": null,
+      "adopted": "2026-08-31",
+      "in_force": "2026-08-31",
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2023/2674 (FSDN); Regulation (EU) 2021/2116 (IACS/LPIS)"
+    },
+    "status": "in_force",
+    "status_note": "LPIS: two pilots done and a reference-parcel model chosen; setup ongoing to 2028. The paying agency and IACS are not yet in place.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Council – EU common position, Accession Conference with Albania, Cluster 5 (AD 27/25, 12 Nov 2025)",
+        "url": "https://data.consilium.europa.eu/doc/document/AD-27-2025-INIT/en/pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Screening report Albania, Cluster 5 (2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/26848dd9-ef1b-4711-9093-9b8e4f29972c_en?filename=20250310_CL+5_AL_V1_clean_after_ISC_FOR_AL.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The order number was not found. These measures build the system rather than give farmers new rights now."
+  },
+  {
+    "id": "animal-health-law-41-2025",
+    "cluster": 5,
+    "chapters": [
+      12
+    ],
+    "areas": [
+      "agriculture-food",
+      "health"
+    ],
+    "who": [
+      "farmers",
+      "businesses"
+    ],
+    "title_sq": "Ligji i ri për shëndetin e kafshëve, sipas Rregullores së BE-së",
+    "title_en": "New animal health law aligned with the EU Animal Health Law",
+    "summary_sq": "Ligji nr. 41/2025 vendos rregulla për parandalimin dhe kontrollin e sëmundjeve të kafshëve, përfshirë ato që kalojnë te njerëzit, me qasje sipas rrezikut. Ai forcon survejimin dhe gjurmueshmërinë e kafshëve. Fillon të zbatohet dy vjet pas miratimit. Në korrik 2025 u miratuan edhe dy akte për mirëqenien e kafshëve në fermë, gjatë transportit dhe në therje.",
+    "summary_en": "Law 41/2025 sets risk-based rules to prevent and control animal diseases, including those that pass to humans, and strengthens surveillance and animal traceability. It applies two years after adoption. Two bylaws on animal welfare on farms, in transport and at slaughter followed in July 2025.",
+    "enables_sq": [
+      "Blegtorët do të punojnë me rregullat e njëjta të BE-së për sëmundjet, lëvizjen dhe gjurmueshmërinë e kafshëve. Kjo është baza për të eksportuar kafshë të gjalla dhe produkte shtazore.",
+      "Fermat dhe thertoret do të kenë kërkesa të qarta për mirëqenien e kafshëve, sipas akteve të vitit 2025."
+    ],
+    "enables_en": [
+      "Livestock keepers will work under the same rules as the EU on disease, movement and traceability, the basis for exporting live animals and animal products.",
+      "Farms and slaughterhouses have clear animal-welfare requirements under the 2025 bylaws."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 41/2025 \"Për shëndetin e kafshëve\"",
+      "number": "41/2025",
+      "adopted": "2025-06-26",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2016/429 (Animal Health Law)"
+    },
+    "status": "adopted",
+    "status_note": "Applies two years after adoption (about mid-2027). Implementing legislation is still being aligned (2026 Report).",
+    "sources": [
+      {
+        "title": "SASPAC – Miratimi i Ligjit për Shëndetin e Kafshëve dhe Ligjit për Shëndetin e Bimëve (Reform Agenda step)",
+        "url": "https://saspac.gov.al/miratimi-i-ligjit-per-shendetin-e-kafsheve-dhe-ligjit-per-shendetin-e-bimeve-ne-perputhje-me-acquis-te-bashkimit-evropian-masa-1-1-6-hapi-2/",
+        "kind": "official"
+      },
+      {
+        "title": "Top Channel – PS miraton ligjet me 74 vota (26.06.2025)",
+        "url": "https://top-channel.tv/2025/06/26/fotot-rama-rikthehet-ne-kuvend-ps-miraton-ligjet-me-74-vota-dash-sula-nuk-i-bindet-berishes-cndodhi-ne-seancen-maratone-te-kuvendit/",
+        "kind": "media"
+      },
+      {
+        "title": "MBZHR – Ministrja Denaj në Kuvend: dy ligje të reja për shëndetin e bimëve dhe kafshëve",
+        "url": "https://bujqesia.gov.al/ministrja-denaj-ne-kuvend-dy-ligje-te-reja-per-shendetin-e-bimeve-dhe-kafsheve-hap-kyc-drejt-be-se-dhe-sigurise-ushqimore/",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "The SASPAC page could not be fetched (certificate error), so the number is cited from search metadata. The EU Report confirms adoption in June 2025."
+  },
+  {
+    "id": "plant-health-law-40-2025",
+    "cluster": 5,
+    "chapters": [
+      12
+    ],
+    "areas": [
+      "agriculture-food",
+      "environment"
+    ],
+    "who": [
+      "farmers",
+      "businesses"
+    ],
+    "title_sq": "Ligji i ri për shëndetin e bimëve: mbrojtje nga dëmtuesit karantinorë",
+    "title_en": "New plant health law: protection against quarantine pests",
+    "summary_sq": "Ligji nr. 40/2025 vendos rregulla për të identifikuar dhe menaxhuar rreziqet nga dëmtuesit e bimëve dhe për të parandaluar hyrjen dhe përhapjen e tyre në Shqipëri, sipas standardeve të BE-së. Fillon të zbatohet dy vjet pas miratimit. Është miratuar edhe plani shumëvjeçar i monitorimit të dëmtuesve për 2025–2028.",
+    "summary_en": "Law 40/2025 sets rules to identify and manage risks from plant pests and to stop them entering and spreading in Albania, in line with EU standards. It applies two years after adoption. A multiannual pest-monitoring plan for 2025–2028 has also been approved.",
+    "enables_sq": [
+      "Kultivuesit dhe eksportuesit e bimëve dhe produkteve bimore do të punojnë me rregulla fitosanitare të njëjta me ato të BE-së, gjë që e lehtëson tregtinë.",
+      "Pas zbatimit, operatorët do të përdorin pasaportat e bimëve. Shqipëria duhet ende të ngrejë sistemin e pasaportave për të gjithë sektorët."
+    ],
+    "enables_en": [
+      "Growers and exporters of plants and plant products will work under EU-equivalent phytosanitary rules, easing trade.",
+      "Once applicable, operators will use plant passports; Albania still has to set up the passport system for all sectors."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 40/2025 \"Për shëndetin e bimëve\"",
+      "number": "40/2025",
+      "adopted": "2025-06-26",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2016/2031 (plant health)"
+    },
+    "status": "adopted",
+    "status_note": "Decree no. 218 of 7 Jul 2025. Applies two years after adoption (about mid-2027).",
+    "sources": [
+      {
+        "title": "FAOLEX – Ligji nr. 40/2025 \"Për shëndetin e bimëve\" (text)",
+        "url": "https://faolex.fao.org/docs/pdf/alb242125.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "Koha Jonë – Ligji për shëndetin e bimëve, MBZHR",
+        "url": "https://kohajone.com/aktualitet/ligji-per-shendetin-e-bimeve-mbzhr-rrisim-mbrojtjen-e-prodhimit-bujqesor-dhe-biodiversitetin/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "id": "official-controls-law-61-2026",
+    "cluster": 5,
+    "chapters": [
+      12
+    ],
+    "areas": [
+      "agriculture-food",
+      "health",
+      "consumer"
+    ],
+    "who": [
+      "businesses",
+      "farmers",
+      "consumers",
+      "public-sector"
+    ],
+    "title_sq": "Ligji për kontrollet zyrtare në zinxhirin ushqimor",
+    "title_en": "Official controls law for the food chain",
+    "summary_sq": "Ligji nr. 61/2026 vendos rregulla të reja, sipas modelit të BE-së, për kontrollet zyrtare që garantojnë zbatimin e legjislacionit për ushqimin dhe ushqimin e kafshëve, shëndetin dhe mirëqenien e kafshëve, shëndetin e bimëve dhe produktet për mbrojtjen e bimëve.",
+    "summary_en": "Law 61/2026 sets new EU-model rules for official controls that check compliance with food and feed law, animal health and welfare, plant health and plant protection products.",
+    "enables_sq": [
+      "Bizneset ushqimore dhe fermat do të kontrollohen sipas një sistemi të njëjtë me atë të BE-së: kontrolle sipas rrezikut, transparente dhe me laboratorë zyrtarë.",
+      "Konsumatorët përfitojnë nga kontrolle më të besueshme të ushqimit, pesticideve dhe produkteve shtazore.",
+      "Ky është kusht që Komisioni të besojë certifikatat shqiptare të eksportit drejt BE-së."
+    ],
+    "enables_en": [
+      "Food businesses and farms will be checked under one EU-equivalent system: risk-based, transparent and backed by official laboratories.",
+      "Consumers benefit from more reliable checks on food, pesticides and animal products.",
+      "It is a precondition for the Commission to trust Albanian export certificates to the EU."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 61/2026 \"Për kontrollet zyrtare dhe aktivitetet e tjera zyrtare që kryhen për të garantuar zbatimin e legjislacionit për ushqimin dhe ushqimin për kafshë, rregullave për shëndetin dhe mirëqenien e kafshëve, shëndetin e bimëve dhe produktet për mbrojtjen e bimëve\"",
+      "number": "61/2026",
+      "adopted": "2026-06-30",
+      "in_force": null,
+      "gazette": "Fletorja Zyrtare nr. 144/2026",
+      "eu_act": "Regulation (EU) 2017/625 (Official Controls Regulation)"
+    },
+    "status": "in_force",
+    "status_note": "Decree no. 378 of 3 Jul 2026. The EU says official laboratories are not yet designated, and the AKU merger with the veterinary and plant protection authority is still pending.",
+    "sources": [
+      {
+        "title": "Avokat.com – Fletorja Zyrtare nr. 144/2026 (Law 61, Decree 378)",
+        "url": "https://avokat.com/en/fletore-zyrtare/2026/144",
+        "kind": "other"
+      },
+      {
+        "title": "UNEP LEAP – Law no. 61/2026 dated June 30, 2026 on official controls",
+        "url": "https://leap.unep.org/en/countries/al/national-legislation/law-no-612026-dated-june-30-2026-official-controls-and-other",
+        "kind": "other"
+      },
+      {
+        "title": "Konsultimi publik – RIA Projektligji për kontrollet zyrtare (23.12.2025)",
+        "url": "https://konsultimipublik.gov.al/documents/RENJK_866_RIA-Kontrollet-zyrtare-versioni-i-paster-final-23.12.2025.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Skyweb – KE ngre alarmin për kontrollet, laboratorët dhe korrupsionin (05.11.2026)",
+        "url": "https://skyweb.al/2026/11/05/zooteknike-qe-vulosin-ushqimet-e-njerezve-ke-ngre-alarmin-per-kontrollet-laboratoret-dhe-korrupsionin/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "high",
+    "notes": "The exact entry-into-force date was not confirmed; it is assumed to follow the standard 15 days after publication."
+  },
+  {
+    "id": "animal-by-products-law-56-2026",
+    "cluster": 5,
+    "chapters": [
+      12
+    ],
+    "areas": [
+      "agriculture-food",
+      "environment",
+      "health"
+    ],
+    "who": [
+      "businesses",
+      "farmers"
+    ],
+    "title_sq": "Ligji për nënproduktet me origjinë shtazore",
+    "title_en": "Animal by-products law",
+    "summary_sq": "Ligji nr. 56/2026 rregullon përdorimin, grumbullimin, përpunimin dhe tregtimin e nënprodukteve shtazore që nuk janë për konsum njerëzor, si mbetjet e therjes, dhe vendos standarde dhe procedura për operatorët, sipas modelit të BE-së.",
+    "summary_en": "Law 56/2026 regulates the use, collection, processing and trade of animal by-products not meant for human consumption (such as slaughter waste), with EU-model standards and procedures for operators.",
+    "enables_sq": [
+      "Thertoret dhe përpunuesit kanë rregulla të qarta si t'i grumbullojnë dhe përpunojnë mbetjet shtazore, në vend që t'i groposin.",
+      "Bizneset mund të investojnë në përpunimin e nënprodukteve, si në ushqim për kafshë shtëpiake, plehra ose energji, sipas kategorive të BE-së."
+    ],
+    "enables_en": [
+      "Slaughterhouses and processors get clear rules for collecting and treating animal waste instead of burying it.",
+      "Businesses can invest in by-product processing (e.g. pet food, fertiliser, energy) under EU categories."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 56/2026 \"Për nënproduktet me origjinë shtazore\"",
+      "number": "56/2026",
+      "adopted": "2026-06-04",
+      "in_force": null,
+      "gazette": "Fletorja Zyrtare nr. 135/2026",
+      "eu_act": "Regulation (EC) No 1069/2009 (animal by-products)"
+    },
+    "status": "in_force",
+    "status_note": "Decree no. 359 of 23 Jun 2026. There is no EU-compliant collection and processing system yet, and secondary legislation is needed.",
+    "sources": [
+      {
+        "title": "Avokat.com – Fletorja Zyrtare nr. 135/2026 (Law 56, Decree 359)",
+        "url": "https://avokat.com/en/fletore-zyrtare/2026/135",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The law number and date come from a gazette-summary aggregator; the EU Report confirms progress on the ABP legal framework but does not give the number."
+  },
+  {
+    "id": "animal-identification-registration",
+    "cluster": 5,
+    "chapters": [
+      12,
+      11
+    ],
+    "areas": [
+      "agriculture-food"
+    ],
+    "who": [
+      "farmers"
+    ],
+    "title_sq": "Identifikimi i detyrueshëm i kafshëve (matrikullimi) dhe regjistri RUDA",
+    "title_en": "Mandatory animal identification (ear-tagging) and the RUDA register",
+    "summary_sq": "Ndryshimet e vitit 2020 në ligjin për shërbimin veterinar e bënë të detyrueshëm identifikimin e kafshëve dhe përcaktuan masat në rast shpërthimi sëmundjesh. Kafshët regjistrohen në sistemin RUDA, që ka regjistrin e fermave, identifikimin individual dhe lëvizjet. Nga viti 2026 matrikullimi është kusht kryesor për subvencionet.",
+    "summary_en": "The 2020 amendments to the veterinary service law made animal identification mandatory and set emergency measures for outbreaks. Animals are recorded in the RUDA system (farm register, individual ID, movements). Since 2026, registration is a main condition for subsidies.",
+    "enables_sq": [
+      "Blegtorët me kafshë të matrikulluara mund të përfitojnë subvencione nga skema kombëtare.",
+      "Lëvizja dhe origjina e kafshëve mund të gjurmohen, gjë që i nevojitet çdo eksporti të produkteve shtazore."
+    ],
+    "enables_en": [
+      "Livestock keepers with registered animals can qualify for national subsidies.",
+      "Animal movements and origin can be traced, which any export of animal products needs."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 71/2020 \"Për disa ndryshime dhe shtesa në ligjin nr. 10465, datë 29.9.2011, 'Për shërbimin veterinar në Republikën e Shqipërisë'\"",
+      "number": "71/2020",
+      "adopted": "2020-06-04",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "The EU says the animal register still needs data on other species and stronger traceability.",
+    "sources": [
+      {
+        "title": "Polikum – Kuvendi: akte për bujqësinë (faqja 2)",
+        "url": "https://polikum.al/legjislacioni/projektligje/bujqesi-dhe-zhvillim-rural?page=2",
+        "kind": "ngo"
+      },
+      {
+        "title": "European Commission – Screening report Albania, Cluster 5 (2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/26848dd9-ef1b-4711-9093-9b8e4f29972c_en?filename=20250310_CL+5_AL_V1_clean_after_ISC_FOR_AL.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "RTSH – Skema kombëtare 2026: matrikullimi i bagëtive kusht kryesor",
+        "url": "https://rtsh.al/skema-kombetare-2026-matrikullimi-i-bagetive-kusht-kryesor-per-perfitimin-e-mbeshtetjes/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": null
+  },
+  {
+    "id": "general-food-law-draft-2026",
+    "cluster": 5,
+    "chapters": [
+      12
+    ],
+    "areas": [
+      "agriculture-food",
+      "consumer",
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "consumers"
+    ],
+    "title_sq": "Projektligji i ri \"Për ushqimin\": regjistrim në vend të licencës",
+    "title_en": "Draft new Food Law: registration instead of licensing",
+    "summary_sq": "Ministria e Bujqësisë ka hedhur në konsultim publik një ligj të ri për ushqimin që zëvendëson ligjin e vitit 2008 dhe përafrohet me Rregulloren e Përgjithshme të BE-së për Ushqimin (178/2002). Ai heq licencimin dhe vendos regjistrim të detyrueshëm të njësive, krijon një komision të pavarur për vlerësimin e rrezikut dhe një sistem kombëtar të alarmit të shpejtë.",
+    "summary_en": "The Ministry of Agriculture has put out for public consultation a new food law replacing the 2008 law and aligning with the EU General Food Law (Regulation 178/2002). It replaces licensing with mandatory registration of establishments, creates an independent risk-assessment commission and a national rapid alert system.",
+    "enables_sq": [
+      "Bizneset ushqimore do të regjistrohen në vend që të marrin licencë. Vetëm prodhuesit e produkteve me origjinë shtazore do të kenë nevojë për miratim paraprak.",
+      "Prodhuesit e vegjël do të kenë fleksibilitet në zbatimin e rregullave.",
+      "Ushqimet e reja, aditivët dhe aromat do të autorizohen nga një komision i posaçëm para se të dalin në treg.",
+      "Konsumatorët përfitojnë nga gjurmueshmëria, tërheqja e produkteve nga tregu dhe alarmi i shpejtë, të lidhur me sistemet ndërkombëtare."
+    ],
+    "enables_en": [
+      "Food businesses would register instead of applying for a licence; only producers of animal-origin products would need prior approval.",
+      "Small producers would get flexibility in applying the rules.",
+      "Novel foods, additives and flavourings would be pre-authorised by a dedicated commission.",
+      "Consumers gain traceability, recall and rapid-alert duties linked to international systems."
+    ],
+    "law": {
+      "name_sq": "Projektligji \"Për ushqimin\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EC) No 178/2002 (General Food Law)"
+    },
+    "status": "draft",
+    "status_note": "In public consultation in late 2026 (konsultimipublik.gov.al item 1100). It would replace Law 9863/2008 \"Për ushqimin\". Planned costs cover 2027–2029.",
+    "sources": [
+      {
+        "title": "RTSH – Projektligji i ri \"Për ushqimin\": hiqet licencimi, vendoset regjistrimi",
+        "url": "https://rtsh.al/projektligji-i-ri-per-ushqimin-hiqet-sistemi-aktual-i-licencimit-vendoset-regjistrimi-i-stabilimenteve-dhe-komisioni-i-pavarur-per-vleresimin-e-riskut/",
+        "kind": "media"
+      },
+      {
+        "title": "Konsultimi publik – item 1100",
+        "url": "https://konsultimipublik.gov.al/Konsultime/Detaje/1100",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The consultation page did not render its content when fetched; the status comes from RTSH (about mid-Nov 2026). Exact consultation dates are unknown."
+  },
+  {
+    "id": "veterinary-medicinal-products-draft",
+    "cluster": 5,
+    "chapters": [
+      12
+    ],
+    "areas": [
+      "agriculture-food",
+      "health"
+    ],
+    "who": [
+      "farmers",
+      "businesses",
+      "consumers"
+    ],
+    "title_sq": "Projektligji për produktet mjekësore veterinare: rregulla më të rrepta për antibiotikët dhe hormonet",
+    "title_en": "Draft law on veterinary medicinal products: tighter rules on antibiotics and hormones",
+    "summary_sq": "Ministria hodhi në konsultim një ligj të plotë për barnat veterinare: autorizimin për treg, prodhimin, importin, shpërndarjen, farmakovigjilencën dhe përdorimin. Ai vendos rregulla më të qarta për antimikrobikët dhe ndalon substancat hormonale dhe tireostatike.",
+    "summary_en": "The ministry put out for consultation a full law on veterinary medicines covering marketing authorisation, manufacture, import, distribution, pharmacovigilance and use, with clearer rules on antimicrobials and a ban on hormonal and thyrostatic substances.",
+    "enables_sq": [
+      "Veterinerët dhe fermerët do të kenë rregulla të qarta për recetat dhe përdorimin e antibiotikëve, për të ulur rezistencën antimikrobike.",
+      "Prodhuesit e produkteve shtazore do t'i plotësojnë më lehtë kërkesat e BE-së për mbetjet e barnave, gjë që i nevojitet eksportit.",
+      "Barnat veterinare do të gjurmohen nga importi deri te përdorimi."
+    ],
+    "enables_en": [
+      "Vets and farmers will get clear prescription and use rules for antibiotics, to curb antimicrobial resistance.",
+      "Animal-product producers can meet EU residue requirements more easily, which exports need.",
+      "Veterinary medicines will be traceable from import to use."
+    ],
+    "law": {
+      "name_sq": "Projektligji \"Për produktet mjekësore veterinare\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "draft",
+    "status_note": "Public consultation 31 Jul – 28 Aug 2026. Next steps (government approval, Parliament) were not confirmed.",
+    "sources": [
+      {
+        "title": "Konsultimi publik – Njoftim, Projektligji \"Për produktet mjekësore veterinare\" (RENJK 1028)",
+        "url": "https://www.konsultimipublik.gov.al/documents/RENJK_1028_njoftim-per-konsultim-publik-(1).pdf",
+        "kind": "official"
+      },
+      {
+        "title": "Konsultimi publik – Projektligji (RENJK 1028)",
+        "url": "https://www.konsultimipublik.gov.al/documents/RENJK_1028_Projektligji-per-produktet-mjeksore-veterinare.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "RTSH – Shqipëria me ligj të ri për barnat veterinare",
+        "url": "https://rtsh.al/shqiperia-me-ligj-te-ri-per-barnat-veterinare-perafrohet-legjislacioni-me-be-ne-ndalohen-hormonet-dhe-ashpersohen-rregullat-per-antibiotiket/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "high",
+    "notes": "The relevant EU act is Regulation (EU) 2019/6 on veterinary medicinal products, but the exact alignment claimed in the explanatory report was not verified, so eu_act is left null."
+  },
+  {
+    "id": "food-lot-identification",
+    "cluster": 5,
+    "chapters": [
+      12,
+      28
+    ],
+    "areas": [
+      "agriculture-food",
+      "consumer"
+    ],
+    "who": [
+      "businesses",
+      "consumers"
+    ],
+    "title_sq": "Kodi i lotit i detyrueshëm në çdo ushqim të paketuar",
+    "title_en": "Lot code mandatory on all pre-packed food",
+    "summary_sq": "Një udhëzim i Ministrisë së Bujqësisë kërkon që çdo ushqim i paketuar që shitet në Shqipëri të ketë kodin e lotit (zakonisht me shkronjën \"L\"). Kodi tregon kur dhe ku është prodhuar ose paketuar ushqimi. Rregulli vlen nga 1 janari 2026.",
+    "summary_en": "A Ministry of Agriculture instruction requires every pre-packed food sold in Albania to carry a lot code (usually starting with \"L\") showing when and where it was made or packed. It applies from 1 January 2026.",
+    "enables_sq": [
+      "Konsumatorët dhe inspektorët mund ta gjurmojnë një ushqim deri te partia ku është prodhuar, dhe tërheqjet nga tregu bëhen më të sakta.",
+      "Prodhuesit tërheqin vetëm partinë me problem, jo gjithë produktin."
+    ],
+    "enables_en": [
+      "Consumers and inspectors can trace a food to its production batch, making recalls precise.",
+      "Producers can recall only the affected batch, not the whole product line."
+    ],
+    "law": {
+      "name_sq": "Udhëzim i Ministrit të Bujqësisë dhe Zhvillimit Rural \"Mbi treguesit ose shenjat që identifikojnë lot-in të cilit i përket një produkt ushqimor\"",
+      "number": null,
+      "adopted": "2025-04",
+      "in_force": "2026-01-01",
+      "gazette": null,
+      "eu_act": "Directive 2011/91/EU (lot identification)"
+    },
+    "status": "in_force",
+    "status_note": "Exemptions: unpackaged food, very small packs, some primary products, and products with a day-month date mark. Stock labelled earlier can be sold until it runs out.",
+    "sources": [
+      {
+        "title": "Urban Lajme – Udhëzimi i ri, si do gjurmohen produktet ushqimore që nga 1 janari (21.04.2025)",
+        "url": "https://urbanlajme.net/2025/04/21/udhezimi-i-ri-si-do-gjurmohen-produktet-ushqimore-qe-nga-1-janari/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "This is an instruction, not a law. The number and the eu_act mapping were not confirmed in an official source."
+  },
+  {
+    "id": "eu-export-listing-eggs-finfish-2026",
+    "cluster": 5,
+    "chapters": [
+      12,
+      13
+    ],
+    "areas": [
+      "agriculture-food",
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "farmers"
+    ],
+    "title_sq": "BE-ja e liston Shqipërinë për eksportin e vezëve të klasës A dhe të produkteve nga peshku",
+    "title_en": "EU lists Albania for exports of class A eggs and finfish products",
+    "summary_sq": "Rregullorja Zbatuese e Komisionit (BE) 2026/2228 e shton Shqipërinë në listën e vendeve që mund të eksportojnë në BE vezë të klasës A dhe produkte të përpunuara nga peshku, krahas peshkut që lejohej edhe më parë. Rregullorja vlen nga 4 nëntori 2026. Eksporti bëhet vetëm nga njësi të miratuara nga AKU dhe të listuara në TRACES.",
+    "summary_en": "Commission Implementing Regulation (EU) 2026/2228 adds Albania to the lists of countries allowed to export class A eggs and finfish products to the EU, on top of the finfish already allowed. It applies from 4 November 2026. Only establishments approved by AKU and listed in TRACES can export.",
+    "enables_sq": [
+      "Fermat e pulave dhe qendrat e paketimit të vezëve, të miratuara nga AKU dhe të listuara në TRACES, mund të eksportojnë vezë të klasës A në BE.",
+      "Përpunuesit e peshkut të miratuar mund të eksportojnë produkte nga peshku në BE, jo vetëm peshk të pa përpunuar."
+    ],
+    "enables_en": [
+      "Approved poultry farms and egg-packing centres listed in TRACES can export class A eggs to the EU.",
+      "Approved fish processors can export finfish products, not just raw finfish, to the EU."
+    ],
+    "law": {
+      "name_sq": "Rregullorja Zbatuese e Komisionit (BE) 2026/2228, që ndryshon Rregulloren Zbatuese (BE) 2021/405",
+      "number": "(EU) 2026/2228",
+      "adopted": "2026-10-14",
+      "in_force": "2026-11-04",
+      "gazette": "Official Journal of the EU",
+      "eu_act": "Implementing Regulation (EU) 2021/405 (lists of third countries for entry of products of animal origin)"
+    },
+    "status": "in_force",
+    "status_note": "This is an EU act, not an Albanian law. Each establishment still needs AKU approval and TRACES listing. Meat, dairy and honey are not listed.",
+    "sources": [
+      {
+        "title": "AGRINFO – Public health lists of countries that can export animal products to the EU: mid-2026 update",
+        "url": "https://agrinfo.eu/book-of-reports/public-health-lists-of-countries-that-can-export-animal-products-to-the-eu-mid-2026-update/",
+        "kind": "other"
+      },
+      {
+        "title": "Council – EU common position, Accession Conference with Albania, Cluster 5 (AD 27/25, 12 Nov 2025)",
+        "url": "https://data.consilium.europa.eu/doc/document/AD-27-2025-INIT/en/pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Screening report Albania, Cluster 5 (2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/26848dd9-ef1b-4711-9093-9b8e4f29972c_en?filename=20250310_CL+5_AL_V1_clean_after_ISC_FOR_AL.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The EUR-Lex text was not reachable; the regulation details are from AGRINFO (an EU-funded platform). Whether meat, dairy and honey listings are absent was not verified on EUR-Lex. The EU common position asks Albania for a national programme to upgrade non-compliant establishments."
+  },
+  {
+    "id": "fisheries-control-law-2026",
+    "cluster": 5,
+    "chapters": [
+      13
+    ],
+    "areas": [
+      "agriculture-food",
+      "environment",
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "workers",
+      "public-sector"
+    ],
+    "title_sq": "Ndryshimet në ligjin për peshkimin: monitorim satelitor, kamera në bord dhe ndihmë shtetërore",
+    "title_en": "Fisheries law amendments: satellite tracking, on-board cameras and state aid",
+    "summary_sq": "Ligji nr. 123/2026 ndryshon ligjin për peshkimin dhe e afron pjesërisht me rregullat e BE-së për kontrollin e peshkimit (2023/2842). Të gjitha anijet duhet të kenë sistem satelitor (VMS), ndërsa anijet me rrezik të lartë mbi 18 metra duhet të kenë kamera dhe sensorë (REM). Ligji krijon një skemë ndihme shtetërore për sektorin dhe një sistem me pikë penaliteti për kapitenët.",
+    "summary_en": "Law 123/2026 amends the fisheries law and partly aligns it with the EU fisheries control rules (2023/2842). All vessels must carry satellite tracking (VMS), and high-risk vessels of 18 m or more need cameras and sensors (REM). It creates a state-aid scheme for the sector and a penalty-point system for captains.",
+    "enables_sq": [
+      "Peshkatarët do të mund të marrin ndihmë shtetërore nga një skemë e posaçme e financuar nga buxheti i shtetit.",
+      "Pronarët e anijeve që kanë deklaruar gabim fuqinë e motorit mund ta korrigjojnë deri më 31 dhjetor 2027, duke paguar diferencën e taksës.",
+      "Anijet nën 9 metra që peshkojnë brenda 6 miljeve detare kanë kohë deri më 1 janar 2030 për të vendosur VMS.",
+      "Peshkimi nënujor rekreativ lejohet vetëm pa bombola dhe nga agimi deri në perëndim."
+    ],
+    "enables_en": [
+      "Fishers will be able to get state aid from a dedicated scheme financed by the state budget.",
+      "Owners of vessels with wrongly declared engine power can correct it until 31 Dec 2027 by paying the tax difference.",
+      "Vessels under 9 m fishing within 6 nautical miles have until 1 Jan 2030 to fit VMS.",
+      "Recreational spearfishing is allowed only without air tanks and from sunrise to sunset."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 123/2026 \"Për disa ndryshime dhe shtesa në ligjin nr. 64/2012, 'Për peshkimin', i ndryshuar\"",
+      "number": "123/2026",
+      "adopted": "2026-10-28",
+      "in_force": "2026-11",
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2023/2842 (fisheries control) – partial"
+    },
+    "status": "in_force",
+    "status_note": "RTSH reports it was decreed, published and in force by early Nov 2026. A further fisheries alignment package is still expected (EU homework list, Dec 2026).",
+    "sources": [
+      {
+        "title": "Polikum – Kuvendi: akte për bujqësinë (faqja 1)",
+        "url": "https://polikum.al/legjislacioni/projektligje/bujqesi-dhe-zhvillim-rural",
+        "kind": "ngo"
+      },
+      {
+        "title": "RTSH – Hyn në fuqi ligji i ri për peshkimin: kamera në bord, monitorim satelitor, gjoba",
+        "url": "https://rtsh.al/hyn-ne-fuqi-ligji-i-ri-per-peshkimin-kamera-ne-bordin-e-anijeve-monitorim-satelitor-gjoba-deri-ne-500-mije-leke-dhe-mbrojtje-e-ekosistemeve/",
+        "kind": "media"
+      },
+      {
+        "title": "CGTN Albanian – Qeveria miraton draftin me rregulla të reja për peshkimin (13.09.2026)",
+        "url": "https://albanian.cgtn.com/2026/09/13/ARTI1789276180947672",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "RTSH calls it a 'new law'. Polikum lists it as amendments to Law 64/2012, adopted 28 Oct 2026; these are taken to be the same act. In May 2026 Law no. 41/2026 also approved accession to an international agreement on transboundary fish stocks. The 2026 Report also mentions laws on fisheries market policy and data collection, which could not be identified by number."
+  },
+  {
+    "id": "aquaculture-zones-contracts",
+    "cluster": 5,
+    "chapters": [
+      13
+    ],
+    "areas": [
+      "agriculture-food",
+      "business",
+      "environment"
+    ],
+    "who": [
+      "investors",
+      "businesses"
+    ],
+    "title_sq": "Akuakultura: kontrata deri në 20 vjet në zonat detare të caktuara",
+    "title_en": "Aquaculture: up to 20-year contracts in designated marine zones",
+    "summary_sq": "Në korrik 2026 Kuvendi miratoi një ndryshim në ligjin nr. 103/2016 për akuakulturën. Në tetor 2026 u hodh në konsultim një projektligj tjetër, me 19 nene. Sipas tij, zonat e caktuara për akuakulturë mbulojnë vetëm ujërat detare, kontratat zgjasin deri në 20 vjet dhe të drejtat jepen me konkurrim publik. Mbi bazën e planeve të zonave (Shëngjin, Durrës, Vlorë, Sarandë) janë dhënë tashmë 10 kontrata për midhje dhe peshk.",
+    "summary_en": "Parliament amended Aquaculture Law 103/2016 in July 2026. A further 19-article draft went to consultation in October 2026: designated aquaculture zones would cover only marine waters, contracts would run up to 20 years, and rights would be awarded by public competition. Under the zone plans (Shëngjin, Durrës, Vlorë, Sarandë), 10 contracts for mussel and fish farming have already been awarded.",
+    "enables_sq": [
+      "Investitorët mund të marrin të drejtën për akuakulturë në zonat detare me konkurrim publik. Kontratat e dhëna deri tani janë në Durrës dhe Sarandë.",
+      "Sipas projektligjit, kontratat do të zgjasin deri në 20 vjet dhe investimi duhet përfunduar brenda 3 vjetëve.",
+      "Projektligji mbështet edhe akuaponinë dhe prodhimin e integruar, ndërsa akuakultura në tokë dhe në ujërat e brendshme do të ketë bazë ligjore të veçantë."
+    ],
+    "enables_en": [
+      "Investors can win aquaculture rights in marine zones through public competitions (contracts already awarded in Durrës and Sarandë).",
+      "Under the draft, contracts would run up to 20 years, with investment to be completed within 3 years.",
+      "The draft supports aquaponics and integrated production; land-based and inland farming would get a separate legal basis."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 103/2016 \"Për akuakulturën\", i ndryshuar (ndryshim korrik 2026) dhe projektligji për ndryshime të tjera (tetor 2026)",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "draft",
+    "status_note": "The July 2026 amendment is adopted (76 votes); the October 2026 draft with the 20-year contract rule is in public consultation.",
+    "sources": [
+      {
+        "title": "Albanian Daily News – New bill to facilitate aquaculture investments (19.10.2026)",
+        "url": "https://albaniandailynews.com/news/new-bill-to-facilitate-aquaculture-investments",
+        "kind": "media"
+      },
+      {
+        "title": "Top Channel – Kuvendi miraton projektligjet për bujqësinë (16.07.2026)",
+        "url": "https://top-channel.tv/2026/07/16/kuvendi-miraton-projektligjet-per-bujqesine-brace-voton-kunder-opozita-bojkoton-seancen/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The number of the July 2026 amendment was not found. The 2026 Report also says the legal basis for using alien and absent species is being prepared."
+  },
+  {
+    "id": "ipa-cross-border-programmes",
+    "cluster": 5,
+    "chapters": [
+      22
+    ],
+    "areas": [
+      "public-admin",
+      "finance",
+      "business"
+    ],
+    "who": [
+      "public-sector",
+      "businesses",
+      "citizens"
+    ],
+    "title_sq": "Programet e BE-së për bashkëpunim ndërkufitar (IPA/Interreg) 2021–2027",
+    "title_en": "EU cross-border cooperation programmes (IPA/Interreg) 2021–2027",
+    "summary_sq": "Shqipëria merr pjesë në programet ndërkufitare IPA dhe Interreg. Në maj 2026 Kuvendi ratifikoi ndryshimin nr. 2 të marrëveshjes së financimit për programin IPA Mali i Zi–Shqipëri 2021–2027. Marrëveshja fillestare ishte ratifikuar me ligjin nr. 9/2024.",
+    "summary_en": "Albania takes part in IPA and Interreg cross-border programmes. In May 2026 Parliament ratified Amending Agreement No. 2 to the financing agreement of the IPA Montenegro–Albania 2021–2027 programme (the original was ratified by Law 9/2024).",
+    "enables_sq": [
+      "Bashkitë, OJF-të, universitetet dhe bizneset në zonat kufitare mund të aplikojnë me partnerë nga Mali i Zi për projekte të financuara nga BE-ja.",
+      "Partnerët shqiptarë mund të marrin pjesë edhe në programe të tjera Interreg në rajonin e Adriatikut dhe Jonit."
+    ],
+    "enables_en": [
+      "Municipalities, NGOs, universities and businesses in border areas can apply with Montenegrin partners for EU-funded projects.",
+      "Albanian partners can also join other Interreg programmes in the Adriatic-Ionian area."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 48/2026 \"Për ratifikimin e marrëveshjes ndryshuese nr. 2 të marrëveshjes së financimit për programin IPA të bashkëpunimit ndërkufitar Mali i Zi–Shqipëri 2021–2027\"",
+      "number": "48/2026",
+      "adopted": "2026-05-08",
+      "in_force": null,
+      "gazette": "Fletorja Zyrtare nr. 116/2026",
+      "eu_act": "Regulation (EU) 2021/1529 (IPA III); Regulation (EU) 2021/1059 (Interreg)"
+    },
+    "status": "in_force",
+    "status_note": "Decree no. 332 of 1 Jun 2026. The EU warns that weak monitoring capacity at the National Authority (SASPAC) puts Albanian beneficiaries at risk.",
+    "sources": [
+      {
+        "title": "Avokat.com – Fletorja Zyrtare nr. 116/2026 (Law 48)",
+        "url": "https://avokat.com/en/fletore-zyrtare/2026/116",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The specific open calls and the other programmes' ratification laws were not checked."
+  },
+  {
+    "id": "eu-funds-management-system",
+    "cluster": 5,
+    "chapters": [
+      22,
+      32
+    ],
+    "areas": [
+      "public-admin",
+      "finance"
+    ],
+    "who": [
+      "public-sector"
+    ],
+    "title_sq": "Sistemi i menaxhimit të fondeve të BE-së: Autoriteti i Auditimit, mbajtja e stafit dhe deklarata e sigurisë",
+    "title_en": "EU funds management system: Audit Authority, staff retention and assurance declaration",
+    "summary_sq": "Në mars 2025 u ndryshua ligji për Agjencinë e Akredituar nga BE-ja për Auditimin e Programeve të Asistencës (Autoriteti i Auditimit), për ta përputhur me Marrëveshjen Kuadër të Partneritetit Financiar. Në qershor 2026 u miratua një procedurë e re për deklaratën e sigurisë mbi përdorimin e fondeve të BE-së. Në korrik 2026 u miratua një politikë për mbajtjen e stafit, me stimuj financiarë, për strukturat e IPA III.",
+    "summary_en": "In March 2025 the law on the EU-Accredited Agency for the Audit of Assistance Programmes (Audit Authority) was amended to match the Financial Framework Partnership Agreement. A new procedure for the assurance declaration on EU funds was adopted in June 2026, and a staff-retention policy with financial incentives for IPA III structures in July 2026.",
+    "enables_sq": [
+      "Strukturat që menaxhojnë fondet e BE-së mund t'i mbajnë specialistët me stimuj financiarë, gjë që ul vonesat në projekte.",
+      "Auditimi i pavarur i fondeve të BE-së është kusht që fondet të vazhdojnë të rrjedhin, përfshirë IPARD III."
+    ],
+    "enables_en": [
+      "Bodies managing EU funds can keep specialists through financial incentives, reducing project delays.",
+      "Independent audit of EU funds is a condition for continued EU funding, including IPARD III."
+    ],
+    "law": {
+      "name_sq": "Ndryshimet në ligjin për organizimin dhe funksionimin e Agjencisë së Akredituar nga BE-ja për Auditimin e Programeve të Asistencës (mars 2025); vendimet për mbajtjen e stafit (korrik 2026) dhe deklaratën e sigurisë (qershor 2026)",
+      "number": null,
+      "adopted": "2025-03",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Financial Framework Partnership Agreement (FFPA) IPA III 2021–2027"
+    },
+    "status": "in_force",
+    "status_note": null,
+    "sources": [
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Act numbers were not found. This matters mostly for the public sector; for citizens the effect is indirect, through faster and safer EU funding."
+  },
+  {
+    "id": "regional-development-cohesion-law",
+    "cluster": 5,
+    "chapters": [
+      22
+    ],
+    "areas": [
+      "public-admin"
+    ],
+    "who": [
+      "public-sector"
+    ],
+    "title_sq": "Ligji për zhvillimin rajonal dhe kohezionin, dhe klasifikimi NUTS",
+    "title_en": "Regional development and cohesion law, and NUTS classification",
+    "summary_sq": "Ligji nr. 102/2020 krijon kuadrin kombëtar për politikën e zhvillimit rajonal dhe të territorit. Shqipëria ka edhe një klasifikim territorial NUTS të përafruar me BE-në. Sipas BE-së, ligji ka rëndësi për politikën kombëtare, por nuk është baza për zbatimin e politikës së kohezionit të BE-së në të ardhmen.",
+    "summary_en": "Law 102/2020 sets the national framework for regional and territorial development policy, and Albania has an EU-aligned NUTS territorial classification. The EU says the law matters for national policy but is not the basis for future EU cohesion policy.",
+    "enables_sq": [
+      "Bashkitë dhe qarqet mund të planifikojnë zhvillimin sipas rajoneve statistikore të BE-së (NUTS), që më vonë do të përdoren për fondet e kohezionit."
+    ],
+    "enables_en": [
+      "Municipalities and regions can plan development on EU statistical regions (NUTS), which future cohesion funding will use."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 102/2020 \"Për zhvillimin rajonal dhe kohezionin\"",
+      "number": "102/2020",
+      "adopted": "2020",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EC) No 1059/2003 (NUTS) – classification aligned"
+    },
+    "status": "in_force",
+    "status_note": "The EU says a comprehensive national regional development framework still needs to be established, and the partnership-principle DCM is still missing.",
+    "sources": [
+      {
+        "title": "European Commission – Screening report Albania, Cluster 5 (2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/26848dd9-ef1b-4711-9093-9b8e4f29972c_en?filename=20250310_CL+5_AL_V1_clean_after_ISC_FOR_AL.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The exact law title and adoption date were not verified in the official text; the number and subject come from the EU screening report. Direct benefits to citizens are limited."
+  },
+  {
+    "id": "eu-budget-contribution-law-draft",
+    "cluster": 5,
+    "chapters": [
+      33
+    ],
+    "areas": [
+      "finance",
+      "tax-customs",
+      "public-admin"
+    ],
+    "who": [
+      "public-sector"
+    ],
+    "title_sq": "Projektligji për kontributin e Shqipërisë në buxhetin e BE-së",
+    "title_en": "Draft law on Albania's contribution to the EU budget",
+    "summary_sq": "Në gusht 2026 Shqipëria hartoi dhe dërgoi për publikim një projektligj për kontributin e saj në buxhetin e BE-së, që përgatit sistemin e \"burimeve të veta\" (doganat, TVSH-ja dhe të ardhurat kombëtare bruto). Po ashtu u bënë llogaritjet e para të normës mesatare të ponderuar të TVSH-së për 2025.",
+    "summary_en": "In August 2026 Albania drafted and sent for publication a law on its contribution to the EU budget, preparing the 'own resources' system (customs duties, VAT and GNI). First trial calculations of the VAT weighted average rate for 2025 were also made.",
+    "enables_sq": [
+      "Administrata do të ketë bazë ligjore për të llogaritur dhe paguar kontributin në buxhetin e BE-së në ditën e anëtarësimit.",
+      "Doganat dhe tatimet raportojnë çdo vit TVSH-në neto të mbledhur, siç kërkohet nga BE-ja."
+    ],
+    "enables_en": [
+      "The administration gets a legal basis to calculate and pay Albania's EU budget contribution from day one of membership.",
+      "Customs and tax directorates report net VAT collected each year, as the EU requires."
+    ],
+    "law": {
+      "name_sq": "Projektligji për kontributin e Republikës së Shqipërisë në buxhetin e Bashkimit Evropian",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Council Decision (EU, Euratom) 2020/2053 (own resources)"
+    },
+    "status": "draft",
+    "status_note": "Drafted and sent for publication (consultation) in Aug 2026, according to the 2026 Report. It has no direct effect on citizens.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The draft title and consultation page were not found. The 2026 Report is the only source."
+  },
+  {
+    "id": "transitional-property-agricultural-land-20-2020",
+    "cluster": 5,
+    "chapters": [
+      11,
+      23
+    ],
+    "areas": [
+      "property",
+      "agriculture-food"
+    ],
+    "who": [
+      "farmers",
+      "citizens"
+    ],
+    "title_sq": "Përfundimi i proceseve kalimtare të pronësisë: regjistrimi i AMTP-ve dhe i tokës bujqësore",
+    "title_en": "Completing transitional ownership: registering land titles (AMTP) and farmland",
+    "summary_sq": "Ligji nr. 20/2020 mbyll proceset e mbetura të pronësisë që nga ndarja e tokës në vitet '90. AMTP-të e regjistruara para ligjit nuk rishqyrtohen më. Ligji zgjeron rastet kur AMTP mund të regjistrohet, përfshirë ish-pronarët e tokës së marrë nga kooperativat dhe ndërmarrjet bujqësore, si dhe trashëgimtarët e tyre.",
+    "summary_en": "Law 20/2020 closes the remaining ownership processes from the 1990s land distribution. Land titles (AMTP) already registered are no longer re-examined, and more AMTPs can now be registered, including those issued to people whose land was taken for former cooperatives and state farms, and their heirs.",
+    "enables_sq": [
+      "Pronarët me AMTP të regjistruar mund ta shesin, ta trashëgojnë ose ta lënë peng tokën pa rishqyrtim të titullit.",
+      "Familjet që kanë marrë tokë, përfshirë toka nga ish-ndërmarrjet bujqësore, mund të aplikojnë në e-Albania për ta regjistruar në kadastër.",
+      "Me tokë të regjistruar, fermerët mund të marrin kredi dhe t'u plotësojnë kushtet skemave të mbështetjes."
+    ],
+    "enables_en": [
+      "Owners with a registered AMTP can sell, inherit or mortgage the land without the title being re-examined.",
+      "Families who received land, including from former state farms, can apply on e-Albania to register it in the cadastre.",
+      "With registered land, farmers can get credit and meet support-scheme requirements."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 20/2020 \"Për përfundimin e proceseve kalimtare të pronësisë në Republikën e Shqipërisë\"",
+      "number": "20/2020",
+      "adopted": "2020-03-05",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": null,
+    "sources": [
+      {
+        "title": "ASHK – Ligji nr. 20/2020 (PDF)",
+        "url": "https://www.ashk.gov.al/wp-content/uploads/2022/11/ligji-20-2020-per-proceset-trankalimtare-te-pronesise.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "FAOLEX – Ligj nr. 20/2020",
+        "url": "https://faolex.fao.org/docs/pdf/alb212214.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "E drejta e pronës për të gjithë – lajme mbi procesin",
+        "url": "https://www.edrejtaime.org/lajme",
+        "kind": "ngo"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "This is not an EU-acquis law, but secure farm titles are a precondition for LPIS and EU-style payments. No law on land consolidation was found."
+  },
+  {
+    "id": "cadastre-digitisation",
+    "cluster": 5,
+    "chapters": [
+      23,
+      11
+    ],
+    "areas": [
+      "property",
+      "digital"
+    ],
+    "who": [
+      "citizens",
+      "farmers",
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Kadastra digjitale: të gjitha titujt e pronësisë të digjitalizuar dhe shërbime online",
+    "title_en": "Digital cadastre: all ownership titles digitised and online services",
+    "summary_sq": "Agjencia Shtetërore e Kadastrës (ASHK) po zbaton udhërrëfyesin e digjitalizimit të miratuar në qershor 2025. Deri në qershor 2026 u digjitalizuan të gjithë titujt e pronësisë dhe dokumentet mbështetëse. Regjistrimi fillestar mbulonte rreth 95% të zonave kadastrale deri në korrik 2026, dhe synimi është të përfundojë deri në dhjetor 2028.",
+    "summary_en": "The State Cadastre Agency (ASHK) is implementing a digitisation roadmap adopted in June 2025. By June 2026 all ownership titles and supporting documents were digitised, and first-time registration covered about 95% of cadastral zones by July 2026, with full completion targeted for December 2028.",
+    "enables_sq": [
+      "Pronarët mund të kërkojnë shërbime kadastrale dhe të paguajnë tarifat online përmes e-Albania.",
+      "Noterët lidhen drejtpërdrejt me kadastrën, gjë që i bën shitjet dhe hipotekat më të shpejta dhe më të sigurta.",
+      "Fermerët me parcela të regjistruara për herë të parë mund të marrin certifikatë pronësie."
+    ],
+    "enables_en": [
+      "Owners can request cadastre services and pay fees online through e-Albania.",
+      "Notaries are connected directly to the cadastre, making sales and mortgages faster and safer.",
+      "Farmers whose parcels were registered for the first time can get an ownership certificate."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 111/2018 \"Për kadastrën\" dhe udhërrëfyesi i digjitalizimit i ASHK-së (qershor 2025)",
+      "number": "111/2018",
+      "adopted": "2018",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "17% of the remaining paper cadastral maps had been scanned by mid-2026. The EU says most cadastral data still need accuracy checks.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The law number 111/2018 is from prior knowledge and was not re-verified in an official source this session. The progress figures are from the EU Reports (the '95.4%' figure appears in brackets in the 2026 text)."
+  },
+  {
+    "id": "legalisation-informal-buildings",
+    "cluster": 5,
+    "chapters": [
+      23
+    ],
+    "areas": [
+      "property"
+    ],
+    "who": [
+      "citizens",
+      "farmers"
+    ],
+    "title_sq": "Legalizimi i ndërtimeve pa leje, përfshirë shtëpitë në fshat, deri në fund të 2028",
+    "title_en": "Legalising informal buildings, including village houses, by end-2028",
+    "summary_sq": "Procesi i legalizimit të ndërtimeve informale vazhdon dhe duhet të mbyllet deri në fund të vitit 2028. Midis prillit dhe korrikut 2026 drejtoritë vendore të ASHK-së trajtuan 46 931 kërkesa dhe dhanë 43 681 vendime pozitive. Bashkitë bashkëpunojnë me ASHK-në sipas VKM-së nr. 435/2024.",
+    "summary_en": "Legalisation of informal buildings continues and must close by the end of 2028. Between April and July 2026 ASHK local offices handled 46,931 applications, with 43,681 positive decisions. Municipalities cooperate with ASHK under DCM 435/2024.",
+    "enables_sq": [
+      "Pronarët e ndërtimeve pa leje që kanë aplikuar mund të marrin certifikatë pronësie dhe pastaj ta shesin, ta trashëgojnë ose ta lënë peng pronën.",
+      "Familjet në fshat mund ta legalizojnë shtëpinë dhe ta regjistrojnë në kadastër."
+    ],
+    "enables_en": [
+      "Owners of informal buildings who applied can get an ownership certificate, then sell, inherit or mortgage the property.",
+      "Village families can legalise their house and register it in the cadastre."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 9482/2006 \"Për legalizimin, urbanizimin dhe integrimin e ndërtimeve pa leje\", i ndryshuar; VKM nr. 435, datë 26.6.2024",
+      "number": "9482/2006",
+      "adopted": "2006",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "The deadline to complete legalisation is end-2028. The EU calls the process slow.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (Cluster 5)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "E drejta e pronës për të gjithë – lajme mbi legalizimet",
+        "url": "https://www.edrejtaime.org/lajme",
+        "kind": "ngo"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The law number 9482/2006 is from prior knowledge and was not re-verified this session. This is not an EU-acquis law; it is included because of its property-rights benchmark (Chapter 23) and its importance to rural owners."
+  }
+]

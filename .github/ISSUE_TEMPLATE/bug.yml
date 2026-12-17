@@ -1,0 +1,16 @@
+name: Problem në aplikacion / App bug
+description: Diçka nuk funksionon ose duket keq. / Something doesn't work or looks wrong.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Çfarë ndodhi? / What happened?
+      description: Hapat, çfarë prisje dhe çfarë pe. / Steps, what you expected and what you saw.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Faqja dhe pajisja / Page and device
+      placeholder: /timeline · iPhone 15, Safari

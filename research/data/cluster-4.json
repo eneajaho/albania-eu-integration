@@ -1,0 +1,2051 @@
+[
+  {
+    "cluster": 4,
+    "status_note": "Repeals Law 7/2017. Old fixed-price PPAs convert to CfDs only once ERE declares the day-ahead market liquid (not yet, June 2026). No RED III transposition found.",
+    "notes": "Number, adoption date and content read in the official text. Gazette number and in-force date (15 days after publication) come from secondary sources.",
+    "id": "renewables-law-24-2023",
+    "chapters": [
+      15
+    ],
+    "areas": [
+      "energy",
+      "business"
+    ],
+    "who": [
+      "investors",
+      "businesses",
+      "citizens"
+    ],
+    "title_sq": "Ligji i ri për energjinë e rinovueshme: ankande, kontrata për diferencë dhe garanci origjine",
+    "title_en": "New renewables law: auctions, contracts for difference and guarantees of origin",
+    "summary_sq": "Ligji 24/2023 zëvendësoi tarifat fikse me ankande konkurruese dhe hapi rrugën për vetëprodhuesit, komunitetet e energjisë dhe garancitë e origjinës. Është baza ligjore për gjithë skemat e reja të diellit dhe erës.",
+    "summary_en": "Law 24/2023 replaced fixed feed-in tariffs with competitive auctions and set the legal basis for self-producers, energy communities and guarantees of origin. It is the legal base for all new solar and wind schemes.",
+    "enables_sq": [
+      "Investitorët mund të marrin mbështetje për parqe diellore ose me erë vetëm duke fituar ankand (kontratë për diferencë ose prim).",
+      "Prodhuesit e energjisë së gjelbër mund të marrin garanci origjine nga ERE dhe t'ia shesin blerësve që duan energji 'të gjelbër'.",
+      "Familjet dhe bizneset mund të bëhen vetëprodhues deri në 500 kW, edhe me panel në pronësi të një pale të tretë.",
+      "Banorët e të njëjtit pallat mund të ndajnë energjinë e prodhuar bashkë."
+    ],
+    "enables_en": [
+      "Investors can win support for solar or wind parks only through competitive auctions (contract for difference or premium).",
+      "Green-power producers can get guarantees of origin from ERE and sell them to buyers who want certified green electricity.",
+      "Households and businesses can become self-producers up to 500 kW, including with a panel owned by a third party.",
+      "Residents of the same apartment block can share the power they produce."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 24/2023 \"Për nxitjen e përdorimit të energjisë nga burimet e rinovueshme\"",
+      "number": "24/2023",
+      "adopted": "2023-03-23",
+      "in_force": "2023-04-29",
+      "gazette": "Fletorja Zyrtare nr. 64/2023",
+      "eu_act": "Directive (EU) 2018/2001 (RED II), partially"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "ERE – text of Law 24/2023",
+        "url": "https://www.ere.gov.al/images/files/2023/06/06/ligj_nr._24_dt._23.3.2023.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "KPMG Albania – New law on promotion of the use of energy from renewable sources",
+        "url": "https://kpmg.com/al/en/home/insights/2023/05/new-law-on--promotion-of-the-use-of-energy-from-renewable-source.html",
+        "kind": "other"
+      },
+      {
+        "title": "Energy Community Secretariat – Annual Implementation Report 2025, Albania",
+        "url": "https://www.energy-community.org/dam/jcr:3e3eef90-0f2e-4140-844b-31202aceb22f/Albania_IR25CP.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Existing net-metering users switch once ERE sets the annual buy-back price; media report net billing from 2027-01-01. Law 59/2026 ends schemes without separate metering after 2026-12-31. On 2026-12-11 the government reportedly raised the reference price to 100% of the household tariff for use up to 700 kWh/month.",
+    "notes": "VKM number, date and content read in the official text; EC 2026 confirms adoption in May 2026. The 11.12.2026 amendment (decision number unknown) and the 2027 switch date are media-only. The two-way meter is at the producer's cost.",
+    "id": "prosumers-net-billing-2026",
+    "chapters": [
+      15
+    ],
+    "areas": [
+      "energy",
+      "consumer"
+    ],
+    "who": [
+      "citizens",
+      "businesses",
+      "consumers"
+    ],
+    "title_sq": "Panele diellore në shtëpi ose biznes: tepricën e shet në rrjet me faturim neto",
+    "title_en": "Solar panels at home or work: sell your surplus to the grid with net billing",
+    "summary_sq": "VKM 368/2026 vendos rregullat për vetëprodhuesit: lidhjen në rrjet dhe kompensimin me 'faturim neto'. Energjia që fut në rrjet llogaritet në lekë dhe teprica kalon si kredi në faturën e muajit tjetër.",
+    "summary_en": "Decision 368/2026 sets the grid-connection rules and the 'net billing' compensation for self-producers. Power you feed into the grid is valued in lek and any surplus becomes a credit on next month's bill.",
+    "enables_sq": [
+      "Çdo familje ose biznes i lidhur në rrjetin e shpërndarjes mund të vendosë panele deri në 500 kW, sa konsumi mesatar i 2 viteve të fundit.",
+      "Teprica e energjisë kthehet në kredit në lekë në faturën e muajit pasardhës (në fund të vitit mbartet deri në 20% të vlerës së futur në rrjet).",
+      "Disa banorë të të njëjtës ndërtesë mund ta prodhojnë dhe konsumojnë energjinë bashkërisht.",
+      "Aplikimi për lidhje do të bëhet online: OSSH duhet të hapë portalin brenda 6 muajve."
+    ],
+    "enables_en": [
+      "Any household or business on the distribution grid can install panels up to 500 kW, sized to its average use over the last 2 years.",
+      "Surplus power becomes a lek credit on the next month's bill (at year end up to 20% of the injected value carries over).",
+      "Several residents of the same building can produce and use power jointly.",
+      "Connection requests move online: the distribution operator must open an application portal within 6 months."
+    ],
+    "law": {
+      "name_sq": "VKM nr. 368, datë 20.5.2026 \"Për miratimin e rregullave dhe procedurave të lidhjes në rrjetin e shpërndarjes për vetëprodhuesit e energjisë së rinovueshme dhe të skemës së kompensimit të tyre, bazuar në metodologjinë e faturimit neto\"",
+      "number": "VKM 368/2026",
+      "adopted": "2026-05-20",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive (EU) 2018/2001 Art. 21; Directive (EU) 2019/944 (active customers)"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "ERE – text of VKM 368/2026",
+        "url": "https://www.ere.gov.al/old/images/files/2026/07/20/vendim-2026-05-20-368.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "Monitor.al – Fotovoltaikët: kompensimi kalon nga kWh në kredit",
+        "url": "https://www.monitor.al/fotovoltaiket-ndryshon-skema-per-veteprodhuesit-kompensimi-kalon-nga-kwh-te-ai-ne-kredit/",
+        "kind": "media"
+      },
+      {
+        "title": "Albeu – 24 decisions approved by the government (11.12.2026)",
+        "url": "https://www.albeu.com/english/from-renewable-energy-to-investment-in-himara-24-decisions-approved-by-the-government/1137634/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Guideline adopted 2026-06-29; ERE's operating regulation was in public consultation from September 2026 and is not yet approved. No community operates yet.",
+    "notes": "Guideline confirmed by EC 2026 (no number). ERE draft details from one media source.",
+    "id": "energy-communities-2026",
+    "chapters": [
+      15
+    ],
+    "areas": [
+      "energy"
+    ],
+    "who": [
+      "citizens",
+      "businesses",
+      "public-sector"
+    ],
+    "title_sq": "Komunitetet e energjisë: fqinjët, bizneset dhe bashkitë prodhojnë energji bashkë",
+    "title_en": "Energy communities: neighbours, firms and municipalities can produce power together",
+    "summary_sq": "Një udhëzim ministror i qershorit 2026 përcakton si krijohen komunitetet e energjisë së rinovueshme, dhe ERE ka hedur në konsultim rregulloren për regjistrimin e tyre. Ligji 59/2026 shton edhe 'komunitetet qytetare të energjisë'.",
+    "summary_en": "A June 2026 ministerial guideline sets out how renewable energy communities are formed, and ERE has put the registration rules out for consultation. Law 59/2026 also adds 'citizen energy communities'.",
+    "enables_sq": [
+      "Grupe qytetarësh, biznese të vogla ose bashki mund të krijojnë një komunitet që prodhon, ruan dhe konsumon energji të rinovueshme bashkë.",
+      "Komuniteti regjistrohet te ERE, e cila vendos brenda 10 ditëve pune (sipas draftit).",
+      "Komunitetet mbi 100 kW duhet të paraqesin plan biznesi 5-vjeçar."
+    ],
+    "enables_en": [
+      "Groups of citizens, small firms or municipalities can form a community that produces, stores and uses renewable power jointly.",
+      "The community registers with ERE, which decides within 10 working days (per the draft).",
+      "Communities above 100 kW must submit a 5-year business plan."
+    ],
+    "law": {
+      "name_sq": "Udhëzim ministror për krijimin e komuniteteve të energjisë së rinovueshme (29.6.2026); projektrregullore e ERE",
+      "number": null,
+      "adopted": "2026-06-29",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive (EU) 2018/2001 Art. 22; Directive (EU) 2019/944 (citizen energy communities)"
+    },
+    "status": "draft",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "pv magazine – Albania moves closer to renewable energy communities (23.9.2026)",
+        "url": "https://www.pv-magazine.com/2026/09/23/albania-moves-closer-to-renewable-energy-communities/",
+        "kind": "media"
+      },
+      {
+        "title": "Energy Community Secretariat – Annual Implementation Report 2025, Albania",
+        "url": "https://www.energy-community.org/dam/jcr:3e3eef90-0f2e-4140-844b-31202aceb22f/Albania_IR25CP.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "No new auction awarded in 2025–2026. The Reform Agenda requires an auction plan of at least 600 MW for 2025–2027.",
+    "notes": "VKM 695/2024 cited in the EU RGF annex; auction volumes and prices from trade media; 860 MW total from EC 2025.",
+    "id": "renewable-auctions",
+    "chapters": [
+      15
+    ],
+    "areas": [
+      "energy",
+      "business"
+    ],
+    "who": [
+      "investors",
+      "businesses"
+    ],
+    "title_sq": "Ankande për parqe diellore dhe me erë, së shpejti edhe me bateri",
+    "title_en": "Auctions for solar and wind parks, soon with battery storage",
+    "summary_sq": "Që nga 2020 Shqipëria ka ndarë rreth 860 MW energji të rinovueshme me ankande. VKM 695/2024 rregullon procedurën, dhe një urdhër i dhjetorit 2024 planifikon të paktën 300 MW të tjera deri në 2027.",
+    "summary_en": "Since 2020 Albania has awarded about 860 MW of renewables through auctions. Decision 695/2024 sets the procedure, and a December 2024 order plans at least 300 MW more by 2027.",
+    "enables_sq": [
+      "Investitorët (vendas dhe të huaj) mund të konkurrojnë për kontrata 15-vjeçare blerjeje për energjinë diellore ose të erës.",
+      "Ankandi i ardhshëm diellor do të përfshijë edhe bateri ruajtjeje (i planifikuar fund 2026 ose fillim 2027).",
+      "Shembuj: diellor Karavasta 140 MW (2020), Spitallë 100 MW (2021), erë 222 MW (2023), diellor 284 MW (2024)."
+    ],
+    "enables_en": [
+      "Domestic and foreign investors can compete for 15-year offtake contracts for solar or wind power.",
+      "The next solar auction will include battery storage (planned end-2026 or early 2027).",
+      "Past rounds: Karavasta solar 140 MW (2020), Spitallë 100 MW (2021), wind 222 MW (2023), solar 284 MW (2024)."
+    ],
+    "law": {
+      "name_sq": "VKM nr. 695, datë 13.11.2024, për masat mbështetëse dhe procedurat për impiantet e mëdha të energjisë së rinovueshme",
+      "number": "VKM 695/2024",
+      "adopted": "2024-11-13",
+      "in_force": null,
+      "gazette": "Fletorja Zyrtare nr. 194/2024",
+      "eu_act": "Directive (EU) 2018/2001; State aid guidelines (CEEAG) via Energy Community"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "European Commission – Reform and Growth Facility, Albania payment-request assessment annex C(2026)3166",
+        "url": "https://enlargement.ec.europa.eu/document/download/4ad8dbec-d1fd-4d2d-880b-f9710b435042_en",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4.11.2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "pv magazine – Albania's 300 MW solar tender attracts lowest bid of €0.0397/kWh",
+        "url": "https://www.pv-magazine.com/2024/07/12/albanias-300-mw-solar-tender-attracts-lowest-bid-of-e0-0397-kwh/",
+        "kind": "media"
+      },
+      {
+        "title": "pv magazine – Albania's next solar auction to include storage",
+        "url": "https://www.pv-magazine.com/2026/10/06/albanias-next-solar-auction-to-include-storage/",
+        "kind": "media"
+      },
+      {
+        "title": "reNEWS – Albania announces onshore wind auction winners",
+        "url": "https://renews.biz/87225/albania-announces-onshore-wind-auction-winners/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Dozens of bylaws due by July 2027. Regulated prices for households and small firms may continue until 2027-12-31. Existing storage operators had to register with ERE within 60 days.",
+    "notes": "Gazette number from a law-firm note only. Full EU market integration still needs Energy Community/Commission verification.",
+    "id": "power-sector-law-59-2026",
+    "chapters": [
+      15
+    ],
+    "areas": [
+      "energy",
+      "consumer",
+      "business"
+    ],
+    "who": [
+      "consumers",
+      "businesses",
+      "investors",
+      "citizens"
+    ],
+    "title_sq": "Ligji i ri për energjinë elektrike: ndërrim falas i furnizuesit, bateri, agregatorë dhe karikim makinash",
+    "title_en": "New electricity law: free supplier switching, storage, aggregators and EV charging",
+    "summary_sq": "Ligji 59/2026 zëvendësoi ligjin 43/2015 dhe përafron tregun me Paketën e Integrimit të Energjisë Elektrike të BE-së. Ai u jep konsumatorëve të drejta të reja dhe hap tregun për ruajtjen e energjisë dhe agregatorët.",
+    "summary_en": "Law 59/2026 replaced Law 43/2015 and aligns the market with the EU Electricity Integration Package. It gives consumers new rights and opens the market to storage and aggregators.",
+    "enables_sq": [
+      "Familjet dhe bizneset e vogla mund të ndërrojnë furnizuesin pa pagesë dhe të krahasojnë çmimet me një mjet falas të ERE-s.",
+      "Konsumatorët aktivë mund të prodhojnë, ruajnë, shesin energji dhe të marrin pjesë në 'përgjigjen e kërkesës' përmes agregatorëve, pa leje nga furnizuesi.",
+      "Bizneset mund të ndërtojnë bateri ruajtjeje (pa licencë deri në 1 MW) dhe të ofrojnë karikim për makinat elektrike.",
+      "Klientët me matës inteligjent mund të marrin oferta me çmim dinamik; varfëria energjetike njihet në ligj."
+    ],
+    "enables_en": [
+      "Households and small firms can switch supplier for free and compare offers with a free ERE price-comparison tool.",
+      "Active customers can produce, store and sell power and join demand response through aggregators, without their supplier's consent.",
+      "Firms can build battery storage (licence-free up to 1 MW) and run EV charging as a recognised activity.",
+      "Smart-meter customers can get dynamic-price offers; energy poverty is recognised in law."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 59/2026 \"Për sektorin e energjisë elektrike\"",
+      "number": "59/2026",
+      "adopted": "2026-06-18",
+      "in_force": "2026-07-15",
+      "gazette": "Fletorja Zyrtare nr. 137/2026",
+      "eu_act": "Directive (EU) 2019/944; Regulations (EU) 2019/943, 2019/941, 2019/942 (Electricity Integration Package, Energy Community Decision 2022/03/MC-EnC), partially"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "ERE – text of Law 59/2026",
+        "url": "https://www.ere.gov.al/images/files/2026/07/15/Ligj_Nr.59_dt.18.6.2026_P%C3%ABr_Sektorin_e_Energjis%C3%AB_Elektrike.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "ERE – Decision 209/2026 (entry into force)",
+        "url": "https://www.ere.gov.al/images/files/2026/07/29/Vendim_Nr_209_2026.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "Triden Law – Albania electricity sector law 59/2026",
+        "url": "https://tridenslaw.com/insights/albania-electricity-sector-law-59-2026",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Dates: day-ahead from 2023-04-11, Albania–Kosovo coupling from 2024-02-01, intraday auctions from December 2024. Coupling with the EU (SDAC via Italy or Greece) not achieved; Reform Agenda step due December 2025 missed. CACM in force from 2026-07-01.",
+    "notes": "Market dates confirmed by the Energy Community and the EC. ERE decision numbers from the EU RGF annex. In 2024 day-ahead volume was about 12% of consumption.",
+    "id": "alpex-power-exchange-coupling",
+    "chapters": [
+      15,
+      21
+    ],
+    "areas": [
+      "energy",
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Bursa e energjisë ALPEX: tregtim ditor dhe brenda ditës, i bashkuar me Kosovën",
+    "title_en": "ALPEX power exchange: day-ahead and intraday trading, coupled with Kosovo",
+    "summary_sq": "ALPEX, bursa e përbashkët e OST dhe KOSTT, nisi tregun e ditës në avancë në prill 2023. Tregjet e Shqipërisë dhe Kosovës u bashkuan më 1 shkurt 2024, dhe në dhjetor 2024 nisën ankandet brenda ditës. ERE ka miratuar kodet e BE-së për ndarjen e kapaciteteve dhe balancimin.",
+    "summary_en": "ALPEX, the joint exchange of the Albanian and Kosovo grid operators, launched day-ahead trading in April 2023. The Albanian and Kosovo markets coupled on 1 February 2024, and intraday auctions started in December 2024. ERE has adopted the EU network codes on capacity allocation and balancing.",
+    "enables_sq": [
+      "Prodhuesit, furnizuesit dhe tregtarët mund të blejnë e shesin energji elektrike çdo ditë në një bursë të hapur me çmime publike.",
+      "Ofertat e Shqipërisë dhe Kosovës përputhen në një treg të vetëm (tregu i parë i bashkuar në Komunitetin e Energjisë).",
+      "Nga dhjetori 2024 mund të korrigjohen pozicionet me 3 ankande brenda ditës; produktet 15-minutëshe po vijnë me platformën Nord Pool.",
+      "Çmimi i ALPEX përdoret tani edhe si bazë për çmimin e blerjes nga vetëprodhuesit."
+    ],
+    "enables_en": [
+      "Producers, suppliers and traders can buy and sell power daily on an open exchange with public prices.",
+      "Albanian and Kosovo bids clear in one coupled market (the first market coupling in the Energy Community).",
+      "Since December 2024 traders can adjust positions in 3 intraday auctions a day; 15-minute products are coming with the Nord Pool platform.",
+      "The ALPEX price is now also the reference for the buy-back price paid to self-producers."
+    ],
+    "law": {
+      "name_sq": "Vendimet e ERE për rregullat e tregut ALPEX (dhjetor 2024), nr. 45/2025 (produkte 15-minutëshe), nr. 93/2025 (CACM), nr. 291/2025 (balancimi); mbi bazën e ligjit 43/2015, tani ligji 59/2026",
+      "number": null,
+      "adopted": "2023-04-11",
+      "in_force": "2024-02-01",
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2015/1222 (CACM); Regulation (EU) 2017/2195 (balancing); Regulation (EU) 2019/943"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "Energy Community – ALPEX day-ahead market goes live (12.4.2023)",
+        "url": "https://www.energy-community.org/news/Energy-Community-News/2023/04/12.html",
+        "kind": "eu"
+      },
+      {
+        "title": "Energy Community – Albania–Kosovo market coupling (1.2.2024)",
+        "url": "https://www.energy-community.org/news/Energy-Community-News/2024/02/01.html",
+        "kind": "eu"
+      },
+      {
+        "title": "ALPEX – ALPEX and Nord Pool launch strategic cooperation (10.9.2026)",
+        "url": "https://alpex.al/2026/09/10/alpex-and-nord-pool-launch-strategic-cooperation-for-market-grouth-and-regional-integration/",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4.11.2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Reform and Growth Facility, Albania payment-request assessment annex C(2026)3166",
+        "url": "https://enlargement.ec.europa.eu/document/download/4ad8dbec-d1fd-4d2d-880b-f9710b435042_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Water utilities and special-status customers stay regulated. Low-voltage regulation is not EIP-compliant (EC 2026).",
+    "notes": "Order number and roadmap confirmed by the EU RGF annex and EC 2025; prices from media.",
+    "id": "business-electricity-free-market",
+    "chapters": [
+      15
+    ],
+    "areas": [
+      "energy",
+      "business",
+      "competition"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Bizneset e lidhura në tension të mesëm blejnë energji në tregun e lirë",
+    "title_en": "Businesses on medium voltage now buy power on the free market",
+    "summary_sq": "Me Urdhrin 322/2024, klientët në 10 kV kaluan në tregun e lirë nga 1 janari 2025 dhe ata në 6 kV nga 1 janari 2026. Vetëm klientët në tension të ulët (0.4 kV) mbeten me tarifë të rregulluar, deri në fund të 2027-s.",
+    "summary_en": "Under Order 322/2024, 10 kV customers moved to the free market on 1 January 2025 and 6 kV customers on 1 January 2026. Only low-voltage (0.4 kV) customers stay on regulated tariffs, until the end of 2027.",
+    "enables_sq": [
+      "Rreth 2,300 biznese në 6 kV mund (dhe duhet) të zgjedhin vetë furnizuesin dhe të negociojnë çmimin.",
+      "Në treg ka rreth 40 furnizues të licencuar; ndërrimi i furnizuesit është falas.",
+      "Kush nuk gjen furnizues kalon te furnizuesi i mundësisë së fundit (18.26 lekë/kWh në 2026)."
+    ],
+    "enables_en": [
+      "About 2,300 businesses on 6 kV can (and must) choose their own supplier and negotiate a price.",
+      "About 40 licensed suppliers are active; switching is free.",
+      "Those without a contract go to the supplier of last resort (18.26 lek/kWh in 2026)."
+    ],
+    "law": {
+      "name_sq": "Urdhër i Ministrit të Infrastrukturës dhe Energjisë nr. 322, datë 30.12.2024, për hartën e çrregullimit të tregut; ligji 59/2026, neni 135",
+      "number": "Urdhër 322/2024",
+      "adopted": "2024-12-30",
+      "in_force": "2025-01-01",
+      "gazette": null,
+      "eu_act": "Directive (EU) 2019/944 (free price setting)"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "European Commission – Reform and Growth Facility, Albania payment-request assessment annex C(2026)3166",
+        "url": "https://enlargement.ec.europa.eu/document/download/4ad8dbec-d1fd-4d2d-880b-f9710b435042_en",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4.11.2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Monitor.al – ERE: klientët në 6 kV të dalin në treg të lirë nga 1 janari 2026",
+        "url": "https://www.monitor.al/ere-klientet-e-lidhur-ne-6-kv-te-marrin-masa-per-te-dale-ne-treg-te-lire-nga-1-janari-2026/",
+        "kind": "media"
+      },
+      {
+        "title": "ACP – çmimi i furnizuesit të mundësisë së fundit 2026",
+        "url": "https://acp.al/news/29498/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Disclosure rules and a residual-mix calculation are still missing (Energy Community 2025); the related Reform Agenda step was not met on time.",
+    "notes": "Confirmed by EC 2025; ERE decision number not found.",
+    "id": "guarantees-of-origin-electronic",
+    "chapters": [
+      15
+    ],
+    "areas": [
+      "energy",
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Garancitë elektronike të origjinës: provë që energjia është e gjelbër",
+    "title_en": "Electronic guarantees of origin: proof that your power is green",
+    "summary_sq": "Në dhjetor 2024 ERE miratoi rregulloren për transferimin, shlyerjen dhe anulimin e garancive të origjinës dhe ngriti një regjistër elektronik të hapur për të gjithë pjesëmarrësit në treg.",
+    "summary_en": "In December 2024 ERE adopted the rules on transferring, redeeming and cancelling guarantees of origin, and set up an electronic registry open to all market participants.",
+    "enables_sq": [
+      "Prodhuesit e energjisë së rinovueshme mund të shesin certifikata 'energji e gjelbër' veçmas nga vetë energjia.",
+      "Bizneset (p.sh. eksportuesit) mund të vërtetojnë para klientëve evropianë se përdorin energji të rinovueshme.",
+      "Garancitë e BE-së dhe të Komunitetit të Energjisë njihen në Shqipëri."
+    ],
+    "enables_en": [
+      "Renewable producers can sell 'green power' certificates separately from the electricity itself.",
+      "Businesses (e.g. exporters) can prove to EU clients that they use renewable power.",
+      "EU and Energy Community guarantees are recognised in Albania."
+    ],
+    "law": {
+      "name_sq": "Rregullorja e ERE për transferimin, shlyerjen dhe anulimin e garancive të origjinës (dhjetor 2024), mbi bazën e ligjit 24/2023",
+      "number": null,
+      "adopted": "2024-12",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive (EU) 2018/2001 Art. 19"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4.11.2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Energy Community Secretariat – Annual Implementation Report 2025, Albania",
+        "url": "https://www.energy-community.org/dam/jcr:3e3eef90-0f2e-4140-844b-31202aceb22f/Albania_IR25CP.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Reform and Growth Facility, Albania payment-request assessment annex C(2026)3166",
+        "url": "https://enlargement.ec.europa.eu/document/download/4ad8dbec-d1fd-4d2d-880b-f9710b435042_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Passed 74–9; not yet published in the gazette as of 2026-12-14. Bylaws, the efficiency obligation scheme and the fund's rules still to come. Whether it repeals Law 124/2015 is unconfirmed.",
+    "notes": "Vote confirmed by media; ATA page known only via search snippet. Benefit details come from the minister's statements, not the final text.",
+    "id": "energy-efficiency-law-2026",
+    "chapters": [
+      15
+    ],
+    "areas": [
+      "energy",
+      "consumer"
+    ],
+    "who": [
+      "citizens",
+      "businesses",
+      "public-sector"
+    ],
+    "title_sq": "Ligji i ri për eficiencën e energjisë dhe Fondi i Energjisë",
+    "title_en": "New energy efficiency law and an Energy Fund",
+    "summary_sq": "Kuvendi miratoi më 10 dhjetor 2026 ligjin e ri 'Për eficiencën energjetike', që synon përafrim të plotë me direktivën e BE-së. Ai krijon një fond për të financuar kursimin e energjisë dhe mbështetje për familjet me të ardhura të ulëta.",
+    "summary_en": "Parliament passed the new energy efficiency law on 10 December 2026, aiming at full alignment with the EU directive. It creates a fund to finance energy savings and support for low-income households.",
+    "enables_sq": [
+      "Familjet me të ardhura të ulëta do të mund të marrin mbështetje për izolim, pajisje me konsum të ulët dhe financim më të lehtë.",
+      "Bashkitë dhe institucionet do të mund të financojnë rinovime ndërtesash nga Fondi i Energjisë.",
+      "Prokurimi publik do të përfshijë kritere të eficiencës së energjisë."
+    ],
+    "enables_en": [
+      "Low-income households should be able to get support for insulation, efficient appliances and easier finance.",
+      "Municipalities and institutions should be able to fund building renovation from the Energy Fund.",
+      "Public procurement will include energy efficiency criteria."
+    ],
+    "law": {
+      "name_sq": "Ligj \"Për eficiencën energjetike\" (miratuar në Kuvend më 10.12.2026)",
+      "number": null,
+      "adopted": "2026-12-10",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive (EU) 2023/1791 (Energy Efficiency Directive, recast)"
+    },
+    "status": "adopted",
+    "sources": [
+      {
+        "title": "Fjala.al – projektligjet e miratuara në Kuvend (10.12.2026)",
+        "url": "https://fjala.al/seanca-maratone-projektligjet-dhe-pr-vendimet-e-miratuara-diten-e-sotme-ne-kuvend/",
+        "kind": "media"
+      },
+      {
+        "title": "ATA – Karakaçi: Fondi për eficiencën e energjisë do të financojë investimet për kursimin energjetik",
+        "url": "https://ata.gov.al/2026/12/10/karakaci-fondi-per-eficiencen-e-energjise-do-te-financoje-investimet-per-kursimin-energjetik/",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "In force 15 days after publication. Relationship to the earlier Law 116/2016 not fully confirmed.",
+    "notes": null,
+    "id": "buildings-energy-performance-37-2025",
+    "chapters": [
+      15
+    ],
+    "areas": [
+      "energy",
+      "property"
+    ],
+    "who": [
+      "citizens",
+      "businesses",
+      "public-sector"
+    ],
+    "title_sq": "Certifikata e performancës energjetike për ndërtesat",
+    "title_en": "Energy performance certificates for buildings",
+    "summary_sq": "Ligji 37/2025 përafron rregullat për performancën energjetike të ndërtesave me direktivën e BE-së. Bashkë me të u miratua strategjia afatgjatë e rinovimit të ndërtesave (VKM 125/2025).",
+    "summary_en": "Law 37/2025 aligns the rules on buildings' energy performance with the EU directive. A long-term building renovation strategy (Decision 125/2025) was approved alongside it.",
+    "enables_sq": [
+      "Blerësit dhe qiramarrësit mund të shohin certifikatën energjetike të një banese ose zyre para se ta marrin.",
+      "Familjet në varfëri energjetike përcaktohen ligjërisht, gjë që hap rrugën për skema mbështetjeje.",
+      "Inspektimet e sistemeve të ngrohjes dhe kondicionimit nisin nga 2027."
+    ],
+    "enables_en": [
+      "Buyers and tenants can see a flat's or office's energy certificate before signing.",
+      "Energy-poor households get a legal definition, opening the way for targeted support.",
+      "Inspections of heating and air-conditioning systems start in 2027."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 37/2025 \"Për performancën energjetike të ndërtesave\"",
+      "number": "37/2025",
+      "adopted": "2025-06-16",
+      "in_force": null,
+      "gazette": "Fletorja Zyrtare nr. 119/2025",
+      "eu_act": "Directive (EU) 2024/1275 (EPBD recast), partially"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "Kuvendi – text of Law 37/2025",
+        "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202506240828173355ligj%20nr.%2037,%20dt.%2016.6.2025.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "Fletorja Zyrtare nr. 119/2025",
+        "url": "https://qbz.gov.al/alfresco/webdav/FZ/2025/119/FZ-2025-119.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4.11.2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Product-specific bylaws were still pending per the Energy Community (2025); enforcement capacity weak (EC 2026).",
+    "notes": "Which product groups are already covered depends on bylaws; one media report says 17 categories were made mandatory (date unconfirmed).",
+    "id": "energy-labelling-52-2024",
+    "chapters": [
+      15
+    ],
+    "areas": [
+      "energy",
+      "consumer"
+    ],
+    "who": [
+      "consumers",
+      "businesses"
+    ],
+    "title_sq": "Etiketa energjetike A–G si në BE për pajisjet",
+    "title_en": "EU-style A–G energy labels on appliances",
+    "summary_sq": "Ligji 52/2024 zëvendësoi ligjin 68/2012 dhe përafron etiketimin energjetik me rregulloren e BE-së 2017/1369 (shkalla A–G).",
+    "summary_en": "Law 52/2024 replaced Law 68/2012 and aligns energy labelling with EU Regulation 2017/1369 (the A–G scale).",
+    "enables_sq": [
+      "Blerësit mund të krahasojnë konsumin e frigoriferëve, lavatriçeve, llambave etj. me të njëjtën etiketë si në BE.",
+      "Shitësit dhe importuesit duhet të vendosin etiketën e saktë në pajisjet që shesin."
+    ],
+    "enables_en": [
+      "Shoppers can compare the consumption of fridges, washing machines, lamps etc. with the same label used in the EU.",
+      "Sellers and importers must show the correct label on the appliances they sell."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 52/2024 \"Për etiketimin e produkteve të lidhura me energjinë\"",
+      "number": "52/2024",
+      "adopted": "2024-05-16",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2017/1369 (energy labelling)"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "SASPAC – Ligji nr. 52/2024 për etiketimin e produkteve të lidhura me energjinë",
+        "url": "https://saspac.gov.al/ligji-nr-52-2024-per-etiketimin-e-produkteve-te-lidhura-me-energjine/",
+        "kind": "official"
+      },
+      {
+        "title": "Energy Community Secretariat – Annual Implementation Report 2025, Albania",
+        "url": "https://www.energy-community.org/dam/jcr:3e3eef90-0f2e-4140-844b-31202aceb22f/Albania_IR25CP.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "cluster": 4,
+    "status_note": "EC 2026 says biofuels legislation including sustainability criteria was adopted in June 2026 (likely implementing acts). Biomass criteria for power and heat still missing.",
+    "notes": "EC 2025 confirms Parliament passed the law in June 2025; number and date from FAOLEX; blending percentages from media only.",
+    "id": "biofuels-law-46-2025",
+    "chapters": [
+      15,
+      27
+    ],
+    "areas": [
+      "energy",
+      "transport",
+      "environment"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Biokarburantet: një pjesë e karburantit në transport duhet të jetë e rinovueshme",
+    "title_en": "Biofuels: a share of transport fuel must be renewable",
+    "summary_sq": "Ligji 46/2025 për biokarburantet dhe karburantet e rinovueshme në transport detyron furnizuesit me karburant të përziejnë një pjesë të rinovueshme dhe vendos kritere qëndrueshmërie.",
+    "summary_en": "Law 46/2025 on biofuels and renewable transport fuels obliges fuel suppliers to blend a renewable share and sets sustainability criteria.",
+    "enables_sq": [
+      "Prodhuesit dhe importuesit e biokarburanteve kanë një treg të garantuar te furnizuesit me karburant.",
+      "Furnizuesit me karburant duhet të sigurojnë të paktën rreth 1% karburant të rinovueshëm nga 2026, duke u rritur drejt 7% deri në 2030 (sipas medias)."
+    ],
+    "enables_en": [
+      "Biofuel producers and importers get a guaranteed market among fuel suppliers.",
+      "Fuel suppliers must supply at least about 1% renewable fuel from 2026, rising towards 7% by 2030 (per media)."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 46/2025 për prodhimin, transportin, tregtimin dhe përdorimin e biokarburanteve dhe karburanteve të tjera të rinovueshme në transport",
+      "number": "46/2025",
+      "adopted": "2025-06-26",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive (EU) 2018/2001 (transport provisions)"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "FAOLEX – Albania country profile (Law 46/2025)",
+        "url": "https://www.fao.org/faolex/country-profiles/general-profile/en/?iso3=ALB",
+        "kind": "ngo"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4.11.2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Reform and Growth Facility, Albania payment-request assessment annex C(2026)3166",
+        "url": "https://enlargement.ec.europa.eu/document/download/4ad8dbec-d1fd-4d2d-880b-f9710b435042_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Approved by the government on 2026-09-16 and sent to Parliament. EC 2026 says it 'was adopted within September 2026', which probably refers to the government; final vote not confirmed.",
+    "notes": "Status unclear between sources.",
+    "id": "oil-security-stocks-law",
+    "chapters": [
+      15
+    ],
+    "areas": [
+      "energy",
+      "security"
+    ],
+    "who": [
+      "businesses",
+      "consumers"
+    ],
+    "title_sq": "Rezervat strategjike të naftës: 90 ditë furnizim për kriza",
+    "title_en": "Strategic oil stocks: 90 days of supply for emergencies",
+    "summary_sq": "Qeveria miratoi në shtator 2026 projektligjin për rezervat minimale të sigurisë së naftës, që krijon një Autoritet të ri dhe detyron mbajtjen e rezervave sa 90 ditë importe neto ose 61 ditë konsum.",
+    "summary_en": "In September 2026 the government approved a draft law on minimum oil security stocks, creating a new Authority and requiring reserves equal to 90 days of net imports or 61 days of consumption.",
+    "enables_sq": [
+      "Konsumatorët dhe bizneset do të kenë karburant edhe në rast ndërprerjeje furnizimi.",
+      "Tregtarët e karburantit do të paguajnë një tarifë (vlerësuar rreth 2.5 lekë/litër) për financimin e rezervave."
+    ],
+    "enables_en": [
+      "Consumers and businesses keep access to fuel during a supply disruption.",
+      "Fuel traders will pay a levy (estimated about 2.5 lek/litre) to finance the stocks."
+    ],
+    "law": {
+      "name_sq": "Projektligj \"Për krijimin, mbajtjen dhe menaxhimin e rezervave minimale të sigurisë së naftës bruto dhe nënprodukteve të saj\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Council Directive 2009/119/EC (oil stocks)"
+    },
+    "status": "in_parliament",
+    "sources": [
+      {
+        "title": "Top Channel – Qeveria propozon krijimin e rezervave strategjike të naftës (16.9.2026)",
+        "url": "https://top-channel.tv/2026/09/16/qeveria-propozon-krijimin-e-rezervave-strategjike-te-naftes-krijohet-autoriteti-i-ri-dhe-parashikohet-tarife-mbi-karburantet/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Elbasan–Bitola 400 kV interconnector still under construction; Albania–Italy submarine link in preparation.",
+    "notes": "EC 2026 confirms a Council of Ministers decision aligning with TEN-E; number and date from media.",
+    "id": "ten-e-energy-projects-fast-permits",
+    "chapters": [
+      21,
+      15
+    ],
+    "areas": [
+      "energy",
+      "business"
+    ],
+    "who": [
+      "investors",
+      "public-sector"
+    ],
+    "title_sq": "Projektet rajonale të energjisë marrin leje brenda 42 muajve",
+    "title_en": "Regional energy projects get permits within 42 months",
+    "summary_sq": "VKM 650/2026 përafron rregullat për projektet ndërkufitare të energjisë me rregulloren TEN-E të BE-së. Projektet me interes për Komunitetin e Energjisë marrin statusin e rëndësisë kombëtare dhe një afat maksimal lejesh.",
+    "summary_en": "Decision 650/2026 aligns the rules for cross-border energy projects with the EU TEN-E Regulation. Projects of Energy Community interest get national-importance status and a maximum permitting deadline.",
+    "enables_sq": [
+      "Zhvilluesit e linjave dhe interkonjeksioneve (p.sh. linja e re 400 kV Shqipëri–Kosovë) kanë një pikë të vetme kontakti në ministri.",
+      "Leja duhet të jepet brenda rreth 42 muajve (deri 24 muaj para-aplikim + deri 18 muaj procedurë, me zgjatje 9 muaj).",
+      "Projektet mund të aplikojnë për fonde të BE-së dhe WBIF si projekte me interes rajonal."
+    ],
+    "enables_en": [
+      "Developers of power lines and interconnectors (e.g. the new 400 kV Albania–Kosovo line) get a one-stop shop at the ministry.",
+      "Permits must be decided within about 42 months (up to 24 months pre-application plus up to 18 months formal procedure, extendable by 9).",
+      "Projects can seek EU and WBIF funding as projects of regional interest."
+    ],
+    "law": {
+      "name_sq": "VKM nr. 650, datë 27.8.2026, për rregullat e zhvillimit të projekteve të infrastrukturës energjetike rajonale dhe trans-evropiane",
+      "number": "VKM 650/2026",
+      "adopted": "2026-08-27",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2022/869 (TEN-E), as adapted by the Energy Community"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "Monitor.al – Projektet energjetike rajonale: lejet deri në 42 muaj",
+        "url": "https://www.monitor.al/projektet-energjetike-rajonale-lejet-deri-ne-42-muaj-marrin-status-te-rendesise-kombetare/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Energy Community Secretariat – Annual Implementation Report 2025, Albania",
+        "url": "https://www.energy-community.org/dam/jcr:3e3eef90-0f2e-4140-844b-31202aceb22f/Albania_IR25CP.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Durrës–Rrogozhinë works at procurement stage; Rrogozhinë–Pogradec in final design; Pogradec–border at feasibility. Priority Policies Document 2027–2029 prepared March 2026.",
+    "notes": "Law numbers from a parliament aggregator (polikum.al), not the gazette; EC confirms projects and PPPs.",
+    "id": "ten-t-corridors-rail-road-financing",
+    "chapters": [
+      21,
+      14
+    ],
+    "areas": [
+      "transport"
+    ],
+    "who": [
+      "travellers",
+      "businesses",
+      "public-sector"
+    ],
+    "title_sq": "Korridori VIII hekurudhor dhe Korridori Adriatik-Jonian: financimi i ratifikuar",
+    "title_en": "Rail Corridor VIII and the Adriatic-Ionian corridor: financing ratified",
+    "summary_sq": "Shqipëria është pjesë e rrjetit trans-evropian TEN-T (korridori Ballkani Perëndimor–Mesdheu Lindor). Në dhjetor 2025 Kuvendi ratifikoi kreditë dhe grantet e BEI-t dhe BERZH-it për segmentin e parë hekurudhor Durrës–Rrogozhinë, dhe u nënshkruan 4 kontrata PPP për rrugën Milot–Fier.",
+    "summary_en": "Albania is part of the EU TEN-T network (Western Balkans–Eastern Mediterranean corridor). In December 2025 Parliament ratified EIB and EBRD loans and grants for the first rail section Durrës–Rrogozhinë, and 4 PPP contracts were signed for the Milot–Fier road.",
+    "enables_sq": [
+      "Mund të nisin tenderat për ndërtimin e hekurudhës Durrës–Rrogozhinë, pjesa e parë e lidhjes me Maqedoninë e Veriut.",
+      "Projektet në listën e prioriteteve kanë akses në grante të BE-së (WBIF) dhe në Planin e Rritjes.",
+      "Kompanitë e ndërtimit dhe investitorët PPP mund të konkurrojnë për punimet në korridore."
+    ],
+    "enables_en": [
+      "Tenders can start for the Durrës–Rrogozhinë railway, the first part of the link to North Macedonia.",
+      "Projects on the priority list can access EU grants (WBIF) and Growth Plan money.",
+      "Construction firms and PPP investors can bid for corridor works."
+    ],
+    "law": {
+      "name_sq": "Ligjet nr. 70/2025, 71/2025 dhe 72/2025 (datë 3.12.2025) për ratifikimin e marrëveshjeve me BEI dhe BERZH për hekurudhën Durrës–Rrogozhinë; VKM për Dokumentin e Politikave Prioritare 2026–2028",
+      "number": "70/2025, 71/2025, 72/2025",
+      "adopted": "2025-12-03",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2024/1679 (TEN-T guidelines)"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "polikum.al – index of laws adopted by the Albanian Parliament (search: hekurudh)",
+        "url": "https://polikum.al/legjislacioni/projektligje?tip=Ligj&enriched=1&q=hekurudh",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4.11.2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "In-force date from one law-firm source. A 00:00–06:00 ban for new drivers and a two-year inspection cycle are reported but unverified.",
+    "notes": "EC 2026 confirms the amendment and offence types. Fine amounts differ between media reports; check the gazette text.",
+    "id": "road-code-amendment-58-2026",
+    "chapters": [
+      14
+    ],
+    "areas": [
+      "transport",
+      "security"
+    ],
+    "who": [
+      "citizens",
+      "travellers"
+    ],
+    "title_sq": "Kodi Rrugor: zero alkool për shoferët e rinj, patentë deri 15 vjet",
+    "title_en": "Road Code: zero alcohol for new drivers, licences valid up to 15 years",
+    "summary_sq": "Ligji 58/2026 ndryshoi Kodin Rrugor për të ashpërsuar masat ndaj shkeljeve të rënda (alkool, shpejtësi, celular, drejtim pa patentë). U miratua bashkë me Strategjinë e Sigurisë Rrugore 2026–2030.",
+    "summary_en": "Law 58/2026 amended the Road Code to toughen penalties for serious offences (alcohol, speeding, phone use, unlicensed driving). It came with the 2026–2030 Road Safety Strategy.",
+    "enables_sq": [
+      "Patenta vlen deri në 15 vjet për mbajtësit nën 70 vjeç: më pak rinovime.",
+      "Shoferët në 2 vitet e para: 0.0 g/l alkool dhe kufij më të ulët shpejtësie (90 km/orë autostradë, 80 km/orë jashtë qytetit).",
+      "Përdorimi i celularit gjatë drejtimit: gjobë 5,000–15,000 lekë dhe pezullim patente pas 2 shkeljeve në vit; heqje e përhershme për përsëritësit me alkool mbi 0.5 g/l."
+    ],
+    "enables_en": [
+      "Driving licences are valid up to 15 years for holders under 70, meaning fewer renewals.",
+      "Drivers in their first 2 years: 0.0 g/l alcohol and lower speed limits (90 km/h motorway, 80 km/h outside towns).",
+      "Phone use while driving: 5,000–15,000 lek fine and licence suspension after 2 offences a year; permanent loss of licence for repeat drink-drivers above 0.5 g/l."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 58/2026 \"Për disa ndryshime dhe shtesa në ligjin nr. 8378, datë 22.7.1998, 'Kodi Rrugor i Republikës së Shqipërisë', i ndryshuar\"",
+      "number": "58/2026",
+      "adopted": "2026-06-17",
+      "in_force": "2026-08-07",
+      "gazette": null,
+      "eu_act": "No direct transposition; supports Transport Community Road Safety Action Plan and Directive (EU) 2006/126 (driving licences) principles"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "polikum.al – index of laws adopted by the Albanian Parliament (search: Kodi%20Rrugor)",
+        "url": "https://polikum.al/legjislacioni/projektligje?tip=Ligj&enriched=1&q=Kodi%20Rrugor",
+        "kind": "other"
+      },
+      {
+        "title": "Valore.al – Ligji i ri i Kodit Rrugor 2026: çfarë ndryshon",
+        "url": "https://valore.al/ligji-i-ri-i-kodit-rrugor-2026-cfare-ndryshon-dhe-si-ndikon-te-demshperblimi-pas-aksidentit/",
+        "kind": "other"
+      },
+      {
+        "title": "RTSH – Kuvendi miraton ndryshimet në Kodin Rrugor",
+        "url": "https://rtsh.al/kuvendi-miraton-ndryshimet-ne-kodin-rrugor-tolerance-zero-ndaj-alkoolit-per-shoferet-e-rinj-dhe-heqje-e-perjetshme-e-patentes-per-perseritesit/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Fast-tracked through Parliament. Application dates and platform-certification rules not confirmed.",
+    "notes": "EC 2026 confirms adoption in June 2026; number and date from the parliament aggregator.",
+    "id": "efti-electronic-freight-documents-60-2026",
+    "chapters": [
+      14
+    ],
+    "areas": [
+      "transport",
+      "digital",
+      "business"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Dokumentet e transportit të mallrave në formë elektronike (eFTI)",
+    "title_en": "Electronic freight transport documents (eFTI)",
+    "summary_sq": "Ligji 60/2026 përafron rregulloren e BE-së për informacionin elektronik të transportit të mallrave: autoritetet duhet të pranojnë dokumentet dixhitale nga platforma të certifikuara.",
+    "summary_en": "Law 60/2026 aligns with the EU regulation on electronic freight transport information: authorities must accept digital documents from certified platforms.",
+    "enables_sq": [
+      "Transportuesit dhe firmat e logjistikës mund t'u tregojnë policisë rrugore, doganës dhe tatimeve dokumentet e ngarkesës në formë dixhitale, pa letra.",
+      "Ofruesit e softuerit mund të certifikojnë platforma eFTI."
+    ],
+    "enables_en": [
+      "Hauliers and logistics firms can show freight documents to road police, customs and tax authorities digitally, without paper.",
+      "Software providers can get eFTI platforms certified."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 60/2026 \"Për informacionin elektronik të transportit të mallrave\"",
+      "number": "60/2026",
+      "adopted": "2026-06-17",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2020/1056 (eFTI)"
+    },
+    "status": "adopted",
+    "sources": [
+      {
+        "title": "polikum.al – index of laws adopted by the Albanian Parliament (search: transport)",
+        "url": "https://polikum.al/legjislacioni/projektligje?tip=Ligj&enriched=1&q=transport",
+        "kind": "other"
+      },
+      {
+        "title": "RTSH – Transporti i mallrave kalon në sistemin elektronik",
+        "url": "https://rtsh.al/transporti-i-mallrave-ne-shqiperi-kalon-ne-sistemin-elektronik/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Works only with partner countries that are also parties and where an e-CMR platform is used.",
+    "notes": "Single aggregator source for number and date.",
+    "id": "e-cmr-digital-waybill-59-2025",
+    "chapters": [
+      14
+    ],
+    "areas": [
+      "transport",
+      "digital",
+      "business"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Fletë-ngarkesa elektronike CMR për transportin ndërkombëtar rrugor",
+    "title_en": "Electronic CMR waybill for international road freight",
+    "summary_sq": "Me ligjin 59/2025 Shqipëria aderoi në Protokollin Shtesë të Konventës CMR për fletë-ngarkesën elektronike (e-CMR).",
+    "summary_en": "With Law 59/2025 Albania joined the Additional Protocol to the CMR Convention on the electronic consignment note (e-CMR).",
+    "enables_sq": [
+      "Kamionët që lëvizin ndërmjet Shqipërisë dhe vendeve të tjera të e-CMR mund të përdorin fletë-ngarkesë dixhitale në vend të letrës."
+    ],
+    "enables_en": [
+      "Trucks moving between Albania and other e-CMR countries can use a digital waybill instead of paper."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 59/2025 për aderimin e Republikës së Shqipërisë në Protokollin Shtesë të Konventës CMR në lidhje me fletë-ngarkesën elektronike",
+      "number": "59/2025",
+      "adopted": "2025-10-29",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Not an EU act (UNECE convention); complements Regulation (EU) 2020/1056"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "polikum.al – index of laws adopted by the Albanian Parliament (search: transport)",
+        "url": "https://polikum.al/legjislacioni/projektligje?tip=Ligj&enriched=1&q=transport",
+        "kind": "other"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "EC 2026: systems 'need to be made fully operational'. Alignment with the 2023 ITS revision (2023/2661) unconfirmed.",
+    "notes": "Instruction number not found.",
+    "id": "intelligent-transport-systems",
+    "chapters": [
+      14
+    ],
+    "areas": [
+      "transport",
+      "digital"
+    ],
+    "who": [
+      "citizens",
+      "travellers",
+      "businesses"
+    ],
+    "title_sq": "Sisteme inteligjente trafiku dhe qendra kombëtare e monitorimit",
+    "title_en": "Intelligent transport systems and a national traffic monitoring centre",
+    "summary_sq": "Shqipëria është përafruar me direktivën e BE-së për sistemet inteligjente të transportit (ITS). Një udhëzim ministror i janarit 2026 vendos rregullat, dhe Qendra Kombëtare e Monitorimit të Trafikut mbulon rreth 200 km rrugë prioritare.",
+    "summary_en": "Albania has aligned with the EU Intelligent Transport Systems (ITS) directive. A January 2026 ministerial instruction sets the rules, and the National Traffic Monitoring Centre covers about 200 km of priority roads.",
+    "enables_sq": [
+      "Shoferët dhe aplikacionet e navigimit mund të marrin informacion në kohë reale për trafikun nga një pikë kombëtare aksesi e të dhënave.",
+      "Firmat e logjistikës mund të gjejnë informacion për parkime të sigurta kamionësh."
+    ],
+    "enables_en": [
+      "Drivers and navigation apps can get real-time traffic data from a national data access point.",
+      "Logistics firms can find information on secure truck parking."
+    ],
+    "law": {
+      "name_sq": "Udhëzim i Ministrit të Infrastrukturës dhe Energjisë për vendosjen e sistemeve inteligjente të transportit (janar 2026)",
+      "number": null,
+      "adopted": "2026-01",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 2010/40/EU (ITS)"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "ACP – Monitorimi i rrugëve me kamera, gati rregullat për sistemet inteligjente të trafikut",
+        "url": "https://acp.al/news/29020/monitorimi-i-rrugeve-me-kamera-gati-rregullat-per-sistemet-inteligjente-te-trafikut/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "The split itself was due to be completed in 2026. Railway Regulatory Authority lacks capacity; no network statements or access agreements yet; accident investigation body non-operational. The 2016 Railway Code has not been replaced.",
+    "notes": "Adoption confirmed by EC 2025; law number (possibly 119/2024) seen only in a company-registry extract, so left null.",
+    "id": "railway-company-split-2024",
+    "chapters": [
+      14
+    ],
+    "areas": [
+      "transport",
+      "competition"
+    ],
+    "who": [
+      "businesses",
+      "investors",
+      "travellers"
+    ],
+    "title_sq": "Hekurudha Shqiptare ndahet: infrastruktura veç, operatori veç",
+    "title_en": "Albanian Railways split: track manager separate from train operator",
+    "summary_sq": "Në dhjetor 2024 Kuvendi ndryshoi ligjin 90/2021 që Hekurudha Shqiptare të ndahet në dy shoqëri: një administrator infrastrukture dhe një operator transporti. Kjo është kushti i BE-së për akses të barabartë në binarë.",
+    "summary_en": "In December 2024 Parliament amended Law 90/2021 so that Albanian Railways splits into two companies: an infrastructure manager and a transport operator. This is the EU precondition for equal access to the tracks.",
+    "enables_sq": [
+      "Operatorë të tjerë hekurudhorë (edhe privatë) do të mund të kërkojnë akses në binarë me kushte jo-diskriminuese.",
+      "Shërbimi i pasagjerëve mund të jepet me kontratë konkurruese shërbimi publik."
+    ],
+    "enables_en": [
+      "Other rail operators (including private ones) should be able to request track access on non-discriminatory terms.",
+      "Passenger service can be awarded through a competitive public service contract."
+    ],
+    "law": {
+      "name_sq": "Ligj për ndryshime në ligjin nr. 90/2021 \"Për ndarjen e shoqërisë 'Hekurudha Shqiptare' sh.a.\" (dhjetor 2024); Kodi Hekurudhor, ligji nr. 142/2016",
+      "number": null,
+      "adopted": "2024-12",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 2012/34/EU (single European railway area), inferred"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4.11.2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Kryeministria – projektligje të miratuara në Këshillin e Ministrave (30.10.2024)",
+        "url": "https://www.kryeministria.al/newsroom/projektligje-te-miratuara-ne-mbledhjen-e-keshillit-te-ministrave-date-30-tetor-2024/",
+        "kind": "official"
+      },
+      {
+        "title": "Ekofin – Ndahet me dysh Hekurudha Shqiptare",
+        "url": "https://ekofin.al/ndahet-me-dysh-hekurudha-shqiptare-do-krijohen-dy-shoqeri-te-vecanta/",
+        "kind": "media"
+      },
+      {
+        "title": "Transport Community – Rail Technical Committee conclusions (10.2.2026)",
+        "url": "https://www.transport-community.org/wp-content/uploads/2026/03/Conclusions-26-TC-Rail.pdf",
+        "kind": "official"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "EC 2026: full alignment with rail safety and interoperability rules still pending (vehicle register, asset management system).",
+    "notes": "Single media source for the order.",
+    "id": "rail-interoperability-standards",
+    "chapters": [
+      14
+    ],
+    "areas": [
+      "transport"
+    ],
+    "who": [
+      "businesses",
+      "public-sector"
+    ],
+    "title_sq": "Standardet teknike të BE-së për binarët e rinj",
+    "title_en": "EU technical standards for new rail infrastructure",
+    "summary_sq": "Urdhri ministror nr. 179 (botuar gusht 2026) miraton kushtet teknike të ndërveprimit për nënsistemin 'Infrastrukturë', sipas standardit të BE-së.",
+    "summary_en": "Ministerial Order 179 (published August 2026) adopts the EU technical interoperability conditions for the 'infrastructure' subsystem.",
+    "enables_sq": [
+      "Linjat e reja dhe të rindërtuara (p.sh. Durrës–Tiranë–Rinas) ndërtohen me standarde që lejojnë trena të BE-së të qarkullojnë pa përshtatje."
+    ],
+    "enables_en": [
+      "New and upgraded lines (e.g. Durrës–Tirana–Rinas) are built to standards that let EU trains run on them without adaptation."
+    ],
+    "law": {
+      "name_sq": "Urdhër i Ministrit nr. 179 \"Për kushtet teknike për ndërveprimin në lidhje me nënsistemin 'Infrastrukturë'\"",
+      "number": "Urdhër 179/2026",
+      "adopted": null,
+      "in_force": "2026-08",
+      "gazette": null,
+      "eu_act": "Commission Regulation (EU) No 1299/2014 (TSI infrastructure)"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "VoraNews – Hekurudhat shqiptare drejt standardeve të BE-së",
+        "url": "https://www.voranews.al/artikull/hekurudhat-shqiptare-drejt-standardeve-te-be-se-hyjne-ne-fuqi-rregullat-e-reja-cfare-ndrys",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Tender to launch by end-2026. EC 2026 warns of a 'serious risk' that rolling stock will not be ready when works finish (mid-2027). No passenger service yet.",
+    "notes": "Timeline and tender confirmed by EC 2026; loan-law numbers not found.",
+    "id": "durres-tirana-rinas-railway",
+    "chapters": [
+      14,
+      21
+    ],
+    "areas": [
+      "transport",
+      "tourism"
+    ],
+    "who": [
+      "travellers",
+      "citizens",
+      "investors"
+    ],
+    "title_sq": "Treni Durrës–Tiranë–Rinas dhe tenderi për operatorin e pasagjerëve",
+    "title_en": "Durrës–Tirana–Rinas train and the tender for a passenger operator",
+    "summary_sq": "Linja e rindërtuar Durrës–Tiranë dhe lidhja e re me aeroportin financohen me kredi të BERZH (të ratifikuara në janar 2025 dhe korrik 2026) dhe grante të BE-së. Më 1 qershor 2026 nisi faza e shprehjes së interesit për kontratën e shërbimit publik të pasagjerëve.",
+    "summary_en": "The rebuilt Durrës–Tirana line and the new airport link are financed by EBRD loans (ratified January 2025 and July 2026) and EU grants. On 1 June 2026 the expression-of-interest phase opened for the passenger public service contract.",
+    "enables_sq": [
+      "Udhëtarët do të mund të shkojnë me tren elektrik Tiranë–Durrës për rreth 22 minuta dhe Tiranë–aeroport për rreth 12 minuta (pritet nga mesi/fundi i 2027).",
+      "Operatorët hekurudhorë mund të konkurrojnë për një kontratë 10–15 vjeçare, duke sjellë vetë trenat."
+    ],
+    "enables_en": [
+      "Travellers should be able to ride an electric train Tirana–Durrës in about 22 minutes and Tirana–airport in about 12 minutes (expected mid/late 2027).",
+      "Rail operators can bid for a 10–15 year contract, supplying their own trains."
+    ],
+    "law": {
+      "name_sq": "Ligje ratifikimi për kreditë e BERZH (€77.5 mln, janar 2025; €11.6 mln, korrik 2026) për hekurudhën Durrës–Tiranë–Rinas",
+      "number": null,
+      "adopted": "2025-01",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EC) No 1370/2007 (public service contracts), inferred; TEN-T Regulation (EU) 2024/1679"
+    },
+    "status": "adopted",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "RTSH – Durrës–Tirana–Rinas railway operator consultation begins (9.6.2026)",
+        "url": "https://rtsh.al/rti/en/durres-tirana-rinas-railway-operator-consultation-begins-service-expected-by-end-of-2027/",
+        "kind": "media"
+      },
+      {
+        "title": "Railway Gazette – Albania plans passenger train operating concession",
+        "url": "https://www.railwaygazette.com/passenger/albania-plans-passenger-train-operating-concession/68809.article",
+        "kind": "media"
+      },
+      {
+        "title": "Shqiptarja – Kuvendi miraton huanë shtesë nga BERZH",
+        "url": "https://shqiptarja.com/lajm/hekurudha-tiranedurres-kuvendi-miraton-huane-shtese-407-milione-euro-nga-berzh",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "EC 2026: VTMIS regulation 'expected to be adopted soon'; full EMSW alignment pending; Albania still on the Paris MoU grey list.",
+    "notes": "Content from the parliament aggregator summary; EU acts inferred.",
+    "id": "maritime-code-amendment-84-2026",
+    "chapters": [
+      14
+    ],
+    "areas": [
+      "transport",
+      "digital"
+    ],
+    "who": [
+      "businesses",
+      "travellers"
+    ],
+    "title_sq": "Kodi Detar: Administratë Detare e re dhe raportim elektronik i anijeve",
+    "title_en": "Maritime Code: new Maritime Administration and electronic ship reporting",
+    "summary_sq": "Ligji 84/2026 ndryshon Kodin Detar: krijon Administratën Detare si autoritet sigurie dhe monitorimi, fut teknologji të re për monitorimin e trafikut detar dhe një sportel të vetëm elektronik për raportimin e anijeve.",
+    "summary_en": "Law 84/2026 amends the Maritime Code: it creates a Maritime Administration as the safety and monitoring authority, introduces new vessel-traffic monitoring and a single electronic window for ship reporting.",
+    "enables_sq": [
+      "Armatorët dhe agjentët detarë mund të raportojnë mbërritjen e anijeve në port në një sportel të vetëm elektronik.",
+      "Siguri më e mirë në portet shqiptare dhe monitorim i trafikut sipas praktikës së BE-së."
+    ],
+    "enables_en": [
+      "Ship operators and agents can report port calls through a single electronic window.",
+      "Better port security and EU-style vessel-traffic monitoring in Albanian waters."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 84/2026 \"Për disa shtesa dhe ndryshime në ligjin nr. 9251, datë 8.7.2004, 'Kodi Detar i Republikës së Shqipërisë', i ndryshuar\"",
+      "number": "84/2026",
+      "adopted": "2026-07-22",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 2002/59/EC (VTMIS) and European Maritime Single Window Regulation (EU) 2019/1239, inferred"
+    },
+    "status": "adopted",
+    "sources": [
+      {
+        "title": "polikum.al – index of laws adopted by the Albanian Parliament (search: detar)",
+        "url": "https://polikum.al/legjislacioni/projektligje?tip=Ligj&enriched=1&q=detar",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Law 131/2026 (26.11.2026) also accepts 2025 Paris MoU amendments.",
+    "notes": "EC 2026 and the MoU confirm membership from January 2026; law number from the aggregator. The 'grey list' benefit is an inference.",
+    "id": "mediterranean-mou-port-state-control",
+    "chapters": [
+      14
+    ],
+    "areas": [
+      "transport",
+      "security"
+    ],
+    "who": [
+      "businesses",
+      "travellers"
+    ],
+    "title_sq": "Shqipëria anëtare e plotë e Memorandumit të Mesdheut për kontrollin e anijeve",
+    "title_en": "Albania joins the Mediterranean MoU on port state control",
+    "summary_sq": "Me ligjin 69/2025 Shqipëria aderoi në Memorandumin e Mirëkuptimit të Mesdheut për kontrollin nga shteti i portit dhe u bë anëtare e plotë nga 1 janari 2026.",
+    "summary_en": "With Law 69/2025 Albania joined the Mediterranean Memorandum of Understanding on Port State Control and became a full member on 1 January 2026.",
+    "enables_sq": [
+      "Portet shqiptare inspektojnë anijet e huaja me standarde të përbashkëta mesdhetare, me të dhëna në sistemin THETIS-Med të EMSA-s.",
+      "Anijet nën flamur shqiptar kanë shans më të mirë të dalin nga 'lista gri' e Paris MoU."
+    ],
+    "enables_en": [
+      "Albanian ports inspect foreign ships to common Mediterranean standards, logging data in EMSA's THETIS-Med system.",
+      "Albanian-flagged ships get a better path off the Paris MoU 'grey list'."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 69/2025 për aderimin në Memorandumin e Mirëkuptimit të Mesdheut për kontrollin nga shteti i portit",
+      "number": "69/2025",
+      "adopted": "2025-12-03",
+      "in_force": "2026-01-01",
+      "gazette": null,
+      "eu_act": "Related to Directive 2009/16/EC (port state control); not a transposition"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "polikum.al – index of laws adopted by the Albanian Parliament (search: Portual)",
+        "url": "https://polikum.al/legjislacioni/projektligje?tip=Ligj&enriched=1&q=Portual",
+        "kind": "other"
+      },
+      {
+        "title": "Mediterranean MoU on Port State Control",
+        "url": "https://www.medmou.org/",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Promulgated by Decree 11581 of 5.8.2020. The specific act transposing Regulation 261/2004 was not identified. Vlora airport works suspended (shareholder dispute); no commercial flights there yet.",
+    "notes": "Older law kept because it remains the base of EU aviation alignment. ECAA ratification law number not confirmed.",
+    "id": "air-code-96-2020-passenger-rights",
+    "chapters": [
+      14
+    ],
+    "areas": [
+      "transport",
+      "consumer",
+      "migration-travel"
+    ],
+    "who": [
+      "travellers",
+      "businesses"
+    ],
+    "title_sq": "Kodi Ajror: rregulla të BE-së për linjat ajrore dhe të drejtat e pasagjerëve",
+    "title_en": "Air Code: EU rules for airlines and air passenger rights",
+    "summary_sq": "Kodi Ajror (ligji 96/2020) përafron rregullat e aviacionit me BE-në (siguria EASA, licencimi i linjave, siguria e aeroporteve). Shqipëria është pjesë e Zonës së Përbashkët Evropiane të Aviacionit, dhe sipas KE-së rregullat për të drejtat e pasagjerëve ajrorë janë kryesisht të përafruara.",
+    "summary_en": "The Air Code (Law 96/2020) aligns aviation rules with the EU (EASA safety, airline licensing, airport security). Albania is part of the European Common Aviation Area, and per the EC its air passenger rights rules are largely aligned.",
+    "enables_sq": [
+      "Linjat ajrore të BE-së (përfshirë ato me kosto të ulët) mund të fluturojnë nga dhe drejt Shqipërisë sipas rregullave të tregut të përbashkët ajror.",
+      "Pasagjerët kanë të drejta të ngjashme me BE-në për vonesa, anulime dhe mohim imbarkimi.",
+      "Nga 2025–2026 u shtuan rregulla zbatuese për licencat e kontrollorëve të trafikut ajror, aviacionin me avion pa motor dhe sigurinë e informacionit."
+    ],
+    "enables_en": [
+      "EU airlines (including low-cost carriers) can fly to and from Albania under common aviation market rules.",
+      "Passengers have EU-like rights on delays, cancellations and denied boarding.",
+      "In 2025–2026 implementing rules were added on air traffic controller licences, glider operations and information security."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 96/2020 \"Kodi Ajror i Republikës së Shqipërisë\"",
+      "number": "96/2020",
+      "adopted": "2020-07-23",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulations (EU) 2018/1139, (EC) 1008/2008, (EC) 1070/2009, (EU) 996/2010, (EC) 300/2008; passenger rights Regulation (EC) 261/2004 (largely aligned per EC)"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "Ministry of Infrastructure and Energy – text of Law 96/2020",
+        "url": "https://infrastruktura.gov.al/wp-content/uploads/2024/06/ligj-96-2020.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4.11.2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Drafted per EC 2026; no public consultation or Parliament entry found.",
+    "notes": "Existence confirmed by the Commission only; no text seen. Bus/coach passenger rights (Reg. 181/2011): nothing found.",
+    "id": "sea-passenger-rights-draft",
+    "chapters": [
+      14
+    ],
+    "areas": [
+      "transport",
+      "consumer"
+    ],
+    "who": [
+      "travellers"
+    ],
+    "title_sq": "Të drejtat e pasagjerëve në tragete (projektligj)",
+    "title_en": "Ferry passenger rights (draft law)",
+    "summary_sq": "Gjatë 2025–2026 qeveria hartoi një ligj për të drejtat e pasagjerëve që udhëtojnë me det, sipas rregullores së BE-së 1177/2010.",
+    "summary_en": "In 2025–2026 the government drafted a law on the rights of sea passengers, following EU Regulation 1177/2010.",
+    "enables_sq": [
+      "Pasagjerët e trageteve (p.sh. Durrës/Vlorë–Itali) do të kenë të drejtë për informacion, ndihmë, rimbursim dhe kompensim për vonesa e anulime.",
+      "Personat me lëvizshmëri të kufizuar do të kenë të drejtë për ndihmë pa pagesë."
+    ],
+    "enables_en": [
+      "Ferry passengers (e.g. Durrës/Vlora–Italy) would get rights to information, assistance, refunds and compensation for delays and cancellations.",
+      "Passengers with reduced mobility would get free assistance."
+    ],
+    "law": {
+      "name_sq": "Projektligj për të drejtat e pasagjerëve që udhëtojnë me det dhe në ujërat e brendshme",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) No 1177/2010"
+    },
+    "status": "draft",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "No carbon price or ETS law yet; EC asks for 'decisive steps' and an ETS roadmap. No accredited GHG verifier in Albania yet. Albanian electricity exports faced no CBAM cost in Q1 2026 (hydro mix).",
+    "notes": "Amendment and deadlines confirmed by EC 2026 and AKM; amending-law number not found. CBAM itself is EU law; the Albanian change is the MRV system. Related policy acts: updated NECP (Aug 2026), National Adaptation Plan (June 2026), NDC 3.0 (Sept 2026).",
+    "id": "climate-law-mrv-ets-cbam",
+    "chapters": [
+      27
+    ],
+    "areas": [
+      "environment",
+      "business",
+      "energy"
+    ],
+    "who": [
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Matja e emisioneve sipas BE-së: fabrikat dhe centralet nisin monitorimin nga 2027 (gati për CBAM)",
+    "title_en": "EU-style emissions monitoring: plants start measuring in 2027 (CBAM readiness)",
+    "summary_sq": "Në dhjetor 2025 u ndryshua ligji për ndryshimet klimatike (155/2020) për ta përafruar me sistemin e BE-së të tregtimit të emisioneve (ETS); në korrik 2026 qeveria miratoi edhe dy akte zbatuese për monitorimin, raportimin, verifikimin dhe akreditimin (MRVA).",
+    "summary_en": "In December 2025 the climate change law (155/2020) was amended to align with the EU Emissions Trading System; in July 2026 the government adopted two implementing acts on monitoring, reporting, verification and accreditation (MRVA).",
+    "enables_sq": [
+      "Centralet, industria e rëndë (çimento, çelik/ferrokrom, rafineri) dhe operatorët ajrorë duhet të dorëzojnë plan monitorimi te AKM (afati 2.12.2026) dhe të marrin leje emetimi deri më 31.12.2026.",
+      "Nga 1 janari 2027 këto kompani matin dhe raportojnë emisionet sipas standardeve të BE-së; detaria dhe ndërtesat/transporti rrugor (ETS2) nga 1 janari 2028.",
+      "Eksportuesit e çelikut, çimentos, aluminit dhe plehrave drejt BE-së mund t'u japin importuesve të dhëna të verifikuara emisionesh, siç kërkon CBAM nga 2026."
+    ],
+    "enables_en": [
+      "Power plants, heavy industry (cement, steel/ferrochrome, refineries) and aircraft operators must file monitoring plans with the environment agency (deadline 2.12.2026) and get emission permits by 31.12.2026.",
+      "From 1 January 2027 these firms measure and report emissions to EU standards; shipping and buildings/road transport (ETS2) from 1 January 2028.",
+      "Exporters of steel, cement, aluminium and fertilisers to the EU can give importers verified emissions data, as CBAM requires since 2026."
+    ],
+    "law": {
+      "name_sq": "Ligj për ndryshime në ligjin nr. 155/2020 \"Për ndryshimet klimatike\" (dhjetor 2025) dhe dy VKM zbatuese (korrik 2026)",
+      "number": null,
+      "adopted": "2025-12",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 2003/87/EC (EU ETS, MRV parts); Regulations (EU) 2018/2066 and 2018/2067; Regulation (EU) 2023/956 (CBAM, applies via EU importers)"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4.11.2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "AKM – njoftim për planet e monitorimit (neni 38/1)",
+        "url": "https://akm.gov.al/en/",
+        "kind": "official"
+      },
+      {
+        "title": "WEBECON – Albania Green Policy Report 2026",
+        "url": "https://webeconnetwork.com/wp-content/uploads/2026/11/Albania_Green_Policy_Report_2026_final__-3.pdf",
+        "kind": "ngo"
+      },
+      {
+        "title": "European Commission – Reform and Growth Facility, Albania payment-request assessment annex C(2026)3166",
+        "url": "https://enlargement.ec.europa.eu/document/download/4ad8dbec-d1fd-4d2d-880b-f9710b435042_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Bylaws due within 2 years. AKEM set up as a state company in January 2026 but has low capacity. Separate-collection targets (65% packaging recycling by 2030) are in a draft decision under consultation since March 2026; VKM 232/2026 on hospital waste adopted.",
+    "notes": "Number, date and gazette from the ministry's legal database; content from the July 2025 draft and media (final text not read). Municipalities objected over autonomy and costs.",
+    "id": "integrated-waste-law-57-2025",
+    "chapters": [
+      27
+    ],
+    "areas": [
+      "environment",
+      "public-admin"
+    ],
+    "who": [
+      "citizens",
+      "public-sector",
+      "businesses"
+    ],
+    "title_sq": "Ligji i ri për mbetjet: agjenci kombëtare, 10 zona rajonale, ndalim importi mbetjesh",
+    "title_en": "New waste law: national agency, 10 regional zones, ban on waste imports",
+    "summary_sq": "Ligji 57/2025 zëvendëson ligjin e vjetër të mbetjeve (10463/2011). Trajtimi i mbetjeve centralizohet te Agjencia Kombëtare e Ekonomisë së Mbetjeve (AKEM), bashkitë bëhen klientë të saj, dhe ndalohet importi i mbetjeve.",
+    "summary_en": "Law 57/2025 replaces the old waste law (10463/2011). Waste treatment is centralised in the National Agency for Waste Economy (AKEM), municipalities become its clients, and waste imports are banned.",
+    "enables_sq": [
+      "Bashkitë mund t'ia kalojnë trajtimin e mbetjeve AKEM-it, operatorit kombëtar, në 10 zona rajonale.",
+      "Ndalohet importi i çdo lloj mbetjeje dhe transiti i mbetjeve të rrezikshme.",
+      "Planifikohen landfille të reja (Kukës, Dibër, Berat) dhe mbyllja e 66 venddepozitimeve të papërshtatshme."
+    ],
+    "enables_en": [
+      "Municipalities can hand waste treatment to AKEM, the national operator, across 10 regional zones.",
+      "Imports of all waste and transit of hazardous waste are banned.",
+      "New landfills are planned (Kukës, Dibër, Berat) and 66 unsuitable dumps are to close."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 57/2025 \"Për menaxhimin e integruar të mbetjeve\"",
+      "number": "57/2025",
+      "adopted": "2025-10-16",
+      "in_force": null,
+      "gazette": "Fletorja Zyrtare nr. 18/2026",
+      "eu_act": "Directive 2008/98/EC (Waste Framework Directive), partially"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "Ministria e Mjedisit (oshksh.gov.al) – baza ligjore",
+        "url": "https://oshksh.gov.al/baza-ligjore/",
+        "kind": "official"
+      },
+      {
+        "title": "Reporter.al – Kuvendi miraton ligjin e ri për mbetjet pa sqaruar kostot (17.10.2025)",
+        "url": "https://www.reporter.al/2025/10/17/kuvendi-miraton-ligjin-e-ri-per-mbetjet-pa-sqaruar-kostot-financiare/",
+        "kind": "media"
+      },
+      {
+        "title": "Euronews Albania – Qeveria miraton projektligjin për menaxhimin e integruar të mbetjeve",
+        "url": "https://euronews.al/vkm-qeveria-miraton-projektligjin-per-menaxhimin-e-integruar-te-mbetjeve/",
+        "kind": "media"
+      },
+      {
+        "title": "Mjedisi Sot – Qeveria propozon objektiva të reja deri në 2045",
+        "url": "https://mjedisisot.info/reforma-per-menaxhimin-e-mbetjeve-qeveria-propozon-objektiva-te-reja-deri-ne-2045/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Law in force 15 days after publication; obligations take effect 2026-12-01. Firms already paying the plastic/packaging tax are exempt from the contribution while that tax lasts. Bylaws (scheme licensing, contribution rules) still pending; tyres not in the minimum list.",
+    "notes": "EC 2026 contradicts itself on whether implementing acts were adopted.",
+    "id": "extended-producer-responsibility-74-2025",
+    "chapters": [
+      27
+    ],
+    "areas": [
+      "environment",
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "consumers"
+    ],
+    "title_sq": "Përgjegjësia e zgjeruar e prodhuesit: kush shet ambalazh, bateri, elektronikë ose makina paguan për riciklimin",
+    "title_en": "Extended producer responsibility: whoever sells packaging, batteries, electronics or cars pays for recycling",
+    "summary_sq": "Ligji 74/2025 detyron prodhuesit dhe importuesit e produkteve që bëhen mbetje të financojnë mbledhjen dhe trajtimin e tyre, vetë ose përmes skemave kolektive të licencuara. Efektet nisin më 1 dhjetor 2026.",
+    "summary_en": "Law 74/2025 obliges producers and importers of products that become waste to finance their collection and treatment, alone or through licensed collective schemes. It takes effect on 1 December 2026.",
+    "enables_sq": [
+      "Prodhuesit dhe importuesit e ambalazheve, baterive, pajisjeve elektrike, automjeteve dhe vajrave duhet të regjistrohen në AKM përmes e-Albania dhe të raportojnë sasitë.",
+      "Ata mund të bashkohen në një skemë kolektive (SHPZP) dhe t'i paguajnë një kontribut tremujor, në vend që të mbledhin vetë mbetjet.",
+      "Konsumatorët mund t'i kthejnë falas këto produkte në fund të jetës; krijohet treg i ri për kompanitë e riciklimit.",
+      "Gjobat: 50,000–1,000,000 lekë; kush nuk paguan kontributin gjobitet me dyfishin."
+    ],
+    "enables_en": [
+      "Producers and importers of packaging, batteries, electrical equipment, vehicles and oils must register with the environment agency via e-Albania and report volumes.",
+      "They can join a licensed collective scheme and pay it a quarterly contribution instead of collecting waste themselves.",
+      "Consumers can return these products free of charge at end of life; a new market opens for recycling firms.",
+      "Fines: 50,000–1,000,000 lek; unpaid contributions are fined at double."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 74/2025 \"Për përgjegjësitë e zgjeruara të subjekteve prodhuese të produkteve që gjenerojnë mbetje\"",
+      "number": "74/2025",
+      "adopted": "2025-12-04",
+      "in_force": "2026-12-01",
+      "gazette": null,
+      "eu_act": "Directive 2008/98/EC (EPR provisions), partially; Packaging, Batteries, WEEE and ELV acquis"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "Kuvendi – text of Law 74/2025",
+        "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202512101215399344ligj%20nr.%2074,%20dt.%204.12.2025.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "cluster": 4,
+    "status_note": "EC 2026: Albania 'still needs to ban single-use plastics'. The implementing decision with the list of banned items is not adopted.",
+    "notes": "Based on the July 2025 draft; final article text not verified. Older plastic-bag decisions (2012/2018) not confirmed.",
+    "id": "plastic-bags-ban",
+    "chapters": [
+      27
+    ],
+    "areas": [
+      "environment",
+      "consumer",
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "consumers"
+    ],
+    "title_sq": "Ndalimi i qeseve të holla plastike",
+    "title_en": "Ban on thin plastic carrier bags",
+    "summary_sq": "Ligji i ri për mbetjet (57/2025, sipas draftit) ndalon qeset e lehta plastike (nën 70 mikron) dhe ato okso-degraduese, me gjoba të rënda. Plastikat njëpërdorimshe ndalohen vetëm kur qeveria të miratojë listën me VKM.",
+    "summary_en": "The new waste law (57/2025, per the draft text) bans light plastic carrier bags (under 70 microns) and oxo-degradable bags, with heavy fines. Single-use plastics are banned only once the government adopts a list by decision.",
+    "enables_sq": [
+      "Dyqanet dhe importuesit nuk mund të japin ose shesin qese të holla plastike; gjoba 3,000,000 lekë dhe sekuestrim.",
+      "Prodhuesit e qeseve të ripërdorshme ose të letrës kanë treg më të madh."
+    ],
+    "enables_en": [
+      "Shops and importers may not hand out or sell thin plastic bags; fine 3,000,000 lek plus seizure.",
+      "Makers of reusable or paper bags get a bigger market."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 57/2025 \"Për menaxhimin e integruar të mbetjeve\", nenet 49–50 (sipas projektligjit)",
+      "number": "57/2025",
+      "adopted": "2025-10-16",
+      "in_force": null,
+      "gazette": "Fletorja Zyrtare nr. 18/2026",
+      "eu_act": "Directive (EU) 2015/720 (lightweight bags); Directive (EU) 2019/904 (single-use plastics), partially"
+    },
+    "status": "adopted",
+    "sources": [
+      {
+        "title": "Projektligji për menaxhimin e integruar të mbetjeve (11.07.2025)",
+        "url": "https://qeverisjavendore.gov.al/wp-content/uploads/2025/07/PROJEKTLIGJI-I-MENAXHIMIT-TE-INTEGRUAR-TE-MBETJEVE-11.07.2025-2.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4.11.2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Commissioner Kos (14.7.2026) asked Albania to repeal it and the Strategic Investment law to close Chapter 27. No repeal as of 2026-12-14. Related: 'Mountain Package' law (March 2025), Strategic Investment law extended; protests since May 2026.",
+    "notes": "Included because it is adopted and shapes what investors can do, but it moves away from the acquis. Exact adoption date and gazette not confirmed.",
+    "id": "protected-areas-amendments-21-2024",
+    "chapters": [
+      27
+    ],
+    "areas": [
+      "environment",
+      "property",
+      "tourism"
+    ],
+    "who": [
+      "investors",
+      "citizens"
+    ],
+    "title_sq": "Ndryshimet e 2024 në ligjin për zonat e mbrojtura (të kontestuara nga BE)",
+    "title_en": "2024 changes to the protected areas law (contested by the EU)",
+    "summary_sq": "Ligji 21/2024 ndryshoi ligjin 81/2017 për zonat e mbrojtura dhe lehtësoi zhvillimin brenda tyre. Komisioni Evropian thotë se kjo përkeqësoi mbrojtjen e natyrës dhe kërkon shfuqizimin e tyre për të mbyllur Kapitullin 27.",
+    "summary_en": "Law 21/2024 amended protected areas law 81/2017 and eased development inside them. The European Commission says this worsened nature protection and wants the changes repealed before Chapter 27 can close.",
+    "enables_sq": [
+      "Investitorët mund të marrin leje për projekte (p.sh. turistike) në disa zona të mbrojtura që më parë ishin të ndaluara.",
+      "Qytetarët dhe OJF-të duhet ta dinë se këto leje janë nën vëzhgim të BE-së; mund të ndryshojnë nëse ligji shfuqizohet."
+    ],
+    "enables_en": [
+      "Investors can obtain permits for projects (e.g. tourism) in some protected areas that were previously off-limits.",
+      "Citizens and NGOs should know these permits are under EU scrutiny and may change if the amendments are repealed."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 21/2024 për disa ndryshime në ligjin nr. 81/2017 \"Për zonat e mbrojtura\"",
+      "number": "21/2024",
+      "adopted": "2024-02",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "None – the EC says it conflicts with the Habitats (92/43/EEC) and Birds (2009/147/EC) Directives"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4.11.2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Agence Europe – Albania closes its first three negotiating chapters; Commission calls on Tirana to amend environmental legislation (15.7.2026)",
+        "url": "https://agenceurope.eu/en/bulletin/article/13910/19/albania-closes-its-first-three-negotiating-chapters-and-european-commission-calls-on-tirana-to-amend-environmental-legislation",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Both laws were in public consultation during 2025–2026; the Green Tree Fund decision is adopted (number unknown). No new EIA law: EIA/SEA alignment is the EC's top Chapter 27 recommendation. Since 12.2.2026 environmental reporting to AKM goes only through e-Albania.",
+    "notes": "EU source only; no draft texts read.",
+    "id": "environment-fund-and-public-consultation-drafts",
+    "chapters": [
+      27
+    ],
+    "areas": [
+      "environment",
+      "rights"
+    ],
+    "who": [
+      "citizens",
+      "businesses",
+      "public-sector"
+    ],
+    "title_sq": "Fondi Kombëtar i Mjedisit, Fondi i Pemëve të Gjelbra dhe konsultim më i mirë publik",
+    "title_en": "National Environmental Fund, Green Tree Fund and better public consultation",
+    "summary_sq": "Një projektligj për Fondin Kombëtar të Mjedisit dhe një tjetër për përmirësimin e konsultimit publik për çështjet mjedisore kaluan në konsultim publik. U miratua vendimi për Fondin e Pemëve të Gjelbra.",
+    "summary_en": "A draft law on a National Environmental Fund and another improving public consultation on environmental matters went to public consultation. A decision creating the Green Tree Fund was adopted.",
+    "enables_sq": [
+      "Çdo projekt ndërtimi duhet të planifikojë mbjellje pemësh (Fondi i Pemëve të Gjelbra).",
+      "Qytetarët dhe OJF-të do të kenë më shumë mundësi të shprehen për projektet me ndikim në mjedis.",
+      "Bashkitë dhe projektet mjedisore mund të marrin financim nga një fond i dedikuar (pasi të miratohet)."
+    ],
+    "enables_en": [
+      "Every construction project must plan tree planting (Green Tree Fund).",
+      "Citizens and NGOs would get more say on projects affecting the environment.",
+      "Municipalities and green projects could get money from a dedicated fund (once adopted)."
+    ],
+    "law": {
+      "name_sq": "Projektligj për Fondin Kombëtar të Mjedisit; projektligj për konsultimin publik në çështjet mjedisore; vendim për Fondin e Pemëve të Gjelbra",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 2003/35/EC and Aarhus Convention (public participation); EIA Directive 2011/92/EU context"
+    },
+    "status": "draft",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "AKM – Agjencia Kombëtare e Mjedisit",
+        "url": "https://akm.gov.al/en/",
+        "kind": "official"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Drafting stage unconfirmed (no consultation link found). Only about 9 automatic stations exist.",
+    "notes": "Only the EC report mentions the amendment.",
+    "id": "air-quality-law-amendment-draft",
+    "chapters": [
+      27
+    ],
+    "areas": [
+      "environment",
+      "health"
+    ],
+    "who": [
+      "citizens",
+      "public-sector"
+    ],
+    "title_sq": "Ligji për cilësinë e ajrit po ndryshohet sipas direktivës së re të BE-së",
+    "title_en": "Air quality law being amended to the new EU directive",
+    "summary_sq": "Shqipëria po ndryshon ligjin 162/2014 për cilësinë e ajrit për ta përafruar me direktivën e re të BE-së (2024/2881) dhe po rishikon strategjinë kombëtare. Në janar 2026 u krijua një Drejtori për Cilësinë e Ajrit.",
+    "summary_en": "Albania is amending air quality law 162/2014 to align with the new EU directive (2024/2881) and revising its national strategy. An Air Quality Directorate was set up in January 2026.",
+    "enables_sq": [
+      "Qytetarët do të kenë standarde më të rrepta për ndotjen e ajrit dhe më shumë të dhëna publike nga stacionet e monitorimit."
+    ],
+    "enables_en": [
+      "Citizens would get stricter air pollution limits and more public data from monitoring stations."
+    ],
+    "law": {
+      "name_sq": "Ndryshime në ligjin nr. 162/2014 \"Për mbrojtjen e cilësisë së ajrit në mjedis\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive (EU) 2024/2881 (ambient air quality)"
+    },
+    "status": "draft",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4.11.2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "cluster": 4,
+    "status_note": "Alignment with nine EU water directives still pending (EC 2025). Wastewater treatment very low.",
+    "notes": "Law numbers not found (possibly amendments to law 111/2012).",
+    "id": "water-and-marine-laws-2024",
+    "chapters": [
+      27
+    ],
+    "areas": [
+      "environment",
+      "health"
+    ],
+    "who": [
+      "citizens",
+      "farmers",
+      "businesses"
+    ],
+    "title_sq": "Ujërat dhe deti: ligje të reja dhe plane për basenet lumore",
+    "title_en": "Water and sea: new laws and river basin plans",
+    "summary_sq": "Ligji për burimet ujore dhe ligji për strategjinë e mbrojtjes së mjedisit detar hynë në fuqi në tetor 2024; tri VKM të tjera për cilësinë e ujit u miratuan në 2025–2026. Pesë nga shtatë planet e baseneve lumore zbatohen.",
+    "summary_en": "The law on water resources and the law on the marine environment protection strategy entered into force in October 2024; three more decisions on water quality were adopted in 2025–2026. Five of seven river basin plans are being implemented.",
+    "enables_sq": [
+      "Bashkitë dhe fermerët kanë rregulla më të qarta për marrjen e ujit nga lumenjtë, sipas planeve të baseneve.",
+      "Pushuesit kanë monitorim të ujërave të larjes gjatë sezonit të plazhit."
+    ],
+    "enables_en": [
+      "Municipalities and farmers get clearer rules for abstracting river water, under river basin plans.",
+      "Beach-goers get bathing water monitoring during the season."
+    ],
+    "law": {
+      "name_sq": "Ligji për burimet ujore dhe ligji për strategjinë e mbrojtjes së mjedisit detar (në fuqi tetor 2024); VKM nr. 403, datë 19.6.2024 (radionuklidet në ujin e pijshëm)",
+      "number": null,
+      "adopted": null,
+      "in_force": "2024-10",
+      "gazette": null,
+      "eu_act": "Directive 2000/60/EC (Water Framework); Directive 2008/56/EC (Marine Strategy); Directive (EU) 2020/2184 (Drinking Water)"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4.11.2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4.11.2026)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Ministria e Mjedisit (oshksh.gov.al) – baza ligjore",
+        "url": "https://oshksh.gov.al/baza-ligjore/",
+        "kind": "official"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "cluster": 4,
+    "status_note": null,
+    "notes": "EU source only; law number not found.",
+    "id": "inspire-spatial-data-2024",
+    "chapters": [
+      27
+    ],
+    "areas": [
+      "environment",
+      "digital"
+    ],
+    "who": [
+      "citizens",
+      "businesses",
+      "public-sector"
+    ],
+    "title_sq": "Të dhënat hapësinore sipas INSPIRE dhe Gjeoportali Kombëtar",
+    "title_en": "INSPIRE spatial data rules and the National Geoportal",
+    "summary_sq": "Në shtator 2024 Shqipëria ndryshoi legjislacionin për të dhënat hapësinore sipas direktivës INSPIRE, dhe Gjeoportali Kombëtar u plotësua me shtresat gjeografike.",
+    "summary_en": "In September 2024 Albania amended its spatial data legislation to match the INSPIRE Directive, and the National Geoportal was completed with geographic layers.",
+    "enables_sq": [
+      "Qytetarët, studiuesit dhe bizneset mund të shohin dhe përdorin harta zyrtare (mjedis, zona të mbrojtura, infrastrukturë) në Gjeoportalin Kombëtar."
+    ],
+    "enables_en": [
+      "Citizens, researchers and businesses can view and use official maps (environment, protected areas, infrastructure) on the National Geoportal."
+    ],
+    "law": {
+      "name_sq": "Ndryshime në legjislacionin për infrastrukturën e informacionit gjeohapësinor (shtator 2024)",
+      "number": null,
+      "adopted": "2024-09",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 2007/2/EC (INSPIRE)"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4.11.2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium"
+  }
+]

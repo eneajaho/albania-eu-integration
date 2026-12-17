@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "diaspora-postal-vote",
+    "cluster": 1,
+    "chapters": [],
+    "areas": [
+      "public-admin",
+      "rights"
+    ],
+    "who": [
+      "citizens"
+    ],
+    "title_sq": "Shqiptarët jashtë vendit votojnë me postë",
+    "title_en": "Albanians abroad can vote by post",
+    "summary_sq": "Kodi Zgjedhor u ndryshua në 2024 dhe u rregullua në 2025 që shqiptarët që jetojnë jashtë të votojnë për Kuvendin pa u kthyer në Shqipëri. Votimi me postë u përdor për herë të parë në zgjedhjet e 11 majit 2025.",
+    "summary_en": "The Electoral Code was amended in 2024 (with deadline fixes in 2025) so Albanians living abroad can vote in parliamentary elections without travelling home. Postal voting was used for the first time on 11 May 2025.",
+    "enables_sq": [
+      "Nëse jeton jashtë Shqipërisë, mund të regjistrohesh online si votues nga jashtë dhe të marrësh fletën e votimit me postë.",
+      "Mund ta kthesh votën me postë te KQZ-ja pa ardhur në Shqipëri."
+    ],
+    "enables_en": [
+      "If you live outside Albania you can register online as an out-of-country voter and receive your ballot by post.",
+      "You can mail your vote back to the Central Election Commission without travelling to Albania."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 81/2024 për ndryshime në Kodin Zgjedhor (ligji nr. 10019/2008); ndryshuar me ligjin nr. 10/2025",
+      "number": "81/2024; 10/2025",
+      "adopted": "2024-07-26",
+      "in_force": "2024",
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "First used in the 11 May 2025 parliamentary election. Not yet clear how it applies to the 9 May 2027 local elections.",
+    "sources": [
+      {
+        "title": "Library of Congress – Albania: Amendments to Electoral Code Extend Voting Rights to Diaspora",
+        "url": "https://www.loc.gov/item/global-legal-monitor/2025-06-10/albania-amendments-to-electoral-code-extend-voting-rights-to-diaspora/",
+        "kind": "other"
+      },
+      {
+        "title": "Balkan Insight – Albania to Register Diaspora Voters for First Time",
+        "url": "https://balkaninsight.com/2025/01/10/albania-to-register-diaspora-voters-for-first-time-ahead-of-may-polls/bi/",
+        "kind": "media"
+      },
+      {
+        "title": "Citizens.al – 'Dua të votoj 2025' kthehet në ligj",
+        "url": "https://citizens.al/en/2024/07/29/dua-te-votoj-2025-kthehet-ne-ligj/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Sources disagree on which act added the diaspora article: most put it in the July 2024 law (number 81/2024 per secondary sources); the Library of Congress links it to Law 10/2025 (17 Feb 2025), which mainly fixed deadlines. This is democratic-institutions reform rather than acquis transposition."
+  },
+  {
+    "id": "political-party-financing-law-draft",
+    "cluster": 1,
+    "chapters": [],
+    "areas": [
+      "public-admin",
+      "anti-corruption"
+    ],
+    "who": [
+      "citizens",
+      "businesses"
+    ],
+    "title_sq": "Rregulla të reja për financimin e partive dhe reklamat politike online",
+    "title_en": "New rules on party funding and online political ads",
+    "summary_sq": "Projektligji për financimin e partive u depozitua në Kuvend më 2 dhjetor 2026, pasi u rishikua me ekspertë të Komisionit të Venecias. Ai rregullon shpenzimet online, palët e treta dhe sanksionet.",
+    "summary_en": "A draft law on political party financing was filed in Parliament on 2 December 2026 after review with Venice Commission experts. It covers online spending, third-party campaigners and sanctions.",
+    "enables_sq": [
+      "Do të shohësh se cila parti ka paguar një reklamë politike online, sepse ajo duhet etiketuar si 'përmbajtje e sponsorizuar politike'.",
+      "Si qytetar, kompani ose organizatë mund të financosh veprimtari politike të pavarur deri në 1 milion lekë në vit, nëse regjistrohesh te KQZ-ja kur kalon pragun.",
+      "Partitë nuk do të mund të të kontaktojnë online pa pëlqimin tënd, as të përdorin bazat e të dhënave të shtetit."
+    ],
+    "enables_en": [
+      "You will be able to see which party paid for an online political ad, because it must be labelled as sponsored political content.",
+      "As a person, company or organisation you can fund independent political activity up to ALL 1 million a year, registering with the Central Election Commission above a threshold.",
+      "Parties may not contact you online without your prior consent or use state databases for campaigning."
+    ],
+    "law": {
+      "name_sq": "Projektligji \"Për financimin e partive politike\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_parliament",
+    "status_note": "Filed 2 December 2026; the Speaker asked the Venice Commission for an opinion. Campaign-period financing stays in the Electoral Code.",
+    "sources": [
+      {
+        "title": "Reporter.al – Financimi i partive, kontroll mbi shpenzimet online dhe nga palët e treta (2026-12-02)",
+        "url": "https://www.reporter.al/2026/12/02/financimi-i-partive-kontroll-mbi-shpenzimet-online-dhe-nga-palet-e-treta/",
+        "kind": "media"
+      },
+      {
+        "title": "Gazeta Bulevard – Peleshi i drejtohet Komisionit të Venecias",
+        "url": "https://www.bulevardnews.com/2026/11/19/reforma-zgjedhore-niko-peleshi-i-drejtohet-komisionit-te-venecias-per-ekspertize-mbi-financimin-e-partive-politike/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Provisions may change in Parliament. The wider Electoral Code reform (ahead of the May 2027 local elections) had no agreed text at the time of writing."
+  },
+  {
+    "id": "territorial-reform-46-municipalities",
+    "cluster": 1,
+    "chapters": [],
+    "areas": [
+      "public-admin"
+    ],
+    "who": [
+      "citizens",
+      "public-sector"
+    ],
+    "title_sq": "Harta e re e bashkive: nga 61 në 46",
+    "title_en": "New municipal map: 61 municipalities become 46",
+    "summary_sq": "Kuvendi miratoi në tetor 2026 reformën e re administrativo-territoriale: 15 bashki bashkohen me bashki më të mëdha. Ndarja e re zbatohet me zgjedhjet vendore të 9 majit 2027.",
+    "summary_en": "In October 2026 Parliament adopted a new territorial reform merging 15 municipalities into larger ones (46 municipalities, 71 towns, 387 administrative units). It takes effect with the 9 May 2027 local elections.",
+    "enables_sq": [
+      "Nëse jeton në një nga 15 bashkitë që shkrihen, nga zgjedhjet e majit 2027 do të votosh dhe do të marrësh shërbime nga bashkia më e madhe ku bashkohet zona jote.",
+      "Njësitë administrative mbeten pika shërbimi pranë teje."
+    ],
+    "enables_en": [
+      "If you live in one of the 15 merged municipalities, from the May 2027 elections you will vote for, and get services from, the larger municipality your area joins.",
+      "Administrative units remain as local service points."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 100/2026 për ndarjen administrativo-territoriale të njësive të qeverisjes vendore",
+      "number": "100/2026",
+      "adopted": "2026-10",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "adopted",
+    "status_note": "Applies with the 9 May 2027 local elections. The 2027 local budget was still drafted on the old 61-municipality map. Decreed by the President on 2 November 2026 (per media).",
+    "sources": [
+      {
+        "title": "TIR-FAX – Kuvendi miraton reformën territoriale me 85 vota; bashkitë ulen nga 61 në 46",
+        "url": "https://www.tirfaxnews.org/2026/10/kuvendi-miraton-reformen-territoriale-me-85-vota-bashkite-ulen-nga-61-ne-46/",
+        "kind": "media"
+      },
+      {
+        "title": "CNA – Kuvendi miraton reformën territoriale me 46 bashki",
+        "url": "https://www.cna.al/aktualitet/kuvendi-miraton-reformen-territoriale-me-46-bashki-15-njesi-humbasin--i476323",
+        "kind": "media"
+      },
+      {
+        "title": "Fjala – Bashkitë bëhen më të mëdha, por jo më të pasura",
+        "url": "https://fjala.al/bashkite-behen-me-te-medha-por-jo-me-te-pasura-dilemat-dhe-rreziqet-e-hartes-se-re-territoriale/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Law number 100/2026 comes from secondary media; not checked in the Official Gazette. Contested: adopted by the majority without bipartisan consensus. This is a domestic governance reform, not acquis transposition."
+  },
+  {
+    "id": "e-government-law-e-albania",
+    "cluster": 1,
+    "chapters": [
+      10
+    ],
+    "areas": [
+      "digital",
+      "public-admin"
+    ],
+    "who": [
+      "citizens",
+      "businesses",
+      "public-sector"
+    ],
+    "title_sq": "Shërbimet publike online përmes e-Albania",
+    "title_en": "Public services online through e-Albania",
+    "summary_sq": "Ligji për qeverisjen elektronike e bën e-Albania portalin e vetëm për shërbimet publike elektronike, me të dhëna nga regjistrat e shtetit përmes platformës së ndërveprimit. Ndryshimet e 2026 ia kaluan menaxhimin e infrastrukturës shoqërive operatore TIK.",
+    "summary_en": "The e-government law makes e-Albania the single portal for electronic public services, drawing data from state registers through the interoperability platform. 2026 amendments moved platform operations from AKSHI to ICT operator companies.",
+    "enables_sq": [
+      "Mund të aplikosh online në e-Albania për shumicën e shërbimeve publike (certifikata, leje, deklarime) pa shkuar në sportel.",
+      "Institucionet marrin vetë të dhënat nga regjistrat e shtetit, kështu që nuk duhet të sjellësh dokumente që shteti i ka tashmë.",
+      "Bizneset mund të kryejnë online shumë procedura administrative."
+    ],
+    "enables_en": [
+      "You can apply online on e-Albania for most public services (certificates, permits, declarations) without queuing at a counter.",
+      "Institutions pull data from state registers themselves, so you need not bring documents the state already holds.",
+      "Businesses can complete many administrative procedures online."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 43/2023 \"Për qeverisjen elektronike\", ndryshuar me ligjin nr. 25/2026",
+      "number": "43/2023; 25/2026",
+      "adopted": "2023",
+      "in_force": "2023",
+      "gazette": "Ligji 25/2026: Fletorja Zyrtare nr. 55/2026 (17.03.2026)",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Law 25/2026 (amendments) was passed 74–16 and published 17 March 2026.",
+    "sources": [
+      {
+        "title": "QSHA – Ligji nr. 43/2023 Për qeverisjen elektronike (PDF)",
+        "url": "https://qsha.gov.al/wp-content/uploads/2024/10/3-Ligji-Nr.-43-2023-Per-Qeverisjen-Elektronike.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "avokat.com – Fletorja Zyrtare nr. 55/2026 (index)",
+        "url": "https://avokat.com/en/fletore-zyrtare/2026/55",
+        "kind": "other"
+      },
+      {
+        "title": "Apollon TV – Miratohet ligji për qeverisjen elektronike, AKSHI nuk do të zhvillojë më tenderë",
+        "url": "https://apollon.tv/miratohet-ligji-per-qeverisjen-elektronike-akshi-nuk-do-te-zhvilloje-me-tendere/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The 'once-only' framing (no documents the state already holds) reflects how e-Albania works via the interoperability platform; the exact article wording was not checked. Contested: the 2026 amendments were criticised by the opposition and commentators over corruption risk in the new ICT operator companies (cf. SPAK investigations into AKSHI tenders)."
+  },
+  {
+    "id": "eidas-digital-identity-wallet",
+    "cluster": 1,
+    "chapters": [
+      10
+    ],
+    "areas": [
+      "digital",
+      "business"
+    ],
+    "who": [
+      "citizens",
+      "businesses"
+    ],
+    "title_sq": "Nënshkrimi elektronik dhe portofoli i identitetit digjital sipas rregullave të BE-së",
+    "title_en": "EU-style e-signatures and a digital identity wallet",
+    "summary_sq": "Ligji i ri për identifikimin elektronik, shërbimet e besuara dhe portofolin e identitetit digjital u miratua në maj 2026 dhe përafrohet me rregulloren eIDAS të BE-së. Ai zëvendëson ligjin nr. 107/2015.",
+    "summary_en": "A new law on electronic identification, trust services and the digital identity wallet was adopted in May 2026, aligned with the EU eIDAS Regulation. It replaces Law 107/2015.",
+    "enables_sq": [
+      "Mund të nënshkruash kontrata dhe dokumente me nënshkrim elektronik të kualifikuar me të njëjtën vlerë si nënshkrimi me dorë.",
+      "Do të mund të mbash identitetin dhe dokumentet në një portofol digjital në telefon dhe t'i përdorësh për t'u identifikuar online.",
+      "Bizneset mund të ofrojnë shërbime të besuara (vula elektronike, vulë kohore, dorëzim elektronik i regjistruar) sipas standardeve të BE-së."
+    ],
+    "enables_en": [
+      "You can sign contracts and documents with a qualified e-signature that has the same legal value as a handwritten one.",
+      "You will be able to keep your ID and documents in a digital wallet on your phone and use it to identify yourself online.",
+      "Businesses can offer trust services (e-seals, timestamps, registered e-delivery) to EU standards."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 51/2026 \"Për identifikimin elektronik, shërbimet e besuara dhe portofolin e identitetit digjital\"",
+      "number": "51/2026",
+      "adopted": "2026-05-08",
+      "in_force": null,
+      "gazette": "Fletorja Zyrtare nr. 115/2026 (03.06.2026)",
+      "eu_act": "Regulation (EU) No 910/2014 (eIDAS); the wallet provisions point to Regulation (EU) 2024/1183 (eIDAS 2)"
+    },
+    "status": "adopted",
+    "status_note": "Entry-into-force date and the wallet roll-out timetable were not checked; implementing acts are likely still needed.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "avokat.com – Fletorja Zyrtare nr. 115/2026 (index)",
+        "url": "https://avokat.com/sq/fletore-zyrtare/2026/115",
+        "kind": "other"
+      },
+      {
+        "title": "konsultimipublik.gov.al – Projektligji për identifikimin elektronik (2025)",
+        "url": "https://www.konsultimipublik.gov.al/documents/RENJK_835_ProjektligjiIdentifikimi.pdf",
+        "kind": "official"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "May overlap with Cluster 3 (Chapter 10); kept here for e-government. Law number from a gazette index site, while adoption in May 2026 is confirmed by the EC 2026 report."
+  },
+  {
+    "id": "state-administration-organisation-reform",
+    "cluster": 1,
+    "chapters": [],
+    "areas": [
+      "public-admin"
+    ],
+    "who": [
+      "public-sector",
+      "citizens"
+    ],
+    "title_sq": "Agjencitë shtetërore me përgjegjësi më të qarta",
+    "title_en": "Clearer accountability for state agencies",
+    "summary_sq": "Ndryshimet në ligjin nr. 90/2012 i ndajnë institucionet joministrore në institucione varësie dhe agjenci autonome, kufizojnë agjencitë nën Kryeministrin dhe japin më shumë vendimmarrje drejtorive të përgjithshme. Raportet e performancës së çdo institucioni do të publikohen.",
+    "summary_en": "Amendments to Law 90/2012 split non-ministerial bodies into subordinate institutions and autonomous agencies, limit agencies placed directly under the Prime Minister and delegate routine decisions to directors-general. Each institution's performance reports are to be published.",
+    "enables_sq": [
+      "Do të mund të lexosh raportet e performancës së çdo institucioni shtetëror.",
+      "Vendimet rutinë merren në nivel drejtorie, jo te ministri, ndaj procedurat duhet të ecin më shpejt."
+    ],
+    "enables_en": [
+      "You will be able to read each state institution's published performance reports.",
+      "Routine decisions move down to director level instead of the minister, which should speed up procedures."
+    ],
+    "law": {
+      "name_sq": "Ligj për disa ndryshime në ligjin nr. 90/2012 \"Për organizimin dhe funksionimin e administratës shtetërore\"",
+      "number": null,
+      "adopted": "2026",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "adopted",
+    "status_note": "Government approved the draft on 10 June 2026; the EC 2026 report records its adoption. Implementing legislation is still to be prepared.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "MAPA – Qeveria miraton modelin e ri të organizimit dhe llogaridhënies",
+        "url": "https://mapa.gov.al/newsroom/qeveria-miraton-modelin-e-ri-te-organizimit-dhe-llogaridhenies-ne-administraten-shteterore/",
+        "kind": "official"
+      },
+      {
+        "title": "RTSH – Ndryshimet në ligjin për administratën",
+        "url": "https://rtsh.al/ndryshimet-ne-ligjin-per-administraten-prekin-drejtperdrejt-zyrtaret-e-kabineteve-te-ministrave-zbardhen-rregullat-e-reja-per-institucionet/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Law number and exact adoption date were not found. The benefit to citizens is indirect."
+  },
+  {
+    "id": "civil-service-law-reform-draft",
+    "cluster": 1,
+    "chapters": [],
+    "areas": [
+      "public-admin",
+      "labour-social"
+    ],
+    "who": [
+      "workers",
+      "public-sector"
+    ],
+    "title_sq": "Më shumë vende pune në administratë për kandidatë nga jashtë",
+    "title_en": "More civil-service jobs open to outside candidates",
+    "summary_sq": "Projektndryshimet në ligjin nr. 152/2013 për nëpunësin civil u hapën për konsultim publik në fund të 2025. Ato rrisin hapjen e vendeve për kandidatë nga jashtë administratës, shtrijnë rekrutimin me konkurs edhe në institucione jashtë shërbimit civil dhe ndryshojnë strukturën e pagave.",
+    "summary_en": "Draft amendments to the Civil Servant Law 152/2013 went to public consultation in late 2025. They open more posts to outside candidates, extend merit-based recruitment to bodies outside the civil service and change the pay structure.",
+    "enables_sq": [
+      "Nëse punon në sektorin privat, do të kesh më shumë mundësi të konkurrosh për vende në administratën publike (deri në 50% e vendeve të lira, nga 20%).",
+      "Do të mund të konkurrosh me procedurë meritokratike edhe në institucione publike që sot nuk janë pjesë e shërbimit civil."
+    ],
+    "enables_en": [
+      "If you work in the private sector you will have more chances to compete for public-administration jobs (up to 50% of vacancies, up from 20%).",
+      "You will be able to apply through merit-based competitions in public bodies that are not part of the civil service today."
+    ],
+    "law": {
+      "name_sq": "Projektligj për ndryshime në ligjin nr. 152/2013 \"Për nëpunësin civil\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "draft",
+    "status_note": "Public consultation around November 2025; the EC 2026 report says the civil-service amendments are 'yet to be adopted'.",
+    "sources": [
+      {
+        "title": "RTSH – Publikohet për konsultim publik projektligji 'Për Nëpunësin Civil'",
+        "url": "https://rtsh.al/reforma-e-re-per-administraten-publike-publikohet-per-konsultim-publik-projektligji-per-nepunesin-civil/",
+        "kind": "media"
+      },
+      {
+        "title": "Fast News Economy – Propozohen ndryshime në ligjin për nëpunësin civil (Nov 2025)",
+        "url": "https://fastnewseconomy.com/2025/11/propozohen-ndryshime-ne-ligjin-per-nepunesin-civil-riformatim-pagash-dhe-rekrutime-nga-jashte/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Figures (20%→50%, five-year renewable mandates for secretaries-general) come from media reports of the consultation draft and may change."
+  },
+  {
+    "id": "right-to-information-law",
+    "cluster": 1,
+    "chapters": [
+      23
+    ],
+    "areas": [
+      "rights",
+      "public-admin",
+      "media"
+    ],
+    "who": [
+      "citizens",
+      "businesses"
+    ],
+    "title_sq": "E drejta për të marrë dokumente publike",
+    "title_en": "The right to get public documents",
+    "summary_sq": "Ligji për të drejtën e informimit i lejon kujtdo të kërkojë dokumente nga autoritetet publike pa dhënë arsye, me ankim te Komisioneri. Komisioni Evropian e vlerëson si gjerësisht të përafruar me standardet evropiane.",
+    "summary_en": "The right-to-information law lets anyone request documents from public authorities without giving a reason, with appeal to the Commissioner. The EC rates it broadly aligned with European standards.",
+    "enables_sq": [
+      "Mund t'i kërkosh çdo institucioni publik një dokument zyrtar pa shpjeguar pse të duhet.",
+      "Nëse të refuzojnë ose nuk të përgjigjen, mund të ankohesh falas te Komisioneri për të Drejtën e Informimit."
+    ],
+    "enables_en": [
+      "You can ask any public institution for an official document without explaining why you need it.",
+      "If they refuse or do not answer you can complain free of charge to the Information Commissioner."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 119/2014 \"Për të drejtën e informimit\"",
+      "number": "119/2014",
+      "adopted": "2014",
+      "in_force": "2014",
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "The EC asks for shorter, binding deadlines for journalists. A government initiative to improve consultation and access to information started in September 2026.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Older law, kept because it still drives what citizens can obtain. Number and year are well known but not re-checked in the gazette during this research. In 2025 the Commissioner received 861 complaints, 386 of them from journalists."
+  },
+  {
+    "id": "donations-sponsorships-law-draft",
+    "cluster": 1,
+    "chapters": [
+      23
+    ],
+    "areas": [
+      "anti-corruption",
+      "public-admin"
+    ],
+    "who": [
+      "businesses",
+      "public-sector"
+    ],
+    "title_sq": "Regjistër publik për sponsorizimet e institucioneve",
+    "title_en": "A public register of sponsorships to public bodies",
+    "summary_sq": "Projektligji për donacionet dhe sponsorizimet krijon rregulla të njësuara dhe një regjistër kombëtar te tatimet për sponsorizimet që marrin autoritetet publike. Shoqëria civile kritikoi ndikimin e mundshëm te OJF-të.",
+    "summary_en": "The draft law on donations and sponsorships sets unified rules and a national register at the tax administration for sponsorships received by public authorities. Civil society criticised its possible impact on NGOs.",
+    "enables_sq": [
+      "Do të mund të shohësh publikisht cilat kompani sponsorizojnë institucionet publike dhe me sa.",
+      "Si biznes, do të kesh rregulla të qarta dhe të njëjta kur sponsorizon një institucion publik (sipas projektligjit, kryesisht sportin)."
+    ],
+    "enables_en": [
+      "You will be able to see publicly which companies sponsor public institutions, and for how much.",
+      "As a business you will have clear, uniform rules when sponsoring a public body (the draft prioritises sport)."
+    ],
+    "law": {
+      "name_sq": "Projektligji \"Për donacionet dhe sponsorizimet\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "draft",
+    "status_note": "Consulted from September 2025 to January 2026; reported to be under review in Parliament. The EC 2026 report says it 'still needs to be adopted'.",
+    "sources": [
+      {
+        "title": "MAPA – Tryezë konsultimi për projektligjin për donacionet dhe sponsorizimet",
+        "url": "https://mapa.gov.al/en/newsroom/tryeze-konsultimi-per-projektligjin-per-donacionet-dhe-sponsorizimet/",
+        "kind": "official"
+      },
+      {
+        "title": "Start News – Projektligj i ri për donacionet e sponsorizimet, Regjistër Kombëtar te Tatimet",
+        "url": "https://startnews.al/2026/01/14/projektligj-i-ri-per-donacionet-e-sponsorizimet-regjister-kombetar-te-tatimet-akses-per-te-gjithe/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Whether it is in Parliament or still at government level is unclear (draft vs in_parliament). Contested: NGOs (Partners Albania and 34 signatory organisations) raised donor-privacy and burden concerns."
+  },
+  {
+    "id": "personal-data-protection-gdpr",
+    "cluster": 1,
+    "chapters": [
+      23
+    ],
+    "areas": [
+      "data-privacy",
+      "rights",
+      "digital"
+    ],
+    "who": [
+      "citizens",
+      "businesses",
+      "consumers",
+      "public-sector"
+    ],
+    "title_sq": "Mbrojtja e të dhënave personale si në BE (GDPR)",
+    "title_en": "GDPR-level protection of your personal data",
+    "summary_sq": "Ligji i ri nr. 124/2024 zëvendësoi ligjin e 2008 dhe përafrohet plotësisht me GDPR-në dhe Direktivën për policinë. Të gjitha aktet nënligjore ishin miratuar deri në 2026.",
+    "summary_en": "New Law 124/2024 replaced the 2008 law and fully aligns with the GDPR and the Law Enforcement Directive. All implementing acts were adopted by 2026.",
+    "enables_sq": [
+      "Mund t'i kërkosh çdo kompanie ose institucioni të të tregojë çfarë të dhënash ka për ty, t'i korrigjojë ose t'i fshijë.",
+      "Mund të kundërshtosh marketingun e drejtpërdrejtë dhe vendimet plotësisht të automatizuara që të prekin.",
+      "Mund të ankohesh te Komisioneri (IDP), i cili mund të vendosë gjoba për shkeljet.",
+      "Bizneset shqiptare punojnë me të njëjtat rregulla si partnerët në BE, gjë që lehtëson shërbimet me të dhëna nga BE-ja."
+    ],
+    "enables_en": [
+      "You can ask any company or institution what data it holds on you and have it corrected or deleted.",
+      "You can object to direct marketing and to fully automated decisions about you.",
+      "You can complain to the Information and Data Protection Commissioner, who can fine violators.",
+      "Albanian businesses work under the same rules as EU partners, which makes it easier to provide data services to EU clients."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 124/2024 \"Për mbrojtjen e të dhënave personale\"",
+      "number": "124/2024",
+      "adopted": "2024-12-19",
+      "in_force": "2025-02-01",
+      "gazette": "Fletorja Zyrtare nr. 9/2025 (17.01.2025)",
+      "eu_act": "Regulation (EU) 2016/679 (GDPR); Directive (EU) 2016/680 (Law Enforcement Directive)"
+    },
+    "status": "in_force",
+    "status_note": "All implementing legislation adopted (EC 2026). The IDP Office still lacks staff and resources.",
+    "sources": [
+      {
+        "title": "IDP – Ligji nr. 124/2024 (PDF)",
+        "url": "https://idp.al/wp-content/uploads/2025/07/ligj-2024-12-19-124.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "President.al – Dekreti për shpalljen e ligjit nr. 124/2024",
+        "url": "https://president.al/presidenti-begaj-dekreton-shpallje-ligji-nr-124-2024/",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0750",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "id": "whistleblower-protection-law-2025",
+    "cluster": 1,
+    "chapters": [
+      23
+    ],
+    "areas": [
+      "anti-corruption",
+      "labour-social",
+      "rights"
+    ],
+    "who": [
+      "workers",
+      "businesses",
+      "public-sector"
+    ],
+    "title_sq": "Mbrojtje e fortë për sinjalizuesit e korrupsionit",
+    "title_en": "Stronger protection for whistleblowers",
+    "summary_sq": "Ligji nr. 96/2025 zëvendëson ligjin e 2016 dhe përafrohet plotësisht me Direktivën e BE-së për sinjalizuesit. Ai mbron punonjësit, kontraktorët dhe të tjerët që raportojnë shkelje, edhe në mënyrë anonime.",
+    "summary_en": "Law 96/2025 replaces the 2016 law and fully transposes the EU Whistleblower Directive. It protects employees, contractors and others who report wrongdoing, including anonymously.",
+    "enables_sq": [
+      "Mund të raportosh korrupsion ose shkelje në punë, edhe anonimisht, brenda institucionit, te ILDKPKI-ja ose publikisht.",
+      "Nëse të pushojnë, të ulin në detyrë ose të ndëshkojnë pse raportove, ai veprim është i pavlefshëm dhe ke të drejtë mbrojtjeje.",
+      "Ke kanale të brendshme raportimi në çdo institucion publik dhe në çdo kompani me mbi 50 punonjës (në financë dhe në fusha të tjera të rregulluara, në çdo kompani pavarësisht madhësisë)."
+    ],
+    "enables_en": [
+      "You can report corruption or wrongdoing at work, even anonymously: internally, to the asset-declaration inspectorate (HIDAACI) or publicly.",
+      "If you are fired, demoted or punished for reporting, that action is void and you are entitled to protection.",
+      "Every public body and every company with more than 50 employees (and finance-sector firms of any size) must offer you an internal reporting channel."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 96/2025 \"Për sinjalizimin dhe mbrojtjen e sinjalizuesve\"",
+      "number": "96/2025",
+      "adopted": "2025-12-18",
+      "in_force": "2026-02",
+      "gazette": "Fletorja Zyrtare nr. 15/2026 (21.01.2026)",
+      "eu_act": "Directive (EU) 2019/1937 (protection of persons who report breaches of Union law)"
+    },
+    "status": "in_force",
+    "status_note": "Enters into force 15 days after publication (published 21.01.2026). Companies and public bodies had 6 months to adopt internal rules.",
+    "sources": [
+      {
+        "title": "Kuvendi – Ligj nr. 96/2025 (PDF)",
+        "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202601071333403182ligj%20nr.%2096,%20dt.%2018.12.2025.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "Euronews Albania – Ligj i ri për sinjalizuesit",
+        "url": "https://euronews.al/ligj-i-ri-per-sinjalizuesit-mbrojtje-per-punonjesit-qe-raportojne-korrupsionin/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "The 50-employee threshold, anonymous reporting, the 6-month deadline and the EU directive footnote were read in the official text. Only 10 whistleblowing cases were registered in 2025 (EC 2026)."
+  },
+  {
+    "id": "conflict-of-interest-law-2026",
+    "cluster": 1,
+    "chapters": [
+      23
+    ],
+    "areas": [
+      "anti-corruption"
+    ],
+    "who": [
+      "citizens",
+      "public-sector",
+      "businesses"
+    ],
+    "title_sq": "Ligj i ri për konfliktin e interesit të zyrtarëve",
+    "title_en": "New conflict-of-interest law for officials",
+    "summary_sq": "Ligji i ri për parandalimin e konfliktit të interesit ndalon zyrtarët e lartë dhe familjarët e tyre të kenë biznese që përfitojnë nga shteti, vendos gjoba 200 000 deri në 500 000 lekë dhe kufizon punësimin e ish-zyrtarëve në kompani të lidhura.",
+    "summary_en": "The new conflict-of-interest law bars senior officials and their families from owning businesses that benefit from the state, sets fines of ALL 200,000–500,000 and restricts ex-officials from joining related private companies for up to two years.",
+    "enables_sq": [
+      "Mund të sinjalizosh te ILDKPKI-ja një zyrtar (ministër, deputet, kryetar bashkie, gjyqtar, prokuror) ose familjar të tij që ka biznes me shtetin.",
+      "Si biznes, konkurron më ndershëm sepse firmat e zyrtarëve nuk mund të përfitojnë nga pasuria shtetërore."
+    ],
+    "enables_en": [
+      "You can report to HIDAACI an official (minister, MP, mayor, judge, prosecutor), or their relative, whose business deals with the state.",
+      "As a business you compete on fairer terms, because officials' firms may not benefit from state property."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 23/2026 \"Për parandalimin e konfliktit të interesit në ushtrimin e funksioneve publike\"",
+      "number": "23/2026",
+      "adopted": "2026-02",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Decreed 19 February 2026; applies 6 months after publication in the Official Gazette, so from about late August 2026 (exact date not checked).",
+    "sources": [
+      {
+        "title": "President.al – Ligji për parandalimin e konfliktit të interesit (PDF)",
+        "url": "https://president.al/wp-content/uploads/2026/04/Ligj-per-parandalimin-e-konfliktit-te-interesit-ne-ushtrimin-e-funksioneve-publike.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "RTSH – Begaj dekreton ligjin e ri për konfliktin e interesit",
+        "url": "https://rtsh.al/presidenti-begaj-dekreton-ligjin-e-ri-per-konfliktin-e-interesit-gjoba-deri-ne-500-mije-leke-per-zyrtaret-kufizime-te-ashpra-per-kreret-e-drejtesise/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "No single EU act; aligned with European (GRECO/OECD) standards per the EC. The EC notes it must be reviewed against the new EU anti-corruption directive."
+  },
+  {
+    "id": "lobbying-law-public-register",
+    "cluster": 1,
+    "chapters": [
+      23
+    ],
+    "areas": [
+      "anti-corruption",
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "citizens",
+      "public-sector"
+    ],
+    "title_sq": "Lobimi bëhet i ligjshëm dhe publik",
+    "title_en": "Lobbying becomes legal, registered and public",
+    "summary_sq": "Shqipëria miratoi ligjin e parë për lobimin në janar 2026. Lobimi i paguar ndaj deputetëve dhe qeverisë regjistrohet në Regjistrin Publik të Lobimit, nën mbikëqyrjen e Komisionerit për të Drejtën e Informimit.",
+    "summary_en": "Albania adopted its first lobbying law in January 2026. Paid lobbying of MPs and the government must be entered in a Public Lobbying Register supervised by the Information and Data Protection Commissioner.",
+    "enables_sq": [
+      "Si kompani, shoqatë ose konsulent mund të lobosh ligjërisht te deputetët dhe ministrat, pasi regjistrohesh.",
+      "Mund të shohësh në një regjistër publik kush lobon, për kë dhe për çfarë.",
+      "Zyrtarët duhet të deklarojnë takimet me lobistët, ndaj takimi shënohet nga të dyja palët."
+    ],
+    "enables_en": [
+      "As a company, association or consultant you can lobby MPs and ministers legally once registered.",
+      "You can see in a public register who is lobbying, for whom and on what.",
+      "Officials must declare their meetings with lobbyists, so each meeting is recorded on both sides."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 12/2026 \"Për lobimin në Republikën e Shqipërisë\"",
+      "number": "12/2026",
+      "adopted": "2026-01-28",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "The Commissioner's implementing rules (register, declarations, code of conduct for lobbyists) went to public consultation in August 2026.",
+    "sources": [
+      {
+        "title": "IDP – Udhëzim për Regjistrin e Lobimit (cites Law 12/2026)",
+        "url": "https://idp.al/wp-content/uploads/2026/08/1.-Udhezim-per-strukturenadministrimin-e-Regjistrit-te-Lobimit.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "Shqipmedia – Miratohet ligji i lobimit në Shqipëri",
+        "url": "https://www.shqipmedia.com/miratohet-ligji-i-lobimit-ne-shqiperi-perse-eshte-i-nevojshem-dhe-kush-mund-te-behet-lobist/",
+        "kind": "media"
+      },
+      {
+        "title": "Top Channel – Rregullat e reja për lobimin, Komisioneri nis konsultimin",
+        "url": "https://top-channel.tv/2026/08/25/rregullat-e-reja-per-lobimin-ne-shqiperi-zyra-e-komisionerit-per-te-drejten-e-informimit-nis-konsultimin-publik/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "Media report a plenary vote on 27 January 2026, while the IDP cites the law as dated 28.01.2026. The gazette number (reported as FZ 37/2026) was not verified. Whether the register is fully operational was not confirmed."
+  },
+  {
+    "id": "gender-equality-law-2025",
+    "cluster": 1,
+    "chapters": [
+      23,
+      19
+    ],
+    "areas": [
+      "rights",
+      "labour-social"
+    ],
+    "who": [
+      "citizens",
+      "workers",
+      "businesses",
+      "public-sector"
+    ],
+    "title_sq": "Ligji i ri për barazinë gjinore",
+    "title_en": "New Gender Equality Law",
+    "summary_sq": "Ligji nr. 64/2025 zëvendëson ligjin e 2008, ndalon diskriminimin gjinor në punë dhe fusha të tjera dhe fut buxhetimin me perspektivë gjinore. Më 9 dhjetor 2026 Gjykata Kushtetuese shfuqizoi përkufizimet e 'gjinisë' dhe 'përkatësisë së shumëfishtë' dhe kuotën 30% në bordet e kompanive private. Pjesa tjetër mbetet në fuqi.",
+    "summary_en": "Law 64/2025 replaces the 2008 law, bans gender discrimination in work and other areas, and makes gender-responsive budgeting formal. On 9 December 2026 the Constitutional Court struck down the definitions of 'gender' and 'multiple affiliation' and the 30% board quota for private companies; the rest stays in force.",
+    "enables_sq": [
+      "Punëdhënësi duhet të të punësojë dhe të trajtojë pa dallim gjinor; mund të ankohesh nëse nuk e bën.",
+      "Mund të shohësh si ndikojnë buxhetet publike te gratë dhe burrat, sepse buxhetimi gjinor bëhet detyrim ligjor."
+    ],
+    "enables_en": [
+      "Your employer must hire and treat you without gender distinction, and you can complain if it does not.",
+      "You can see how public budgets affect women and men, because gender-responsive budgeting is now a legal requirement."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 64/2025 \"Për barazinë gjinore\"",
+      "number": "64/2025",
+      "adopted": "2025-11-06",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "EU gender-equality acquis (specific directives not verified)"
+    },
+    "status": "in_force",
+    "status_note": "Partly struck down by the Constitutional Court on 9 December 2026 (Art. 4 definitions, 'multiple affiliation' references, Art. 24 board quota). Full reasoning still pending.",
+    "sources": [
+      {
+        "title": "Reporter.al – Kushtetuesja shfuqizon pjesërisht ligjin për barazinë gjinore (2026-12-09)",
+        "url": "https://www.reporter.al/2026/12/09/kushtetuesja-shfuqizon-pjeserisht-ligjin-per-barazine-gjinore/",
+        "kind": "media"
+      },
+      {
+        "title": "Citizens.al – Shumica socialiste miraton ligjin për barazinë gjinore",
+        "url": "https://citizens.al/2025/11/07/shumica-socialiste-miraton-ligjin-per-barazine-gjinore/",
+        "kind": "media"
+      },
+      {
+        "title": "UN Women via Tirana Diplomat – Ligji 'Për barazinë gjinore'",
+        "url": "https://www.tiranadiplomat.com/2025/11/07/un-women-ligji-per-barazine-gjinore-hap-i-rendesishem-drejt-sigurimit-te-mundesive-te-barabarta/",
+        "kind": "ngo"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "Strongly contested: passed 77–36 along party lines amid public debate on the definition of gender. The official gazette text was not reached; the number and date are consistent across several sources and the EC report."
+  },
+  {
+    "id": "violence-against-women-domestic-violence-law-2026",
+    "cluster": 1,
+    "chapters": [
+      23
+    ],
+    "areas": [
+      "rights",
+      "justice"
+    ],
+    "who": [
+      "citizens"
+    ],
+    "title_sq": "Mbrojtje më e mirë nga dhuna në familje, përfshirë dhunën online",
+    "title_en": "Better protection from domestic violence, including online abuse",
+    "summary_sq": "Ligji nr. 11/2026 zëvendëson ligjin e 2006 për dhunën në familje dhe mbulon edhe dhunën ndaj grave në përgjithësi dhe dhunën digjitale.",
+    "summary_en": "Law 11/2026 replaces the 2006 domestic-violence law and also covers violence against women in general and digital violence.",
+    "enables_sq": [
+      "Nëse përjeton dhunë në familje ose dhunë si grua, mund të kërkosh urdhër mbrojtjeje dhe shërbime mbështetëse sipas ligjit të ri.",
+      "Mund të kërkosh mbrojtje edhe për dhunë digjitale (ngacmim, kërcënim ose shpërndarje imazhesh online)."
+    ],
+    "enables_en": [
+      "If you face domestic or gender-based violence you can seek a protection order and support services under the new law.",
+      "You can also seek protection for digital violence (online harassment, threats or image sharing)."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 11/2026 \"Për parandalimin dhe mbrojtjen nga dhuna ndaj grave dhe dhuna në familje\"",
+      "number": "11/2026",
+      "adopted": "2026-01",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Likely Directive (EU) 2024/1385 on combating violence against women and domestic violence (not verified)"
+    },
+    "status": "in_force",
+    "status_note": "Repeals Law 9669/2006. The EC calls for service delivery to all victims and enough resources.",
+    "sources": [
+      {
+        "title": "Shërbimi Social Shtetëror – Ligji nr. 11/2026 (PDF)",
+        "url": "https://www.sherbimisocial.gov.al/wp-content/uploads/2026/02/Ligji-nr.11-2026-Per-parandalimin-dhe-mbrojtjen-nga-dhuna-ndaj-grave-dhe-dhuna-ne-familje.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "Tirana Diplomat – Ligji i ri adreson edhe dhunën digjitale",
+        "url": "https://www.tiranadiplomat.com/2026/01/28/ligji-i-ri-per-parandalimin-e-dhunes-ne-familje-dhe-grave-adreson-edhe-dhunen-digjitale/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The EC report describes it as 'amendments', but the official PDF shows a new law repealing 9669/2006. The exact adoption day and the protection-order mechanics were not read in the text."
+  },
+  {
+    "id": "alternative-family-care-children",
+    "cluster": 1,
+    "chapters": [
+      23
+    ],
+    "areas": [
+      "rights",
+      "labour-social"
+    ],
+    "who": [
+      "citizens"
+    ],
+    "title_sq": "Kujdes në familje për fëmijët pa prindër, në vend të institucioneve",
+    "title_en": "Family-based care for children without parental care",
+    "summary_sq": "Ligji nr. 92/2025 krijon për herë të parë një kuadër më vete për kujdesin alternativ në familje (kujdestari, familje kujdestare) për fëmijët pa kujdes prindëror, si alternativë ndaj institucioneve.",
+    "summary_en": "Law 92/2025 creates, for the first time, a dedicated framework for family-based alternative care (kinship and foster families) for children without parental care, as an alternative to institutions.",
+    "enables_sq": [
+      "Mund të bëhesh familje kujdestare dhe të marrësh mbështetje për të rritur një fëmijë pa kujdes prindëror.",
+      "Të afërmit mund ta marrin fëmijën në kujdestari me mbështetje nga shteti, në vend që ai të shkojë në institucion."
+    ],
+    "enables_en": [
+      "You can become a foster family and receive support to raise a child without parental care.",
+      "Relatives can take a child into kinship care with state support instead of the child going to an institution."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 92/2025 \"Për kujdesin alternativ në familje në Republikën e Shqipërisë\"",
+      "number": "92/2025",
+      "adopted": "2025-12-18",
+      "in_force": null,
+      "gazette": "Fletorja Zyrtare 2026",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Implementing legislation still pending (EC 2026), so in practice the new forms of care may not yet be fully available.",
+    "sources": [
+      {
+        "title": "Kuvendi – Ligj nr. 92/2025 (PDF)",
+        "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202512291321318205ligj%20nr.%2092,%20dt.%2018.12.2025.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "Ministria e Shëndetësisë – Ligji nr. 92/2025 (PDF)",
+        "url": "https://shendetesia.gov.al/wp-content/uploads/2026/03/Ligji-nr.-92_2025-Per-kudjesin-Alternativ-ne-Familje.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "'Four forms of guardianship' are reported by ATSH but not checked in the text."
+  },
+  {
+    "id": "anti-discrimination-law-amendments-2026",
+    "cluster": 1,
+    "chapters": [
+      23
+    ],
+    "areas": [
+      "rights",
+      "labour-social"
+    ],
+    "who": [
+      "citizens",
+      "workers"
+    ],
+    "title_sq": "Mbrojtje më e gjerë nga diskriminimi",
+    "title_en": "Wider protection from discrimination",
+    "summary_sq": "Ndryshimet e 2026 në ligjin për mbrojtjen nga diskriminimi forcojnë pavarësinë e Komisionerit, shtojnë grupet e mbrojtura (përfshirë personat pa shtetësi dhe të huajt rezidentë) dhe forcojnë mbrojtjen në punë dhe në mbrojtjen sociale.",
+    "summary_en": "The 2026 amendments to the anti-discrimination law strengthen the Commissioner's independence, extend protection to more groups (including stateless people and foreign residents) and strengthen protection in employment and social protection.",
+    "enables_sq": [
+      "Nëse je i huaj rezident ose pa shtetësi në Shqipëri, mund të ankohesh për diskriminim te Komisioneri.",
+      "Mund të ankohesh për ngacmim si formë diskriminimi dhe ke mbrojtje më të fortë në punë."
+    ],
+    "enables_en": [
+      "If you are a foreign resident or stateless person in Albania you can bring a discrimination complaint to the Commissioner.",
+      "You can complain about harassment as a form of discrimination and have stronger protection at work."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 22/2026 për ndryshime në ligjin nr. 10221/2010 \"Për mbrojtjen nga diskriminimi\"",
+      "number": "22/2026",
+      "adopted": "2026-02-03",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 2000/43/EC (racial equality); Directives (EU) 2024/1499 and 2024/1500 (standards for equality bodies) – partial"
+    },
+    "status": "in_force",
+    "status_note": "The EC says full alignment with the acquis is still expected.",
+    "sources": [
+      {
+        "title": "KMD – Ligji 10221/2010 i përditësuar (with Law 22/2026)",
+        "url": "https://www.kmd.al/wp-content/uploads/2026/06/Ligji-Per-Mbrojtjen-nga-Diskriminimi_-nr.-10221_2010-perditesuar.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "Lexo.al – Balla: ligji mbyll boshllëqet për viktimat",
+        "url": "https://lexo.al/2025/12/balla-pas-2020-s-u-shfaqen-forma-te-reja-diskriminimi-ligji-mbyll-boshlleqet-per-viktimat-dhe-ankimet-edhe-shqetesimi-behet-diskriminim/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "The content summary comes from media reports of the committee draft; the EU directive mapping is inferred from the EC wording ('racial equality and standards for equality bodies')."
+  },
+  {
+    "id": "journalists-defamation-criminal-code-2026",
+    "cluster": 1,
+    "chapters": [
+      23
+    ],
+    "areas": [
+      "media",
+      "rights",
+      "justice"
+    ],
+    "who": [
+      "citizens",
+      "workers"
+    ],
+    "title_sq": "Gazetarët e regjistruar nuk ndiqen penalisht për shpifje; sulmet ndaj tyre dënohen më rëndë",
+    "title_en": "Registered journalists exempt from criminal defamation; attacks on journalists punished harder",
+    "summary_sq": "Ndryshimet e janarit 2026 në Kodin Penal i përjashtojnë gazetarët e regjistruar nga ndjekja penale për shpifje kur publikojnë në mirëbesim dhe në interes publik. Ato vendosin edhe 1–5 vjet burg për sulmet ndaj gazetarëve. Fyerja mbetet vepër penale dhe për qytetarët e tjerë shpifja mbetet penale.",
+    "summary_en": "January 2026 Criminal Code amendments exempt registered journalists from criminal defamation when they publish in good faith and in the public interest, and set 1–5 years in prison for attacks on journalists. Insult remains a crime, and defamation stays criminal for everyone else.",
+    "enables_sq": [
+      "Si gazetar i regjistruar, nuk mund të ndiqesh penalisht për shpifje kur publikon në mirëbesim, në interes publik dhe sipas etikës; mosmarrëveshjet zgjidhen në rrugë civile.",
+      "Nëse je gazetar dhe të sulmojnë ose të kërcënojnë rëndë në punë, autori rrezikon 1 deri në 5 vjet burg."
+    ],
+    "enables_en": [
+      "As a registered journalist you cannot be criminally prosecuted for defamation when you publish in good faith, in the public interest and ethically; disputes go to civil court.",
+      "If you are a journalist attacked or seriously threatened at work, the attacker faces 1 to 5 years in prison."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 8/2026 për ndryshime në ligjin nr. 7895/1995 \"Kodi Penal i Republikës së Shqipërisë\"",
+      "number": "8/2026",
+      "adopted": "2026-01-28",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Partial decriminalisation only. The criminal code does not yet say who registers journalists, so a separate law on journalist status may follow.",
+    "sources": [
+      {
+        "title": "Reporter.al – Kuvendi miraton dekriminalizimin gjysmak të shpifjes për gazetarët",
+        "url": "https://www.reporter.al/2026/01/28/kuvendi-miraton-dekriminalizimin-gjysmak-te-shpifjes-per-gazetaret/",
+        "kind": "media"
+      },
+      {
+        "title": "Euronews Albania – Kuvendi miraton ndryshime të Kodit Penal",
+        "url": "https://euronews.al/kuvendi-miraton-ndryshime-te-kodit-penal-perfshire-dekriminalizimin-e-shpifjes-per-gazetaret/",
+        "kind": "media"
+      },
+      {
+        "title": "Citizens.al – Dekriminalizimi i pjesshëm dhe rreziku i 'statusit' të gazetarit",
+        "url": "https://citizens.al/2026/01/29/dekriminalizimi-i-pjesshem-dhe-rreziku-i-statusit-te-gazetarit/",
+        "kind": "ngo"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Law number 8/2026 is reported from the parliament.al act page via search; the official text was not opened. Contested: the OSCE welcomed it, while media NGOs call it partial and risky for freelancers. The EC asks for full decriminalisation and anti-SLAPP rules."
+  },
+  {
+    "id": "media-ownership-transparency-avms-2026",
+    "cluster": 1,
+    "chapters": [
+      23,
+      10
+    ],
+    "areas": [
+      "media",
+      "rights"
+    ],
+    "who": [
+      "citizens",
+      "businesses"
+    ],
+    "title_sq": "Kush zotëron televizionet: regjistër publik i pronësisë",
+    "title_en": "Who owns TV channels: a public media-ownership register",
+    "summary_sq": "Ndryshimet e janarit 2026 në ligjin për mediat audiovizive (neni 33/1) krijojnë një bazë kombëtare publike të të dhënave për pronësinë e mediave audiovizive dhe detyrojnë zbulimin e pronarit përfitues, me sanksione për mosrespektimin.",
+    "summary_en": "January 2026 amendments to the audiovisual media law (new Article 33/1) create a public national database of audiovisual media ownership and require beneficial-owner disclosure, with sanctions for non-compliance.",
+    "enables_sq": [
+      "Mund të kontrollosh publikisht kush është pronari i vërtetë i një televizioni ose radioje.",
+      "AMA mund të gjobitë mediat që fshehin pronarët."
+    ],
+    "enables_en": [
+      "You can check publicly who really owns a TV or radio channel.",
+      "The media regulator (AMA) can fine outlets that hide their owners."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 15/2026 për ndryshime në ligjin nr. 97/2013 \"Për mediat audiovizive në Republikën e Shqipërisë\"",
+      "number": "15/2026",
+      "adopted": "2026-01",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2024/1083 (European Media Freedom Act) – ownership transparency, partial"
+    },
+    "status": "in_force",
+    "status_note": "The EC still asks for transparency of media financing, an independent regulator and public broadcaster, and alignment with the EU anti-SLAPP directive.",
+    "sources": [
+      {
+        "title": "Polikum – Ligji Nr. 15/2026: Ndryshime në Ligjin për Mediat Audiovizive",
+        "url": "https://polikum.al/pages/ligji-nr-152026-ndryshime-ne-ligjin-per-mediat-audiovizive-m4qxc892",
+        "kind": "other"
+      },
+      {
+        "title": "Shqiptarja.com – OSBE: ndryshimet afrojnë legjislacionin me standardet evropiane",
+        "url": "https://shqiptarja.com/lajm/ndryshimet-ne-ligjin-per-mediat-audiovizive-prezenca-e-osbese-hap-i-rendesishem-drejt-transparences",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The law number comes from one secondary source. Adoption in January 2026 is confirmed by the EC report."
+  },
+  {
+    "id": "judicial-councils-asset-background-checks-2026",
+    "cluster": 1,
+    "chapters": [
+      23
+    ],
+    "areas": [
+      "justice",
+      "anti-corruption"
+    ],
+    "who": [
+      "citizens",
+      "public-sector"
+    ],
+    "title_sq": "Kontroll i pasurisë dhe figurës edhe për anëtarët jomagjistratë të Këshillave",
+    "title_en": "Asset and background checks for lay members of the judicial councils",
+    "summary_sq": "Ndryshimet e janarit 2026 në ligjin për organet e qeverisjes së sistemit të drejtësisë zbatojnë për anëtarët jomagjistratë të KLGJ-së dhe KLP-së të njëjtin kontroll pasurie dhe figure si për magjistratët. Ndryshime të tjera ndalojnë magjistratët e larguar nga vetingu të japin mësim në Shkollën e Magjistraturës.",
+    "summary_en": "January 2026 amendments to the law on justice-system governance bodies apply the same asset and background checks to lay (non-magistrate) members of the High Judicial and Prosecutorial Councils as to magistrates. Separate amendments ban magistrates removed in vetting from teaching at the School of Magistrates.",
+    "enables_sq": [
+      "Si qytetar në gjyq, ke më shumë siguri se ata që emërojnë dhe disiplinojnë gjyqtarët kanë kaluar kontrolle integriteti.",
+      "Juristët dhe pedagogët që kandidojnë për KLGJ/KLP duhet të deklarojnë pasurinë te ILDKPKI-ja dhe kalojnë verifikim."
+    ],
+    "enables_en": [
+      "If you go to court you have more assurance that the people appointing and disciplining judges have passed integrity checks.",
+      "Lawyers and academics who apply for the councils must declare their assets to HIDAACI and go through verification."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 10/2026 për ndryshime në ligjin nr. 115/2016 \"Për organet e qeverisjes së sistemit të drejtësisë\"",
+      "number": "10/2026",
+      "adopted": "2026-01-28",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Vetting of all judges and prosecutors (2016 reform) is fully completed. Parliament also raised judicial salaries by 2% on 18 September 2026 (challenged by judges' associations).",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 115/2016 (consolidated, amendment note 28.01.2026)",
+        "url": "https://qbz.gov.al/pdf/3eddd3f60a8463399af56b88082e61b106b9a74c675eabcd0165ec54d287d375.pdf?n=Ligj+nr.+115-2016%2C+dat%C3%AB+03.11.2016+-+P%C3%8BR+ORGANET+E+QEVERISJES+S%C3%8B+SISTEMIT+T%C3%8B+DREJT%C3%8BSIS%C3%8B",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The number 10/2026 is inferred from the consolidated-text amendment note found via search. Which act carries the School of Magistrates ban was not confirmed. The benefit to citizens is indirect."
+  },
+  {
+    "id": "state-guaranteed-free-legal-aid",
+    "cluster": 1,
+    "chapters": [
+      23
+    ],
+    "areas": [
+      "justice",
+      "rights"
+    ],
+    "who": [
+      "citizens"
+    ],
+    "title_sq": "Ndihmë juridike falas nga shteti",
+    "title_en": "Free state-guaranteed legal aid",
+    "summary_sq": "Ligji për ndihmën juridike të garantuar nga shteti jep këshillim falas (ndihmë parësore) dhe avokat falas në gjykatë (ndihmë dytësore) për persona me të ardhura të ulëta dhe grupe në nevojë, përmes zyrave vendore të ndihmës juridike.",
+    "summary_en": "The state-guaranteed legal aid law gives free legal advice (primary aid) and a free lawyer in court (secondary aid) to people on low incomes and vulnerable groups, through local legal-aid offices.",
+    "enables_sq": [
+      "Nëse ke të ardhura të ulëta ose je në grup në nevojë (p.sh. viktimë e dhunës në familje ose fëmijë), mund të marrësh këshillim ligjor falas në zyrat e ndihmës juridike.",
+      "Mund të kërkosh avokat falas në gjykatë dhe përjashtim nga tarifat gjyqësore."
+    ],
+    "enables_en": [
+      "If you are on a low income or in a vulnerable group (e.g. a domestic-violence victim or a child) you can get free legal advice at legal-aid offices.",
+      "You can ask for a free lawyer in court and exemption from court fees."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 111/2017 \"Për ndihmën juridike të garantuar nga shteti\"",
+      "number": "111/2017",
+      "adopted": "2017-12-14",
+      "in_force": "2018",
+      "gazette": null,
+      "eu_act": "Directive (EU) 2016/1919 (legal aid in criminal proceedings) – partial, per EC assessments"
+    },
+    "status": "in_force",
+    "status_note": "The EC calls the framework comprehensive but wants a check of the new judicial map's effect on legal aid, plus more funding for CSO providers.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0750",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Older law kept because it is a key 'can do' for citizens. The number and date are well known but were not re-checked in the gazette during this research; the eligibility details are general."
+  },
+  {
+    "id": "national-minorities-protection-law",
+    "cluster": 1,
+    "chapters": [
+      23
+    ],
+    "areas": [
+      "rights",
+      "education"
+    ],
+    "who": [
+      "citizens"
+    ],
+    "title_sq": "Të drejtat e pakicave kombëtare dhe vetëdeklarimi",
+    "title_en": "National minority rights and self-identification",
+    "summary_sq": "Ligji për mbrojtjen e pakicave kombëtare njeh nëntë pakica dhe të drejtën e vetëidentifikimit, përdorimin e gjuhës dhe mësimin në gjuhën amtare. Aktet zbatuese u plotësuan dhe procedura e vetëidentifikimit po zbatohet.",
+    "summary_en": "The national minorities law recognises nine minorities and the right to self-identify, to use the minority language and to be taught in the mother tongue. Implementing acts are complete and the self-identification procedure is being rolled out.",
+    "enables_sq": [
+      "Mund të deklarosh zyrtarisht përkatësinë tënde në një pakicë kombëtare në gjendjen civile.",
+      "Fëmijët e pakicave mund të kërkojnë mësim në gjuhën amtare dhe, kur plotësohen kushtet, mund të përdorin gjuhën e pakicës me pushtetin vendor."
+    ],
+    "enables_en": [
+      "You can officially record your belonging to a national minority in the civil registry.",
+      "Minority children can request mother-tongue teaching, and where conditions are met you can use your minority language with local authorities."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 96/2017 \"Për mbrojtjen e pakicave kombëtare në Republikën e Shqipërisë\"",
+      "number": "96/2017",
+      "adopted": "2017-10-13",
+      "in_force": "2017",
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Awareness events on self-identification were held in March 2026. The State Committee on National Minorities got a budget increase in 2026. The EC says implementation must improve.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Older law. Its number and date are well established but were not re-checked in the gazette during this research."
+  },
+  {
+    "id": "criminal-procedure-code-revision-draft",
+    "cluster": 1,
+    "chapters": [
+      23,
+      24
+    ],
+    "areas": [
+      "justice",
+      "rights"
+    ],
+    "who": [
+      "citizens"
+    ],
+    "title_sq": "Rishikim i Kodit të Procedurës Penale",
+    "title_en": "Revision of the Criminal Procedure Code",
+    "summary_sq": "Ministria e Drejtësisë publikoi për konsultim më 30 shtator 2026 projektin e ndryshimeve në Kodin e Procedurës Penale, së bashku me një projekt të Kodit Penal. Konsultimet vazhdonin në nëntor 2026.",
+    "summary_en": "The Ministry of Justice put draft Criminal Procedure Code revisions out for consultation on 30 September 2026, together with a draft Criminal Code. Consultations were still going on in November 2026.",
+    "enables_sq": [
+      "Mbrojtja (avokati) do të ketë më shumë kompetenca hetimore, sipas projektit.",
+      "Kopjimi i të dhënave të tua gjatë hetimit do të kërkojë autorizim paraprak nga gjykata, sipas projektit."
+    ],
+    "enables_en": [
+      "Under the draft, defence lawyers would get more investigative powers.",
+      "Under the draft, copying your data during an investigation would need prior court authorisation."
+    ],
+    "law": {
+      "name_sq": "Projektligj për ndryshime në Kodin e Procedurës Penale",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Procedural-rights directives (e.g. Directive 2012/13/EU, 2013/48/EU, (EU) 2016/343) – EC flags gaps; alignment of the draft not verified"
+    },
+    "status": "draft",
+    "status_note": "Formal consultation ran 30 September–28 October 2026, with more meetings in late November. A public report on comments will follow before government and parliamentary approval.",
+    "sources": [
+      {
+        "title": "ATSH – Kodi i ri i Procedurës Penale, Gogu: konsultimi vijon (2026-11-26)",
+        "url": "https://ata.gov.al/2026/11/26/kodi-i-ri-i-procedures-penale-gogu-konsultimi-vijon-javen-e-ardhshme-me-median-dhe-shoqerine-civile/",
+        "kind": "media"
+      },
+      {
+        "title": "Ministria e Drejtësisë – Kodi i Procedurës Penale i ndryshuar",
+        "url": "https://www.drejtesia.gov.al/en/kodi-i-procedures-penale-i-ndryshuar/",
+        "kind": "official"
+      },
+      {
+        "title": "Faxweb (BIRN) – Ndryshimet favorizojnë të pasurit dhe 'të fortët'",
+        "url": "https://faxweb.al/trembin-deshmitaret-dhe-demtojne-provat-birn-ndryshimet-ne-kodin-e-procedures-penale-favorizojne-te-pasurit-dhe-te-fortet/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Highly contested: the Prosecutor General's Office asked for changes to about 30 articles, and BIRN argues the draft weakens investigations. The content is likely to change."
+  },
+  {
+    "id": "foreigners-law-2025-single-permit",
+    "cluster": 1,
+    "chapters": [
+      24,
+      2
+    ],
+    "areas": [
+      "migration-travel",
+      "labour-social",
+      "business"
+    ],
+    "who": [
+      "workers",
+      "businesses",
+      "investors",
+      "students",
+      "citizens"
+    ],
+    "title_sq": "Leje pune e qëndrimi më e thjeshtë për të huajt; qytetarët e BE-së pa leje",
+    "title_en": "Easier work and residence permits for foreigners; EU citizens need no permit",
+    "summary_sq": "Ligji nr. 43/2025 ndryshoi ligjin nr. 79/2021 për të huajt. Sipas projektit të konsultuar, leja unike (punë dhe qëndrim) mund të kërkohet nga i huaji, punëdhënësi ose agjencia dhe lëshohet brenda 4 javësh, kurse shtetasit e BE-së përjashtohen nga leja unike. Aktet zbatuese u miratuan gjatë 2026.",
+    "summary_en": "Law 43/2025 amended Foreigners Law 79/2021. Per the consulted draft, the single (work and residence) permit can be requested by the foreigner, the employer or an agency and must be issued within 4 weeks, and EU citizens are exempt from the single permit. Implementing acts were adopted during 2026.",
+    "enables_sq": [
+      "Si punëdhënës, mund të aplikosh vetë për lejen unike të një punëtori të huaj dhe ta marrësh brenda rreth 4 javësh.",
+      "Si qytetar i BE-së (dhe familja jote), mund të jetosh dhe të punosh në Shqipëri pa leje unike, nëse punon ose ke mjete të mjaftueshme.",
+      "Punëtorët sezonalë mund të rikthehen te i njëjti punëdhënës vitin pasardhës.",
+      "Nomadët dixhitalë që punojnë për kompani jashtë vendit mund të marrin leje unike."
+    ],
+    "enables_en": [
+      "As an employer you can apply yourself for a foreign worker's single permit and get it in about 4 weeks.",
+      "As an EU citizen (with your family) you can live and work in Albania without a single permit if you are employed or self-sufficient.",
+      "Seasonal workers can return to the same employer the following year.",
+      "Digital nomads working for companies abroad can get a single permit."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 43/2025 për ndryshime në ligjin nr. 79/2021 \"Për të huajt\"",
+      "number": "43/2025",
+      "adopted": "2025-06-26",
+      "in_force": "2025",
+      "gazette": null,
+      "eu_act": "EU legal-migration acquis (Single Permit, EU Blue Card, Seasonal Workers directives) – exact directives not verified"
+    },
+    "status": "in_force",
+    "status_note": "Implementing legislation adopted during 2026 (EC 2026). Digital-nomad permits exist under Art. 68 of Law 79/2021.",
+    "sources": [
+      {
+        "title": "Policia e Shtetit – Ligji 79/2021 Për të huajt, përditësuar me ligjin 43/2025 (PDF)",
+        "url": "https://asp.gov.al/wp-content/uploads/2025/11/Ligj-PER-TE-HUAJT-2021-06-24-79-perditesuar-2025-PDF.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "ABC News – Më pak procedura për të huajt, 'leje unike' (draft, Sept 2024)",
+        "url": "https://abcnews.al/me-pak-procedura-per-te-huajt-ndryshon-ligji-leje-unike-per-ata-qe-vijne-per-pune-ne-shqiperi/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0750",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "The number and date were checked in the official consolidated text. The specific features (4-week issuance, EU-citizen exemption, seasonal re-hire) come from the September 2024 consultation draft and were not checked one by one in the final text, so treat them as medium confidence. May overlap with Cluster 2 (Chapter 2)."
+  },
+  {
+    "id": "asylum-law-2021",
+    "cluster": 1,
+    "chapters": [
+      24
+    ],
+    "areas": [
+      "migration-travel",
+      "rights"
+    ],
+    "who": [
+      "citizens"
+    ],
+    "title_sq": "Procedurë azili sipas standardeve të BE-së",
+    "title_en": "EU-standard asylum procedure",
+    "summary_sq": "Ligji për azilin rregullon si kërkohet mbrojtja ndërkombëtare në Shqipëri, pritjen, të drejtat dhe ankimin, dhe Komisioni e vlerëson gjerësisht të përafruar me acquis-në e BE-së (para Paktit të 2026).",
+    "summary_en": "The asylum law sets out how to apply for international protection in Albania, reception conditions, rights and appeals; the EC finds it largely aligned with the EU acquis as it stood before the 2026 Pact.",
+    "enables_sq": [
+      "Nëse ke ikur nga persekutimi ose lufta, mund të kërkosh azil në Shqipëri në kufi ose brenda vendit dhe të ankohesh në gjykatë nëse refuzohesh.",
+      "Si refugjat i njohur, ke të drejtë për punë, arsim dhe shërbime shëndetësore."
+    ],
+    "enables_en": [
+      "If you have fled persecution or war you can apply for asylum in Albania at the border or inside the country, and appeal to court if refused.",
+      "As a recognised refugee you have the right to work, education and health services."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 10/2021 \"Për azilin në Republikën e Shqipërisë\"",
+      "number": "10/2021",
+      "adopted": "2021",
+      "in_force": "2021",
+      "gazette": null,
+      "eu_act": "Asylum Procedures Directive 2013/32/EU, Reception Conditions Directive 2013/33/EU, Qualification Directive 2011/95/EU (pre-Pact)"
+    },
+    "status": "in_force",
+    "status_note": "Albania must now align with the EU Pact on Migration and Asylum (applies in the EU from 12 June 2026). A temporary reception centre for unaccompanied minors was set up. Applications rose from 63 to 144.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0750",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Older law; the number was not re-checked in the gazette during this research. The EC wants better referral and access to procedures."
+  },
+  {
+    "id": "border-control-law-2025",
+    "cluster": 1,
+    "chapters": [
+      24
+    ],
+    "areas": [
+      "migration-travel",
+      "security",
+      "tax-customs"
+    ],
+    "who": [
+      "travellers",
+      "businesses"
+    ],
+    "title_sq": "Kalim kufiri më i shpejtë: 'Një ndalesë – një kontroll'",
+    "title_en": "Faster border crossings: 'one stop – one check'",
+    "summary_sq": "Ligji i ri nr. 39/2025 për kontrollin e kufirit shtetëror zëvendëson ligjin e 2016 dhe mundëson parimin 'një ndalesë – një verifikim' për pasagjerët dhe mallrat, i zbatuar me vendim qeverie.",
+    "summary_en": "New Law 39/2025 on state border control replaces the 2016 law and enables the 'one stop – one check' principle for passengers and goods, implemented by government decision.",
+    "enables_sq": [
+      "Në pikat e kalimit ku zbatohet 'një ndalesë – një kontroll', kontrollohesh një herë bashkërisht nga të dy shtetet.",
+      "Transportuesit e mallrave humbasin më pak kohë në kufi."
+    ],
+    "enables_en": [
+      "At crossings using 'one stop – one check' you are checked once, jointly by both countries.",
+      "Freight carriers lose less time at the border."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 39/2025 \"Për kontrollin e kufirit shtetëror\"",
+      "number": "39/2025",
+      "adopted": "2025-06-26",
+      "in_force": "2025",
+      "gazette": null,
+      "eu_act": "Schengen Borders Code, Regulation (EU) 2016/399 (alignment level not verified)"
+    },
+    "status": "in_force",
+    "status_note": "Enters into force 15 days after publication. A follow-up amending bill passed committee in November 2025. A Schengen Action Plan was adopted in January 2026.",
+    "sources": [
+      {
+        "title": "Policia e Shtetit – Ligji nr. 39/2025 Për kontrollin e kufirit shtetëror (PDF)",
+        "url": "https://asp.gov.al/wp-content/uploads/2025/08/Ligji-Nr.39-date-26.6.2025-Per-kontrollin-e-kufirit-shteteror.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "Java News – Reforma në kufi, miratohet parimi 'Një ndalesë-Një verifikim'",
+        "url": "https://javanews.al/reforma-ne-kufi-miratohet-parimi-nje-ndalese-nje-verifikim-per-pasagjeret-dhe-mallrat/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0750",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "'One stop – one check' depends on bilateral agreements and only applies at the crossings where it is in place."
+  },
+  {
+    "id": "passenger-data-api-pnr-law",
+    "cluster": 1,
+    "chapters": [
+      24
+    ],
+    "areas": [
+      "migration-travel",
+      "security",
+      "data-privacy"
+    ],
+    "who": [
+      "travellers",
+      "businesses"
+    ],
+    "title_sq": "Rregulla të qarta për të dhënat e pasagjerëve (API/PNR)",
+    "title_en": "Clear rules on passenger data (API/PNR)",
+    "summary_sq": "Ligji nr. 38/2025 detyron transportuesit ndërkombëtarë të pasagjerëve dhe mallrave t'i dërgojnë të dhënat e udhëtimit vetëm një njësie të caktuar shtetërore. Të dhënat ruhen 5 vjet dhe fshihen pastaj, sipas ligjit për mbrojtjen e të dhënave.",
+    "summary_en": "Law 38/2025 requires international passenger and cargo carriers to send travel data to a single designated state unit. Data is kept for 5 years and then deleted, under data-protection law.",
+    "enables_sq": [
+      "Si udhëtar, e di që të dhënat e rezervimit përdoren vetëm nga një autoritet, për qëllime të përcaktuara (terrorizëm, krime të rënda), dhe fshihen pas 5 vjetësh.",
+      "Transportuesi duhet t'i fshijë të dhënat e tua brenda 24 orëve pas mbërritjes."
+    ],
+    "enables_en": [
+      "As a traveller you know your booking data is used by one authority only, for set purposes (terrorism, serious crime), and is deleted after 5 years.",
+      "Carriers must delete your data within 24 hours of arrival."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 38/2025 \"Për përpunimin e informacionit të udhëtimit në Republikën e Shqipërisë\"",
+      "number": "38/2025",
+      "adopted": "2025-06-26",
+      "in_force": "2025",
+      "gazette": null,
+      "eu_act": "Directive 2004/82/EC (API) and Directive (EU) 2016/681 (PNR) – partial alignment"
+    },
+    "status": "in_force",
+    "status_note": "Enters into force 15 days after publication. The IDP and the authority had 6 months to issue joint guidelines.",
+    "sources": [
+      {
+        "title": "Policia e Shtetit – Ligji nr. 38/2025 (PDF)",
+        "url": "https://asp.gov.al/wp-content/uploads/2025/08/Ligji-Nr.38-date-26.6.2025-Per-perpunimin-e-informacionit-te-udhetimit.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0750",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "The 5-year retention, 24-hour carrier deletion and EU directive footnote were read in the official text."
+  },
+  {
+    "id": "asset-recovery-office-law",
+    "cluster": 1,
+    "chapters": [
+      24,
+      23
+    ],
+    "areas": [
+      "security",
+      "anti-corruption",
+      "justice"
+    ],
+    "who": [
+      "citizens",
+      "public-sector"
+    ],
+    "title_sq": "Zyra për gjurmimin e pasurive kriminale, edhe jashtë vendit",
+    "title_en": "An office to trace criminal assets, including abroad",
+    "summary_sq": "Ligji nr. 44/2025 krijoi Zyrën e Rikuperimit të Aseteve në Policinë e Shtetit, me pavarësi operacionale, për të gjurmuar pasuri të paligjshme brenda dhe jashtë Shqipërisë dhe për të bashkëpunuar me zyrat homologe në BE.",
+    "summary_en": "Law 44/2025 set up the Asset Recovery Office in the State Police, with operational independence, to trace illicit assets in Albania and abroad and cooperate with EU counterparts.",
+    "enables_sq": [
+      "Pasuritë e krimit mund të gjurmohen dhe të sekuestrohen edhe në vendet e BE-së përmes bashkëpunimit të drejtpërdrejtë.",
+      "Pasuritë e konfiskuara mund të ripërdoren për qëllime shoqërore."
+    ],
+    "enables_en": [
+      "Criminal assets can be traced and seized in EU countries through direct office-to-office cooperation.",
+      "Confiscated assets can be reused for social purposes."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 44/2025 \"Për Zyrën e Rikuperimit të Aseteve\"",
+      "number": "44/2025",
+      "adopted": "2025-06-26",
+      "in_force": "2025-07-25",
+      "gazette": "Published 2025-07-10",
+      "eu_act": "Directive (EU) 2024/1260 on asset recovery and confiscation (alignment level not verified)"
+    },
+    "status": "in_force",
+    "status_note": "The office is now fully staffed and all implementing acts are adopted (EC 2026). It is a Reform Agenda step.",
+    "sources": [
+      {
+        "title": "Policia e Shtetit – Law no. 44/2025 Asset Recovery Office (English)",
+        "url": "https://asp.gov.al/wp-content/uploads/2025/08/Law-no.44-Asset-Recovery-Office-26.6.2025-English.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "Reform Monitor – Albania Reform Agenda 2nd semester 2025",
+        "url": "https://reform-monitor.org/wp-content/uploads/2026/04/RA_Update_Reform-Monitor_2nd-Semester-2025_Albania.pdf",
+        "kind": "ngo"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0750",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": null
+  },
+  {
+    "id": "criminal-code-2026-organised-crime-alignment",
+    "cluster": 1,
+    "chapters": [
+      24
+    ],
+    "areas": [
+      "security",
+      "justice"
+    ],
+    "who": [
+      "citizens"
+    ],
+    "title_sq": "Kodi Penal përafrohet me BE-në për krimin e organizuar",
+    "title_en": "Criminal Code aligned with the EU on organised crime",
+    "summary_sq": "Ndryshimet e janarit 2026 në Kodin Penal e përafrojnë ligjin me acquis-në e BE-së për pastrimin e parave, trafikimin e qenieve njerëzore, abuzimin seksual me fëmijët (online dhe offline), trafikun e drogës dhe terrorizmin. Ato rritin dënimet dhe zgjasin parashkrimin për krimet seksuale.",
+    "summary_en": "January 2026 Criminal Code amendments align Albanian law with the EU acquis on money laundering, human trafficking, online and offline child sexual abuse, drug trafficking and terrorism, raising penalties and extending limitation periods for sexual offences.",
+    "enables_sq": [
+      "Abuzimi seksual me fëmijët online ndiqet penalisht si në BE dhe viktimat kanë më shumë kohë për ta denoncuar.",
+      "Prokurorët shqiptarë dhe ata të BE-së punojnë me të njëjtat përkufizime të krimeve, gjë që lehtëson hetimet e përbashkëta."
+    ],
+    "enables_en": [
+      "Online child sexual abuse is prosecuted as in the EU, and victims have longer to report it.",
+      "Albanian and EU prosecutors work with the same crime definitions, which makes joint investigations easier."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 8/2026 për ndryshime në ligjin nr. 7895/1995 \"Kodi Penal i Republikës së Shqipërisë\"",
+      "number": "8/2026",
+      "adopted": "2026-01-28",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive (EU) 2018/1673 (money laundering), 2011/36/EU (trafficking), 2011/93/EU (child sexual abuse), Framework Decision 2004/757/JHA (drugs), Directive (EU) 2017/541 (terrorism) – areas per EC; directive list inferred"
+    },
+    "status": "in_force",
+    "status_note": "Same act as the journalists/defamation changes. The EC says more amendments are needed, including on cybercrime.",
+    "sources": [
+      {
+        "title": "Telegrafi – Parlamenti miraton me 85 vota ndryshimet në Kodin Penal",
+        "url": "https://telegrafi.com/parlamenti-miraton-me-85-vota-ndryshimet-ne-kodin-penal/",
+        "kind": "media"
+      },
+      {
+        "title": "Citizens.al – 50 ndryshime, pa reformë: Kodi Penal si mjet kontrolli",
+        "url": "https://citizens.al/2026/01/28/50-ndryshime-pa-reforme-kodi-penal-si-mjet-kontrolli/",
+        "kind": "ngo"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Law number as for the defamation entry. The package also added non-EU items (e.g. double parking, unpermitted construction)."
+  },
+  {
+    "id": "aml-amendments-2026-beneficial-owners",
+    "cluster": 1,
+    "chapters": [
+      24,
+      4
+    ],
+    "areas": [
+      "finance",
+      "security",
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "investors",
+      "consumers"
+    ],
+    "title_sq": "Kontrolle më të forta kundër pastrimit të parave dhe aksionerëve 'fasadë'",
+    "title_en": "Tighter anti-money-laundering checks and 'front' shareholders",
+    "summary_sq": "Ligji nr. 37/2026 ndryshoi ligjin nr. 9917/2008. Sipas raportimeve, ai lejon bllokimin e përkohshëm të transaksioneve të dyshimta deri në 72 orë dhe zgjeron detyrimet te ata që veprojnë si aksionerë në emër të të tjerëve, për të mos fshehur pronarin përfitues.",
+    "summary_en": "Law 37/2026 amended AML Law 9917/2008. Per reports, it allows suspicious transactions to be frozen temporarily for up to 72 hours and extends duties to nominee shareholders acting for others, so beneficial owners cannot hide.",
+    "enables_sq": [
+      "Si klient banke, mund të të bllokohet përkohësisht një transaksion i dyshimtë deri në 72 orë gjatë verifikimit.",
+      "Si investitor ose partner biznesi, mund të mbështetesh më shumë te regjistri i pronarëve përfitues."
+    ],
+    "enables_en": [
+      "As a bank customer, a suspicious transaction may be held for up to 72 hours while it is checked.",
+      "As an investor or business partner you can rely more on the beneficial-ownership register."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 37/2026 për shtesa dhe ndryshime në ligjin nr. 9917/2008 \"Për parandalimin e pastrimit të parave dhe financimit të terrorizmit\"",
+      "number": "37/2026",
+      "adopted": "2026-04-09",
+      "in_force": null,
+      "gazette": "Fletorja Zyrtare nr. 80/2026",
+      "eu_act": "Directive (EU) 2015/849 (AMLD) – partial"
+    },
+    "status": "in_force",
+    "status_note": "One outlet reported a 1 January 2028 start; this may be confused with the separate new AML law adopted in October 2026.",
+    "sources": [
+      {
+        "title": "avokat.com – Fletorja Zyrtare nr. 80/2026 (index)",
+        "url": "https://avokat.com/sq/fletore-zyrtare/2026/80",
+        "kind": "other"
+      },
+      {
+        "title": "Top Channel – Ndryshon Ligji për pastrimin e parave, bllokimi 72 orë",
+        "url": "https://top-channel.tv/2026/04/07/ndryshon-ligji-per-pastrimin-e-parave-deputetet-votojne-draftin-kerkojne-sqarim-per-bllokimin-72-ore-te-llogarive/",
+        "kind": "media"
+      },
+      {
+        "title": "Reporter.al – Qeveria shton masat ligjore kundër pastrimit të parave",
+        "url": "https://www.reporter.al/2026/04/02/qeveria-shton-masat-ligjore-kunder-pastrimit-te-parave/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Entry-into-force date unclear (see status note). Whether the final text kept the 72-hour freeze wording was not checked (the committee proposed rewording it)."
+  },
+  {
+    "id": "new-aml-cft-law-2026-eu-package",
+    "cluster": 1,
+    "chapters": [
+      24,
+      4,
+      9
+    ],
+    "areas": [
+      "finance",
+      "security",
+      "business",
+      "digital"
+    ],
+    "who": [
+      "businesses",
+      "investors",
+      "consumers"
+    ],
+    "title_sq": "Ligj i ri kundër pastrimit të parave sipas paketës së re të BE-së, edhe për kriptoasetet",
+    "title_en": "New anti-money-laundering law based on the new EU package, crypto included",
+    "summary_sq": "Më 22 tetor 2026 Kuvendi miratoi një ligj të ri për parandalimin e pastrimit të parave dhe financimit të terrorizmit, të përafruar me katër akte të BE-së. Ai fut rregulla për ofruesit e kriptoaseteve, mbikëqyrje sipas rrezikut dhe kontrolle për pronarët përfitues. Hyn në fuqi më 1 janar 2028.",
+    "summary_en": "On 22 October 2026 Parliament adopted a new law on preventing money laundering and terrorist financing, aligned with four EU acts. It brings in rules for crypto-asset service providers, risk-based supervision and beneficial-owner checks. It applies from 1 January 2028.",
+    "enables_sq": [
+      "Ofruesit e shërbimeve me kriptoasete kanë rregulla të qarta për të vepruar ligjërisht dhe transfertat kripto shoqërohen me të dhëna për dërguesin dhe marrësin.",
+      "Bizneset e vogla dhe me rrezik të ulët përballen me kontrolle më të lehta, sepse mbikëqyrja bëhet sipas rrezikut.",
+      "Bankat dhe bizneset me përputhje të plotë me rregullat e BE-së kanë më pak pengesa me bankat korrespondente evropiane."
+    ],
+    "enables_en": [
+      "Crypto-asset service providers get clear rules to operate legally, and crypto transfers must carry sender and receiver information.",
+      "Small and low-risk businesses face lighter checks, because supervision is risk-based.",
+      "Banks and businesses fully aligned with EU rules face fewer obstacles with European correspondent banks."
+    ],
+    "law": {
+      "name_sq": "Ligji i ri \"Për parandalimin e pastrimit të parave dhe financimit të terrorizmit\" (2026)",
+      "number": null,
+      "adopted": "2026-10-22",
+      "in_force": "2028-01-01",
+      "gazette": "Published in the Official Gazette around 2026-11-18 (per Ekofin)",
+      "eu_act": "Four EU AML/CFT acts (not named in the FIU notice; likely Regulation (EU) 2024/1624, Directive (EU) 2024/1640 and Regulation (EU) 2023/1113)"
+    },
+    "status": "adopted",
+    "status_note": "Applies from 1 January 2028 to give institutions time to adapt.",
+    "sources": [
+      {
+        "title": "Financial Intelligence Agency – Parliament adopts the new AML/CFT law",
+        "url": "https://fiu.gov.al/en/albanian-parliament-adopts-the-new-law-on-the-prevention-of-money-laundering-and-terrorist-financing/",
+        "kind": "official"
+      },
+      {
+        "title": "Ekofin – Ligji i ri kundër pastrimit të parave",
+        "url": "https://ekofin.al/ligji-i-ri-kunder-pastrimit-te-parave-kontrolle-me-te-forta-per-bankat-bizneset-dhe-kriptoasetet/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The adoption date and start date come from the official FIU notice, but the law number was not found and the EU acts are not named. Adopted after the EC 2026 report's cut-off, so the EC has not yet assessed it. Overlaps with Chapter 4/9 (Cluster 2)."
+  },
+  {
+    "id": "firearms-import-export-transit-law",
+    "cluster": 1,
+    "chapters": [
+      24
+    ],
+    "areas": [
+      "security",
+      "business",
+      "tax-customs"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Licenca sipas BE-së për importin, eksportin dhe tranzitin e armëve civile",
+    "title_en": "EU-style licences for civilian firearms import, export and transit",
+    "summary_sq": "Ligji nr. 13/2026 vendos një regjim kontrolli shtetëror për importin, eksportin dhe tranzitin e armëve të zjarrit, pjesëve kryesore dhe municioneve, në përputhje me acquis-në e BE-së dhe Protokollin e OKB-së për armët.",
+    "summary_en": "Law 13/2026 sets a state control regime for importing, exporting and transiting firearms, their essential components and ammunition, in line with the EU acquis and the UN Firearms Protocol.",
+    "enables_sq": [
+      "Bizneset e licencuara (tregtarët e armëve të gjuetisë dhe sportive) kanë procedurë të qartë për autorizimet e importit dhe eksportit, të njëjtë me atë në BE.",
+      "Gjuetarët dhe qitësit sportivë kanë rregulla të qarta kur kalojnë kufirin me armët e tyre."
+    ],
+    "enables_en": [
+      "Licensed businesses (hunting and sporting arms dealers) get a clear, EU-style procedure for import and export authorisations.",
+      "Hunters and sport shooters have clear rules when crossing the border with their firearms."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 13/2026 \"Për importin, eksportin dhe transitin e armëve të zjarrit, pjesëve të tyre thelbësore dhe municioneve\"",
+      "number": "13/2026",
+      "adopted": "2026-01-28",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2025/41 (import, export and transit of civilian firearms) per the explanatory report"
+    },
+    "status": "in_force",
+    "status_note": "The EC still wants alignment on marking and on alarm and signal weapons.",
+    "sources": [
+      {
+        "title": "Kuvendi – Ligj nr. 13/2026 (PDF)",
+        "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202602161018372135ligj%20nr.%2013%20dt.%2028.1.2026.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "konsultimipublik.gov.al – Projektligji për importin, eksportin dhe tranzitin e armëve (relacion)",
+        "url": "https://konsultimipublik.gov.al/documents/RENJK_877_Relacioni-shpjegues.doc",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "The hunters and sport-shooters bullet is a reasonable reading of the scope ('transit'); the article text was not checked."
+  },
+  {
+    "id": "medical-industrial-cannabis-licences",
+    "cluster": 1,
+    "chapters": [
+      24
+    ],
+    "areas": [
+      "agriculture-food",
+      "health",
+      "business",
+      "security"
+    ],
+    "who": [
+      "businesses",
+      "farmers",
+      "investors"
+    ],
+    "title_sq": "Kultivim i licencuar i kanabisit për qëllime mjekësore dhe industriale",
+    "title_en": "Licensed cannabis growing for medical and industrial use",
+    "summary_sq": "Ligji për kontrollin e kultivimit dhe përpunimit të kanabisit për qëllime mjekësore dhe industriale lejon kultivimin e licencuar nën Agjencinë Kombëtare për Kontrollin e Kanabisit. Deri në 2026 ishin miratuar 20 nga 26 akte zbatuese.",
+    "summary_en": "The law on controlled cultivation and processing of cannabis for medical and industrial purposes allows licensed growing under the National Cannabis Control Agency. By 2026, 20 of 26 implementing acts had been adopted.",
+    "enables_sq": [
+      "Si biznes ose fermer, mund të aplikosh për licencë për kultivim dhe përpunim kanabisi për përdorim mjekësor ose industrial, nën kontroll të rreptë sigurie."
+    ],
+    "enables_en": [
+      "As a business or farmer you can apply for a licence to grow and process cannabis for medical or industrial use, under strict security controls."
+    ],
+    "law": {
+      "name_sq": "Ligji \"Për kontrollin e kultivimit dhe përpunimit të bimës së kanabisit dhe prodhimit të nënprodukteve të tij për qëllime mjekësore dhe industriale\"",
+      "number": null,
+      "adopted": "2023-07",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "20 of 26 implementing acts adopted (EC 2026); licensing may not yet be fully operational.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0750",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "low",
+    "notes": "The law number and exact date were not verified (the search budget ran out); the July 2023 adoption is from memory and needs checking. It sits under the EC's Chapter 24 drugs section, but it is not an acquis transposition. Related: revised laws on narcotic drugs (amended December 2024) and drug precursors were adopted for EU alignment, but their numbers were not found."
+  },
+  {
+    "id": "concessions-ppp-law-2025",
+    "cluster": 1,
+    "chapters": [
+      5
+    ],
+    "areas": [
+      "procurement",
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "investors",
+      "citizens"
+    ],
+    "title_sq": "Koncesionet dhe PPP-të vetëm me konkurrim të hapur",
+    "title_en": "Concessions and PPPs only through open competition",
+    "summary_sq": "Ligji i ri nr. 88/2025, i përafruar me acquis-në e BE-së, heq propozimet e pakërkuara, njëson procedurat konkurruese, forcon kontrollin e Ministrisë së Financave dhe krijon një agjenci teknike për PPP-të. Zbatohet nga shtatori 2026.",
+    "summary_en": "New Law 88/2025, aligned with the EU acquis, abolishes unsolicited proposals, unifies competitive procedures, strengthens Ministry of Finance control and creates a technical PPP agency. It applies from September 2026.",
+    "enables_sq": [
+      "Si kompani, vendase ose e huaj, mund të konkurrosh në procedurë të hapur për çdo koncesion ose PPP, pa u përjashtuar nga ofertat 'e pakërkuara' të negociuara me një firmë.",
+      "Si qytetar, mund të ndjekësh projektet PPP sepse ato përfshihen në planin kombëtar të investimeve dhe raportohen."
+    ],
+    "enables_en": [
+      "As a company, Albanian or foreign, you can compete in an open procedure for any concession or PPP instead of being shut out by 'unsolicited' deals negotiated with one firm.",
+      "As a citizen you can follow PPP projects, because they are included in the national investment pipeline and reported on."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 88/2025 \"Për koncesionet dhe partneritetin publik privat\"",
+      "number": "88/2025",
+      "adopted": "2025-12-12",
+      "in_force": "2026-09",
+      "gazette": null,
+      "eu_act": "Directive 2014/23/EU (award of concession contracts)"
+    },
+    "status": "in_force",
+    "status_note": "Applies from September 2026 (EC 2026). Implementing acts on thresholds and the common procurement vocabulary were adopted.",
+    "sources": [
+      {
+        "title": "Kuvendi – Ligj nr. 88/2025 (PDF)",
+        "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202512241201592485ligj%20nr.%2088,%20dt.%2012.12.2025.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "President.al – Dekreti për shpalljen e ligjit nr. 88/2025",
+        "url": "https://president.al/presidenti-begaj-dekreton-shpallje-ligji-nr-88-2025/",
+        "kind": "official"
+      },
+      {
+        "title": "Ministria e Ekonomisë – Projektligji i ri për koncesionet dhe PPP-të",
+        "url": "https://ekonomia.gov.al/en/newsroom/11-dhjetor-2025-projektligji-i-ri-per-koncesionet-dhe-ppp-te/",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "The EC warns about new tender exemptions such as the 2026 amendment to the tourist ports law (Law 36/2026), which runs against this direction."
+  },
+  {
+    "id": "public-procurement-e-communication-2024",
+    "cluster": 1,
+    "chapters": [
+      5
+    ],
+    "areas": [
+      "procurement",
+      "business",
+      "digital"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Tenderat publikë plotësisht elektronikë",
+    "title_en": "Fully electronic public tenders",
+    "summary_sq": "Ligji nr. 16/2024 ndryshoi ligjin nr. 162/2020 për prokurimin publik: e bëri komunikimin elektronik të detyrueshëm në çdo fazë, futi ofruesin e shërbimit të prokurimit dhe urdhrin e prokurimit dhe hoqi procedurën 'shërbim konsulence' që nuk njihet nga direktivat e BE-së.",
+    "summary_en": "Law 16/2024 amended Public Procurement Law 162/2020: it made electronic communication mandatory at every stage, introduced procurement service providers and procurement orders, and removed the 'consultancy service' procedure that EU directives do not recognise.",
+    "enables_sq": [
+      "Si biznes, mund të marrësh pjesë në tenderat publikë dhe të komunikosh me autoritetin kontraktor tërësisht online, pa dorëzuar letra.",
+      "Mund të ndjekësh tenderat në sistemin elektronik të APP-së dhe të ankohesh online."
+    ],
+    "enables_en": [
+      "As a business you can take part in public tenders and deal with the contracting authority fully online, with no paper submissions.",
+      "You can follow tenders in the Public Procurement Agency's e-system and file complaints online."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 16/2024 për ndryshime në ligjin nr. 162/2020 \"Për prokurimin publik\"",
+      "number": "16/2024",
+      "adopted": "2024",
+      "in_force": "2024",
+      "gazette": "Published 2024-03-04",
+      "eu_act": "Directive 2014/24/EU and Directive 2014/25/EU (public procurement)"
+    },
+    "status": "in_force",
+    "status_note": "Implementing acts were adopted in September 2024. The EC rates procurement law as largely aligned.",
+    "sources": [
+      {
+        "title": "Lexology – Draft Law Amendment to Law No. 162/2020 'On Public Procurement'",
+        "url": "https://www.lexology.com/library/detail.aspx?g=ebe4b6b0-f35a-4784-a72c-42284cab0dfb",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52025SC0750",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The number and date come from law-firm commentary; the gazette text was not reached."
+  },
+  {
+    "id": "public-procurement-amendments-2026-draft",
+    "cluster": 1,
+    "chapters": [
+      5
+    ],
+    "areas": [
+      "procurement",
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Ndryshime të reja në prokurim për përafrim të plotë me BE-në",
+    "title_en": "New procurement amendments for full EU alignment",
+    "summary_sq": "Një projektligj për ndryshime në ligjin nr. 162/2020 u publikua për konsultim publik më 23 qershor 2026, për të modernizuar procedurat dhe për përafrim të plotë me direktivat 2014/24 dhe 2014/25 dhe rekomandimet e SIGMA-s. Dispozitat për bashkëpunimin ndërkufitar me autoritete të BE-së do të zbatohen vetëm pas anëtarësimit.",
+    "summary_en": "A draft amending Law 162/2020 went to public consultation on 23 June 2026 to modernise procedures and fully align with Directives 2014/24 and 2014/25 and SIGMA advice. Provisions on cross-border cooperation with EU contracting authorities would apply only after accession.",
+    "enables_sq": [
+      "Bizneset do të kenë procedura më të afërta me ato të BE-së, kështu që një firmë që konkurron në Shqipëri e ka më të lehtë të konkurrojë edhe në BE."
+    ],
+    "enables_en": [
+      "Businesses will get procedures closer to EU ones, so a firm that bids in Albania will find it easier to bid in the EU too."
+    ],
+    "law": {
+      "name_sq": "Projektligj \"Për disa ndryshime dhe shtesa në ligjin nr. 162/2020 'Për prokurimin publik', të ndryshuar\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 2014/24/EU and Directive 2014/25/EU"
+    },
+    "status": "draft",
+    "status_note": "Public consultation from 23 June 2026; adoption not confirmed. The EC also flags gaps in defence and security procurement.",
+    "sources": [
+      {
+        "title": "CEE Legal Matters – The Draft Law on Amendments and Additions to Law No. 162/2020",
+        "url": "https://ceelegalmatters.com/countries/albania/the-draft-law-on-amendments-and-additions-to-law-no-162-2020-on-public-procurement-as-amended/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "low",
+    "notes": "Single secondary source (the page could not be fetched; known only from a search snippet). Concrete changes for bidders are unknown."
+  },
+  {
+    "id": "agricultural-census-law-2026",
+    "cluster": 1,
+    "chapters": [
+      18,
+      11
+    ],
+    "areas": [
+      "agriculture-food",
+      "public-admin"
+    ],
+    "who": [
+      "farmers",
+      "businesses",
+      "public-sector"
+    ],
+    "title_sq": "Censi i bujqësisë dhe regjistri kombëtar i fermave",
+    "title_en": "Agricultural census and a national farm register",
+    "summary_sq": "Ligji nr. 66/2026 për censin e bujqësisë rregullon organizimin e censit nga INSTAT sipas rregullave të BE-së dhe hap rrugën për një regjistër kombëtar të fermave. Censi i fundit u bë mbi 15 vjet më parë.",
+    "summary_en": "Law 66/2026 on the agricultural census sets how INSTAT will run the census under EU rules and paves the way for a national farm register. The last census was more than 15 years ago.",
+    "enables_sq": [
+      "Si fermer, do të regjistrohesh në një regjistër kombëtar fermash, bazë për skemat e ardhshme të mbështetjes dhe fondet e BE-së për bujqësinë.",
+      "Bizneset dhe studiuesit do të kenë statistika bujqësore të krahasueshme me BE-në."
+    ],
+    "enables_en": [
+      "As a farmer you will be recorded in a national farm register, the basis for future support schemes and EU agricultural funds.",
+      "Businesses and researchers will get agricultural statistics comparable with the EU."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 66/2026 \"Për censin e bujqësisë\"",
+      "number": "66/2026",
+      "adopted": "2026-07",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2018/1091 (integrated farm statistics) – likely, not verified"
+    },
+    "status": "in_force",
+    "status_note": "Fieldwork postponed: no budget in 2026, so the census moves to 2027 (INSTAT asked for 2027 funds). The general statistics law 17/2018 is already aligned.",
+    "sources": [
+      {
+        "title": "Polikum – Projektligje dhe akte të Kuvendit (Ligj 66/2026)",
+        "url": "https://polikum.al/legjislacioni/projektligje?tip=Ligj&enriched=1&page=1",
+        "kind": "other"
+      },
+      {
+        "title": "Java News – Shtyhet sërish Censi i Bujqësisë",
+        "url": "https://javanews.al/shtyhet-serish-censi-i-bujqesise-nuk-ka-buxhet-do-te-realizohet-vitin-e-ardhshem/",
+        "kind": "media"
+      },
+      {
+        "title": "konsultimipublik.gov.al – RIA për Censin në Bujqësi",
+        "url": "https://www.konsultimipublik.gov.al/documents/RENJK_854_RIA-per-Censusin-ne-Bujqesi--Final-per-publikim.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The EC confirms adoption in July 2026; the number is from a secondary index. Overlaps with Cluster 5 (Chapter 11)."
+  }
+]

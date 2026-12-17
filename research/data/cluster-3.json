@@ -1,0 +1,2364 @@
+[
+  {
+    "id": "electronic-communications-law-eecc",
+    "chapters": [
+      10
+    ],
+    "areas": [
+      "digital",
+      "consumer"
+    ],
+    "who": [
+      "consumers",
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Ligj i ri për komunikimet elektronike sipas Kodit Evropian",
+    "title_en": "New electronic communications law based on the European Code",
+    "summary_sq": "Ligji nr. 54/2024 përafron tregun e telefonisë dhe internetit me Kodin Evropian të Komunikimeve Elektronike. AKEP ka nxjerrë rregullore zbatuese, ndër to përmbledhjen standarde të kontratës që tregon edhe çmimet e roaming-ut në Ballkan dhe BE.",
+    "summary_en": "Law no. 54/2024 aligns Albania's telecoms and internet market with the European Electronic Communications Code. AKEP has issued implementing rules, including a standard contract summary that also shows roaming prices for the Western Balkans and the EU.",
+    "enables_sq": [
+      "Merr para nënshkrimit një përmbledhje të shkurtër e standarde të kontratës me operatorin, ku shihen çmimi, shpejtësia dhe roaming-u.",
+      "Krahason më lehtë ofertat dhe ndërron operator me rregulla të njëjta me ato të BE-së.",
+      "Operatorët e rinj hyjnë në treg me autorizim të përgjithshëm, pa licencë të veçantë."
+    ],
+    "enables_en": [
+      "Get a short, standard contract summary before signing, showing price, speed and roaming terms.",
+      "Compare offers and switch provider under rules modelled on the EU's.",
+      "New operators can enter the market under a general authorisation instead of an individual licence."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 54/2024 \"Për komunikimet elektronike në Republikën e Shqipërisë\"",
+      "number": "54/2024",
+      "adopted": "2024-05-30",
+      "in_force": "2024-12",
+      "gazette": null,
+      "eu_act": "Directive (EU) 2018/1972 (European Electronic Communications Code)"
+    },
+    "status": "in_force",
+    "status_note": "Implementing regulations adopted by AKEP in 2025–2026 (general authorisation, contract summary template, 2026-02-02).",
+    "sources": [
+      {
+        "title": "European Commission – Screening report Albania, Cluster 3",
+        "url": "https://enlargement.ec.europa.eu/document/download/92844bd9-7cf4-4fb1-bcc2-b42a18371480_en?filename=AL_Cluster_3_report_FINAL_clean_publication.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "AKEP – Regulation on the contract summary template (2026)",
+        "url": "https://akep.al/wp-content/uploads/2026/02/AKEP_Regulation-on-establishing-the-Contract-Summary-Template_ENG.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "AKEP – General authorisation regime regulation (2026)",
+        "url": "https://akep.al/wp-content/uploads/2026/02/5.-General_Authorisation_Regime_Regulation.pdf",
+        "kind": "official"
+      }
+    ],
+    "confidence": "high",
+    "notes": "Adoption date 30 May 2024 from EU screening report; EC 2025 report says it entered into force in December 2024 (exact day not found). Contract-summary and switching details are from AKEP rules and the EECC, not read in the law text itself.",
+    "cluster": 3
+  },
+  {
+    "id": "roaming-like-at-home-eu-draft",
+    "chapters": [
+      10
+    ],
+    "areas": [
+      "digital",
+      "consumer",
+      "migration-travel"
+    ],
+    "who": [
+      "travellers",
+      "consumers",
+      "citizens",
+      "businesses"
+    ],
+    "title_sq": "Drejt roaming-ut si në shtëpi me BE-në",
+    "title_en": "Towards 'Roam Like at Home' with the EU",
+    "summary_sq": "Ministria e Infrastrukturës hapi për konsultim publik (dhjetor 2025) ndryshimet në ligjin e komunikimeve elektronike që marrin rregullat e BE-së për roaming-un, me gjoba për operatorët që nuk i zbatojnë. Më 6 nëntor 2026 Komisioni Evropian hapi negociatat për ta shtrirë zonën 'Roam Like at Home' te Shqipëria.",
+    "summary_en": "The Ministry of Infrastructure put amendments to the electronic communications law out for public consultation (December 2025) to take over EU roaming rules, with fines for operators that do not apply them. On 6 November 2026 the European Commission opened negotiations to extend the 'Roam Like at Home' area to Albania.",
+    "enables_sq": [
+      "Kur ligji të miratohet dhe marrëveshja me BE-në të nënshkruhet: telefonon, dërgon mesazhe dhe përdor internet në BE me çmimet e Shqipërisë.",
+      "Turistët dhe biznesmenët nga BE përdorin telefonin në Shqipëri pa kosto shtesë.",
+      "Ndërkohë, roaming-u brenda Ballkanit Perëndimor mbetet falas (që nga korriku 2021)."
+    ],
+    "enables_en": [
+      "Once the law passes and the EU agreement is signed: call, text and use data in the EU at Albanian prices.",
+      "EU visitors and business travellers use their phones in Albania without surcharges.",
+      "Meanwhile, roaming inside the Western Balkans stays free (since July 2021)."
+    ],
+    "law": {
+      "name_sq": "Projektligj për ndryshime në ligjin nr. 54/2024 \"Për komunikimet elektronike\" (roaming)",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2022/612 (Roaming Regulation)"
+    },
+    "status": "draft",
+    "status_note": "Public consultation December 2025; EU–Albania roaming negotiations opened 2026-11-06 (Council authorisation 2026-06-04). No start date for free roaming yet.",
+    "sources": [
+      {
+        "title": "ATA – Albania moves to scrap roaming charges with EU (2025-12-30)",
+        "url": "https://en.ata.gov.al/2025/12/30/albania-moves-to-scrap-roaming-charges-with-eu/",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Commission opens negotiations to extend Roam Like at Home to the Western Balkans (2026-11-06)",
+        "url": "https://enlargement.ec.europa.eu/news/commission-opens-negotiations-extend-roam-home-western-balkans-2026-11-06_en",
+        "kind": "eu"
+      },
+      {
+        "title": "WeBalkans – EU takes another step towards roaming without extra charges",
+        "url": "https://webalkans.eu/en/eu-takes-another-step-towards-roaming-without-extra-charges-in-the-western-balkans/",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Screening report Albania, Cluster 3",
+        "url": "https://enlargement.ec.europa.eu/document/download/92844bd9-7cf4-4fb1-bcc2-b42a18371480_en?filename=AL_Cluster_3_report_FINAL_clean_publication.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Adoption of the national amendment by Parliament not confirmed as of 2026-12-14. A separate voluntary EU–Western Balkans operator declaration lowers roaming data prices in steps (reported cap of 1 GB for about EUR 14 in 2026); that is not a law. Do not promise a date for free EU roaming.",
+    "cluster": 3
+  },
+  {
+    "id": "gigabit-infrastructure-act-draft",
+    "chapters": [
+      10
+    ],
+    "areas": [
+      "digital",
+      "property"
+    ],
+    "who": [
+      "consumers",
+      "businesses",
+      "investors",
+      "citizens"
+    ],
+    "title_sq": "Ligji për rrjetet gigabit: internet i shpejtë më lirë dhe pa kabllo në fasada",
+    "title_en": "Gigabit networks law: cheaper fast internet, fewer cables on façades",
+    "summary_sq": "Projektligji që merr Aktin Evropian për Infrastrukturën Gigabit synon të ulë koston e shtrirjes së fibrës optike: akses në tubacione e shtylla ekzistuese, leje më të shpejta dhe pikë aksesi për rrjetet me kapacitet shumë të lartë në ndërtesat e reja.",
+    "summary_en": "The draft law transposing the EU Gigabit Infrastructure Act aims to cut the cost of rolling out fibre: access to existing ducts and poles, faster permits and access points for very high capacity networks in new buildings.",
+    "enables_sq": [
+      "Ndërtesat e reja duhet të kenë pikë aksesi për fibër optike, që banorët të lidhen me internet shumë të shpejtë.",
+      "Operatorët përdorin tubacionet dhe infrastrukturën ekzistuese në vend që të hapin rrugë të reja ose të varin kabllo në ajër.",
+      "Lejet për ndërtimin e rrjeteve jepen brenda afateve të caktuara."
+    ],
+    "enables_en": [
+      "New buildings must have an access point for fibre, so residents can get very fast internet.",
+      "Operators reuse existing ducts and infrastructure instead of digging new trenches or hanging overhead cables.",
+      "Permits for network works are granted within set deadlines."
+    ],
+    "law": {
+      "name_sq": "Projektligji \"Për masat për uljen e kostove të rrjeteve me kapacitet shumë të lartë\" (Gigabit Infrastructure Act)",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2024/1309 (Gigabit Infrastructure Act)"
+    },
+    "status": "draft",
+    "status_note": "Put to public consultation by the Ministry of Infrastructure and Energy; EC 2026 report says adoption is expected within 2026. Replaces Law 120/2016 (broadband cost reduction).",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Reform Agenda Albania – Annex III to Commission Implementing Decision (Growth Plan)",
+        "url": "https://reform-monitor.org/wp-content/uploads/2025/05/Reform-agenda-Albania.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Vox News – The end of the era of internet cables in the air and on building façades",
+        "url": "https://www.voxnews.al/english/aktualitet/fund-epokes-se-kabllove-te-internetit-ne-ajer-dhe-ne-fasadat-e-pallat-i114770",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Reform Agenda milestone was adoption by June 2026; the EC 2026 report text is garbled ('was adopted on is expected to be adopted within 2026'), so treat as not yet adopted. Consultation date not found. Vox News article could not be opened (403); its content is from search snippets.",
+    "cluster": 3
+  },
+  {
+    "id": "cybersecurity-law-25-2024",
+    "chapters": [
+      10
+    ],
+    "areas": [
+      "digital",
+      "security"
+    ],
+    "who": [
+      "businesses",
+      "public-sector",
+      "citizens"
+    ],
+    "title_sq": "Ligji i ri për sigurinë kibernetike",
+    "title_en": "New cybersecurity law",
+    "summary_sq": "Ligji nr. 25/2024 zëvendësoi ligjin e vitit 2017 dhe vendos detyrime sigurie dhe raportimi për operatorët e infrastrukturave kritike dhe të rëndësishme (energji, banka, telekom, shëndetësi etj.), nën mbikëqyrjen e Autoritetit Kombëtar të Sigurisë Kibernetike. Aktet zbatuese janë plotësuar.",
+    "summary_en": "Law no. 25/2024 replaced the 2017 law and sets security and incident-reporting duties for operators of critical and important information infrastructure (energy, banking, telecoms, health and others), supervised by the National Cyber Security Authority. Implementing legislation is complete.",
+    "enables_sq": [
+      "Bizneset në sektorët kritikë kanë rregulla të qarta se si mbrojnë sistemet dhe kur raportojnë sulmet kibernetike.",
+      "Qytetarët i kanë shërbimet thelbësore (energji, banka, internet) më të mbrojtura nga sulmet.",
+      "Kompanitë shqiptare përgatiten për të njëjtat standarde sigurie që kërkohen në tregun e BE-së."
+    ],
+    "enables_en": [
+      "Businesses in critical sectors get clear rules on protecting systems and reporting cyber incidents.",
+      "Citizens get better-protected essential services (energy, banking, internet).",
+      "Albanian companies prepare for the same security standards required in the EU market."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 25/2024 \"Për sigurinë kibernetike\"",
+      "number": "25/2024",
+      "adopted": "2024",
+      "in_force": "2024",
+      "gazette": null,
+      "eu_act": "Directive (EU) 2016/1148 (NIS1) fully; Directive (EU) 2022/2555 (NIS2) partly"
+    },
+    "status": "in_force",
+    "status_note": "Updated list of critical and important infrastructure operators adopted June 2025; implementing legislation complete per EC 2026 report.",
+    "sources": [
+      {
+        "title": "European Commission – Screening report Albania, Cluster 3",
+        "url": "https://enlargement.ec.europa.eu/document/download/92844bd9-7cf4-4fb1-bcc2-b42a18371480_en?filename=AL_Cluster_3_report_FINAL_clean_publication.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "PwC Albania – Law No. 25/2024 On Cybersecurity",
+        "url": "https://www.pwc.com/al/en/Publications/Law_On_Cybersecurity.html",
+        "kind": "other"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Law number confirmed by EU screening report; exact adoption and entry-into-force dates not reached (PwC page returned 403). Adoption in spring 2024.",
+    "cluster": 3
+  },
+  {
+    "id": "cybersecurity-nis2-amendments-draft",
+    "chapters": [
+      10
+    ],
+    "areas": [
+      "digital",
+      "security"
+    ],
+    "who": [
+      "businesses",
+      "public-sector"
+    ],
+    "title_sq": "Ndryshime në ligjin e sigurisë kibernetike për përafrim të plotë me NIS2",
+    "title_en": "Cybersecurity law amendments for full NIS2 alignment",
+    "summary_sq": "Autoriteti Kombëtar i Sigurisë Kibernetike hapi për konsultim më 23 qershor 2026 projektligjin që ndryshon ligjin nr. 25/2024 për t'u përafruar plotësisht me Direktivën NIS2: vetëdeklarime për masat e sigurisë, deklarim i vendit ku strehohen sistemet, certifikim i produkteve TIK dhe sanksione më të forta.",
+    "summary_en": "On 23 June 2026 the National Cyber Security Authority opened consultation on a draft amending Law 25/2024 to fully align with NIS2: self-declarations on security measures, disclosure of where systems are hosted, certification of ICT products and stronger sanctions.",
+    "enables_sq": [
+      "Operatorët kritikë dhe të rëndësishëm vetëdeklarojnë masat e sigurisë dhe marrin nga Autoriteti tregues sulmesh për t'i bllokuar më herët.",
+      "Firmat që ofrojnë produkte dhe shërbime TIK të certifikuara sipas skemave të BE-së kanë avantazh në tregun shqiptar."
+    ],
+    "enables_en": [
+      "Critical and important operators self-declare their security measures and receive threat indicators from the Authority to block attacks earlier.",
+      "Firms with ICT products and services certified under EU-aligned schemes gain an edge in the Albanian market."
+    ],
+    "law": {
+      "name_sq": "Projektligji \"Për disa ndryshime në ligjin nr. 25/2024 'Për sigurinë kibernetike'\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive (EU) 2022/2555 (NIS2)"
+    },
+    "status": "draft",
+    "status_note": "Public consultation opened 2026-06-23 (RENJK). Not yet approved by government or Parliament as far as found.",
+    "sources": [
+      {
+        "title": "Boga & Associates – Draft law on amending law no. 25/2024 On Cyber Security (2026)",
+        "url": "https://bogalaw.com/pdf/Newsletter%20%20-%20%E2%80%9COn%20amending%20law%20no.%20252024%20On%20Cyber%20Security%E2%80%9D.pdf",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": null,
+    "cluster": 3
+  },
+  {
+    "id": "eid-trust-services-digital-wallet-law-51-2026",
+    "chapters": [
+      10
+    ],
+    "areas": [
+      "digital",
+      "public-admin",
+      "business"
+    ],
+    "who": [
+      "citizens",
+      "businesses",
+      "consumers",
+      "public-sector"
+    ],
+    "title_sq": "Identiteti elektronik, firma elektronike e kualifikuar dhe portofoli digjital i identitetit",
+    "title_en": "Electronic ID, qualified e-signatures and a digital identity wallet",
+    "summary_sq": "Ligji nr. 51/2026, i përafruar plotësisht me Rregulloren eIDAS, zëvendëson ligjet e vjetra për identifikimin elektronik. Ai lejon identifikimin në distancë, krijon listën e besuar të ofruesve të kualifikuar dhe portofolin digjital të identitetit.",
+    "summary_en": "Law no. 51/2026, fully aligned with the eIDAS Regulation, replaces the old electronic identification laws. It allows remote identity checks, creates a trusted list of qualified providers and a digital identity wallet.",
+    "enables_sq": [
+      "Merr mjet identifikimi elektronik pa shkuar fizikisht në sportel, me identifikim në distancë.",
+      "Mban dokumentet dhe identitetin në një portofol digjital në telefon dhe i përdor për shërbime publike e private.",
+      "Bizneset nënshkruajnë kontrata me firmë dhe vulë elektronike të kualifikuar, me vulë kohore, arkivim dhe vërtetim elektronik, të njohura si ekuivalente me letrën.",
+      "Ofruesit shqiptarë të shërbimeve të besuara futen në një listë zyrtare, hap drejt njohjes ndërkufitare me BE-në."
+    ],
+    "enables_en": [
+      "Obtain an electronic ID means without going to a counter, through remote identification.",
+      "Keep your identity and documents in a digital wallet on your phone and use it for public and private services.",
+      "Businesses sign contracts with qualified e-signatures and e-seals, plus time-stamping, e-archiving and validation services.",
+      "Albanian trust service providers are listed on an official trusted list, a step towards cross-border recognition with the EU."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 51/2026 \"Për identifikimin elektronik, shërbimet e besuara dhe portofolin e identitetit digjital\"",
+      "number": "51/2026",
+      "adopted": "2026-05",
+      "in_force": "2026-06-18",
+      "gazette": "Fletorja Zyrtare nr. 115/2026 (2026-06-03)",
+      "eu_act": "Regulation (EU) No 910/2014 (eIDAS), as amended by Regulation (EU) 2024/1183"
+    },
+    "status": "in_force",
+    "status_note": "Repeals Law 9880/2008 and Law 107/2015. Wallet and remote-ID services depend on implementing acts and AKSHI roll-out.",
+    "sources": [
+      {
+        "title": "Boga & Associates – Law no. 51/2026 On Electronic Identification, Trust Services and the Digital Identity Wallet",
+        "url": "https://bogalaw.com/pdf/Newsletter%20-%20On%20Electronic%20Identification%20Trust%20Services%20and%20the%20Digital%20Identity%20Wallet.pdf",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Avokat.com – Fletorja Zyrtare Nr. 115, 2026 (summary)",
+        "url": "https://avokat.com/sq/fletore-zyrtare/2026/115",
+        "kind": "other"
+      }
+    ],
+    "confidence": "high",
+    "notes": "EC 2026 report: adopted May 2026. Gazette 115/2026 published 3 June 2026; in force 18 June 2026 (Boga & Associates).",
+    "cluster": 3
+  },
+  {
+    "id": "ai-law-draft",
+    "chapters": [
+      10
+    ],
+    "areas": [
+      "digital",
+      "rights",
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "citizens",
+      "consumers",
+      "public-sector"
+    ],
+    "title_sq": "Ligji për inteligjencën artificiale (sipas Aktit të BE-së për IA)",
+    "title_en": "Artificial intelligence law (modelled on the EU AI Act)",
+    "summary_sq": "AKSHI hapi për konsultim më 29 maj 2026 projektligjin \"Për inteligjencën artificiale\", i përafruar me Aktin e BE-së për IA: ndalon disa përdorime të rrezikshme, vendos detyrime për sistemet me rrezik të lartë dhe transparencë për përmbajtjen e krijuar me IA.",
+    "summary_en": "On 29 May 2026 AKSHI opened consultation on the draft law 'On Artificial Intelligence', aligned with the EU AI Act: it bans some harmful uses, sets duties for high-risk systems and requires transparency for AI-generated content.",
+    "enables_sq": [
+      "Qytetarët duhet të njoftohen kur flasin me një sistem IA ose kur shohin përmbajtje të krijuar a manipuluar me IA.",
+      "Ndalohen pikëzimi social, njohja e emocioneve në punë e shkollë dhe mbledhja pa dallim e fotove të fytyrave.",
+      "Kompanitë shqiptare që ndërtojnë IA ndjekin të njëjtat rregulla si në BE, gjë që e lehtëson shitjen në tregun evropian."
+    ],
+    "enables_en": [
+      "Citizens must be told when they deal with an AI system or see AI-generated or manipulated content.",
+      "Social scoring, emotion recognition at work and school, and untargeted scraping of face images are banned.",
+      "Albanian companies building AI follow the same rules as in the EU, which eases selling into the EU market."
+    ],
+    "law": {
+      "name_sq": "Projektligji \"Për inteligjencën artificiale\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2024/1689 (AI Act)"
+    },
+    "status": "draft",
+    "status_note": "Public consultation 2026-05-29 to 2026-06-26 (RENJK). AKSHI to be the AI coordinating authority. EC 2026 report notes the draft National AI Strategy 2026–2030.",
+    "sources": [
+      {
+        "title": "Boga & Associates – The Draft Law On Artificial Intelligence in Albania (2026)",
+        "url": "https://bogalaw.com/pdf/Newsletter%20-%20The%20Draft%20Law%20On%20Artificial%20Intelligence%20in%20Albania.pdf",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Government approval or submission to Parliament not confirmed.",
+    "cluster": 3
+  },
+  {
+    "id": "digital-services-law-draft",
+    "chapters": [
+      10
+    ],
+    "areas": [
+      "digital",
+      "consumer",
+      "rights"
+    ],
+    "who": [
+      "consumers",
+      "citizens",
+      "businesses"
+    ],
+    "title_sq": "Ligji për shërbimet digjitale (sipas DSA-së)",
+    "title_en": "Digital services law (modelled on the EU Digital Services Act)",
+    "summary_sq": "Ministria e Infrastrukturës dhe Energjisë hapi për konsultim më 23 korrik 2026 projektligjin \"Për shërbimet digjitale\", pjesërisht i përafruar me DSA-në: krijon Koordinatorin e Shërbimeve Digjitale, rregulla për heqjen e përmbajtjes së paligjshme, ankesat, reklamat dhe gjurmueshmërinë e tregtarëve në platforma.",
+    "summary_en": "On 23 July 2026 the Ministry of Infrastructure and Energy opened consultation on the draft 'Law on Digital Services', partly aligned with the DSA: it creates a Digital Services Coordinator and rules on illegal content, complaints, ads and trader traceability on platforms.",
+    "enables_sq": [
+      "Ankohesh te platforma kur të hiqet një postim ose llogari dhe merr përgjigje të arsyetuar.",
+      "Shikon pse po të shfaqet një reklamë dhe kush e ka paguar.",
+      "Platformat e shitjes online duhet të verifikojnë tregtarët dhe të të njoftojnë nëse ke blerë produkt të paligjshëm.",
+      "Platformat e huaja duhet të caktojnë përfaqësues ligjor për Shqipërinë."
+    ],
+    "enables_en": [
+      "Complain to a platform when a post or account is removed and get a reasoned answer.",
+      "See why you are shown an ad and who paid for it.",
+      "Online marketplaces must verify traders and tell you if you bought an illegal product.",
+      "Foreign platforms must appoint a legal representative for Albania."
+    ],
+    "law": {
+      "name_sq": "Projektligji \"Për shërbimet digjitale në Republikën e Shqipërisë\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2022/2065 (Digital Services Act), partly"
+    },
+    "status": "draft",
+    "status_note": "Public consultation opened 2026-07-23. EC 2026 report confirms consultation on a first draft.",
+    "sources": [
+      {
+        "title": "Boga & Associates – Draft Law On Digital Services in Albania (2026)",
+        "url": "https://bogalaw.com/pdf/Newsletter%20-%20On%20Digital%20Services%20in%20Albania.pdf",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": null,
+    "cluster": 3
+  },
+  {
+    "id": "digital-europe-programme-association",
+    "chapters": [
+      10,
+      25
+    ],
+    "areas": [
+      "digital",
+      "business",
+      "education"
+    ],
+    "who": [
+      "businesses",
+      "students",
+      "public-sector",
+      "investors"
+    ],
+    "title_sq": "Pjesëmarrje në programin 'Evropa Digjitale' të BE-së",
+    "title_en": "Participation in the EU Digital Europe Programme",
+    "summary_sq": "Marrëveshja për pjesëmarrjen e Shqipërisë në programin 'Evropa Digjitale' 2021–2027 u ratifikua me ligjin nr. 87/2023 dhe hyri në fuqi më 6 dhjetor 2023. Me këtë fonde janë hapur Qendra Evropiane të Inovacionit Digjital dhe Qendra për Internet më të Sigurt.",
+    "summary_en": "The agreement on Albania's participation in the Digital Europe Programme 2021–2027 was ratified by Law no. 87/2023 and entered into force on 6 December 2023. It has funded European Digital Innovation Hubs and a Safer Internet Centre.",
+    "enables_sq": [
+      "Firmat, universitetet dhe institucionet shqiptare aplikojnë për fonde të BE-së për IA, siguri kibernetike, aftësi digjitale dhe superkompjuterë.",
+      "NVM-të marrin ndihmë për digjitalizim nga Qendrat Evropiane të Inovacionit Digjital në Shqipëri.",
+      "Prindërit dhe fëmijët kanë Qendër për Internet më të Sigurt për raportim dhe këshilla."
+    ],
+    "enables_en": [
+      "Albanian firms, universities and institutions can apply for EU funding for AI, cybersecurity, digital skills and supercomputing.",
+      "SMEs get digitalisation help from European Digital Innovation Hubs in Albania.",
+      "Parents and children have a Safer Internet Centre for reporting and advice."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 87/2023 \"Për ratifikimin e marrëveshjes ndërkombëtare ndërmjet BE-së dhe Republikës së Shqipërisë për pjesëmarrjen në programin 'Evropa Digjitale' 2021–2027\"",
+      "number": "87/2023",
+      "adopted": "2023-11-02",
+      "in_force": "2023-12-06",
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2021/694 (Digital Europe Programme)"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "European Commission – Screening report Albania, Cluster 3",
+        "url": "https://enlargement.ec.europa.eu/document/download/92844bd9-7cf4-4fb1-bcc2-b42a18371480_en?filename=AL_Cluster_3_report_FINAL_clean_publication.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "status_note": null,
+    "notes": null,
+    "cluster": 3
+  },
+  {
+    "id": "income-tax-law-self-employment-2026",
+    "chapters": [
+      16
+    ],
+    "areas": [
+      "tax-customs",
+      "business"
+    ],
+    "who": [
+      "workers",
+      "businesses"
+    ],
+    "title_sq": "Tatimi mbi të ardhurat: 0% për bizneset e vogla dhe vetëdeklarimi i vetëpunësimit",
+    "title_en": "Income tax: 0% for small businesses and a self-employment declaration",
+    "summary_sq": "Ligji nr. 29/2023 (në fuqi nga 1 janari 2024) mban tatim 0% mbi fitimin për bizneset me xhiro deri në 14 milionë lekë deri në fund të 2029. Ndryshimet me ligjin nr. 81/2025 sqarojnë kur një profesionist me pak klientë tatohet si i vetëpunësuar e jo si punonjës, përjashtojnë sponsorizimet brenda kufirit dhe zëvendësojnë 'monedhat virtuale' me 'kriptoasete'.",
+    "summary_en": "Law no. 29/2023 (in force since 1 January 2024) keeps a 0% profit tax for businesses with turnover up to ALL 14 million until end-2029. Amendments by Law no. 81/2025 clarify when a professional with few clients is taxed as self-employed rather than as an employee, exempt sponsorships within the limit and replace 'virtual currencies' with 'crypto-assets'.",
+    "enables_sq": [
+      "Profesionistët e lirë me një ose pak klientë (p.sh. programues, dizajnerë) dorëzojnë në mars 'Deklaratën e statusit të vetëpunësimit' dhe tatohen mbi fitimin neto, jo si pagë.",
+      "Bizneset e vogla me xhiro deri në 14 milionë lekë paguajnë 0% tatim fitimi deri në 2029.",
+      "Individët dhe subjektet që marrin sponsorizim nuk paguajnë tatim brenda kufirit ligjor."
+    ],
+    "enables_en": [
+      "Freelancers with one or a few clients (e.g. developers, designers) file a 'self-employment status declaration' in March and are taxed on net profit, not as wages.",
+      "Small businesses with turnover up to ALL 14 million pay 0% profit tax until 2029.",
+      "Individuals and entities receiving sponsorship pay no tax on it within the legal limit."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 29/2023 \"Për tatimin mbi të ardhurat\", i ndryshuar me ligjin nr. 81/2025",
+      "number": "81/2025",
+      "adopted": "2025-12-11",
+      "in_force": "2026-01",
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Self-employment declaration procedure set by Instruction no. 9 of 2026-03-12 (first deadline 2026-03-31). The tax administration can still reclassify income if the work is not genuinely independent.",
+    "sources": [
+      {
+        "title": "AlProfit Consult – Income tax changes, March 2026",
+        "url": "https://alprofitconsult.al/en/income-tax-changes-march-2026-self-employed-sponsorships/",
+        "kind": "other"
+      },
+      {
+        "title": "Ekofin – Ndryshime në ligjin e tatimit mbi të ardhurat (vetëpunësimi)",
+        "url": "https://ekofin.al/ndryshime-ne-ligjin-e-tatimit-mbi-te-ardhurat-percaktohen-me-qarte-rastet-e-vetepunesimit-real-dhe-shmangies-tatimore/",
+        "kind": "media"
+      },
+      {
+        "title": "Tirana Diplomat – Begaj dekreton ligjet e paketës fiskale 2026",
+        "url": "https://www.tiranadiplomat.com/2026/01/13/begaj-dekreton-ligjet-e-paketes-fiskale-2026/",
+        "kind": "media"
+      },
+      {
+        "title": "PwC Albania – Tax Alert January 2026",
+        "url": "https://www.pwc.com/al/en/Tax_Alert_January_2026.pdf",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Not an EU-acquis measure as such (EC: income tax law only partially aligned; broader overhaul with mergers and anti-avoidance rules under preparation). Which self-employment rules were introduced by 81/2025 versus the 2023 base law is not fully clear in secondary sources. Laws of the 2026 fiscal package were published 2026-01-15 and took effect 15 days later.",
+    "cluster": 3
+  },
+  {
+    "id": "fiscal-package-2027-income-tax-dividends",
+    "chapters": [
+      16
+    ],
+    "areas": [
+      "tax-customs",
+      "labour-social"
+    ],
+    "who": [
+      "workers",
+      "investors",
+      "businesses"
+    ],
+    "title_sq": "Paketa fiskale 2027: më pak tatim për pagat e mesme, 15% për dividendët",
+    "title_en": "2027 fiscal package: lower tax on middle wages, 15% on dividends",
+    "summary_sq": "Kuvendi miratoi më 27 nëntor 2026 ndryshimet në tatimin mbi të ardhurat që zbatohen nga 1 janari 2027: shkalla 13% shtrihet deri në 300 mijë lekë pagë bruto mujore, 23% deri në 700 mijë dhe 30% mbi të; dividendët tatohen 15% (nga 8%); personat me aftësi të kufizuara përjashtohen nga tatimi mbi pagën.",
+    "summary_en": "On 27 November 2026 Parliament adopted income-tax changes applying from 1 January 2027: the 13% band extends to ALL 300,000 gross monthly pay, 23% up to 700,000 and 30% above; dividends are taxed at 15% (up from 8%); people with disability status are exempt from tax on wages.",
+    "enables_sq": [
+      "Punonjësit me pagë bruto deri në 300 mijë lekë në muaj paguajnë vetëm 13% tatim mbi pagën.",
+      "Personat me aftësi të kufizuara, përfshirë invalidët e punës, nuk paguajnë tatim mbi pagën.",
+      "Pasqyrat financiare për vitin 2027 dorëzohen vetëm në QKB, një sportel i vetëm."
+    ],
+    "enables_en": [
+      "Employees earning up to ALL 300,000 gross a month pay only 13% income tax.",
+      "People with disability status, including work invalids, pay no tax on wages.",
+      "Financial statements for 2027 are filed only once, with the National Business Centre (QKB)."
+    ],
+    "law": {
+      "name_sq": "Ligj për disa ndryshime në ligjin nr. 29/2023 \"Për tatimin mbi të ardhurat\" (paketa fiskale 2027)",
+      "number": null,
+      "adopted": "2026-11-27",
+      "in_force": "2027-01-01",
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "adopted",
+    "status_note": "Applies from 2027-01-01. Also extends to end-2029 the deadline for special-status hotels to claim the 10-year profit-tax exemption. Dividend rate applies to all dividends distributed from 2027, whatever year the profit was earned.",
+    "sources": [
+      {
+        "title": "Monitor.al – Kuvendi miraton me 80 vota paketën (2026-11-27)",
+        "url": "https://monitor.al/kuvendi-miraton-me-80-vota-paketen-nga-tvsh-ja-21-te-dividendi-15-si-ndryshojne-taksat/",
+        "kind": "media"
+      },
+      {
+        "title": "AlProfit Consult – Paketa Fiskale 2027, nen për nen",
+        "url": "https://alprofitconsult.al/projektligjet-e-paketes-fiskale-2027/",
+        "kind": "other"
+      },
+      {
+        "title": "ATSH – Kuvendi miraton paketën fiskale dhe buxhetin 2027",
+        "url": "https://ata.gov.al/2026/11/27/kuvendi-miraton-paketen-fiskale-dhe-buxhetin-e-vitit-2027-pas-seances-maratone/",
+        "kind": "official"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "National fiscal policy, not acquis alignment. Law number and gazette publication not yet found as of 2026-12-14.",
+    "cluster": 3
+  },
+  {
+    "id": "vat-2027-reduced-food-rate-threshold",
+    "chapters": [
+      16
+    ],
+    "areas": [
+      "tax-customs",
+      "consumer",
+      "business"
+    ],
+    "who": [
+      "consumers",
+      "businesses"
+    ],
+    "title_sq": "TVSH 2027: 6% për ushqimet bazë, 21% norma standarde, prag regjistrimi 5 milionë lekë",
+    "title_en": "VAT 2027: 6% on basic food, 21% standard rate, ALL 5 million registration threshold",
+    "summary_sq": "Nga 1 janari 2027 norma standarde e TVSH-së bëhet 21%, 14 kategori ushqimesh bazë tatohen me 6% dhe akomodimi me 10% (agroturizmi i certifikuar mbetet 6%). Me vendim qeverie, pragu i regjistrimit për TVSH ulet nga 10 në 5 milionë lekë xhiro vjetore, me regjistrim automatik.",
+    "summary_en": "From 1 January 2027 the standard VAT rate becomes 21%, 14 basic food categories are taxed at 6% and accommodation at 10% (certified agritourism stays at 6%). By government decision, the VAT registration threshold falls from ALL 10 million to 5 million annual turnover, with automatic registration.",
+    "enables_sq": [
+      "Blen ushqime bazë me TVSH 6% në vend të 20% (lista del me vendim qeverie deri më 15 janar 2027).",
+      "Bizneset me xhiro mbi 5 milionë lekë regjistrohen automatikisht në TVSH dhe mund të zbresin TVSH-në e blerjeve.",
+      "Agroturizmet e certifikuara ruajnë normën 6%."
+    ],
+    "enables_en": [
+      "Buy basic foods with 6% VAT instead of 20% (list to be set by government decision by 15 January 2027).",
+      "Businesses above ALL 5 million turnover are registered for VAT automatically and can deduct input VAT.",
+      "Certified agritourism businesses keep the 6% rate."
+    ],
+    "law": {
+      "name_sq": "Ligj për ndryshime në ligjin nr. 92/2014 \"Për tatimin mbi vlerën e shtuar\" (paketa fiskale 2027); VKM nr. 822, datë 28.10.2026 (pragu i TVSH-së)",
+      "number": null,
+      "adopted": "2026-11-27",
+      "in_force": "2027-01-01",
+      "gazette": null,
+      "eu_act": "Council Directive 2006/112/EC (VAT Directive) – only partly; reduced rates not all in line"
+    },
+    "status": "adopted",
+    "status_note": "Applies from 2027-01-01. Bottled water removed from the 6% list in plenary. Special VAT regime for the Albanian Energy Exchange extended until EU accession.",
+    "sources": [
+      {
+        "title": "AlProfit Consult – Paketa Fiskale 2027, nen për nen",
+        "url": "https://alprofitconsult.al/projektligjet-e-paketes-fiskale-2027/",
+        "kind": "other"
+      },
+      {
+        "title": "Monitor.al – Kuvendi miraton me 80 vota paketën (2026-11-27)",
+        "url": "https://monitor.al/kuvendi-miraton-me-80-vota-paketen-nga-tvsh-ja-21-te-dividendi-15-si-ndryshojne-taksat/",
+        "kind": "media"
+      },
+      {
+        "title": "Top Channel – Për herë të parë normë e reduktuar e TVSH-së për produkte ushqimore",
+        "url": "https://top-channel.tv/2026/11/27/paketa-fiskale-merr-miratimin-e-kuvendit-per-here-te-pare-norme-e-reduktuar-e-tvsh-se-per-54-produkte-ushqimore/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "EC says Albania keeps many VAT exemptions and reduced rates not foreseen in the acquis; new reduced rates may widen that gap. Media first reported '54 products'; the approved text refers to 14 food categories. Law number not yet found.",
+    "cluster": 3
+  },
+  {
+    "id": "vat-farmers-flat-rate-compensation",
+    "chapters": [
+      16,
+      11
+    ],
+    "areas": [
+      "tax-customs",
+      "agriculture-food"
+    ],
+    "who": [
+      "farmers",
+      "businesses"
+    ],
+    "title_sq": "Fermerët marrin 10% kompensim TVSH-je kur shesin te grumbulluesit",
+    "title_en": "Farmers get a 10% VAT flat-rate compensation when selling to collectors",
+    "summary_sq": "Ligji nr. 80/2025 përafron skemën e kompensimit të fermerëve me Direktivën e TVSH-së: fermerët jashtë TVSH-së marrin 10% mbi shitjet te grumbulluesit, përpunuesit ose agroturizmet e certifikuara që lëshojnë faturë fiskale.",
+    "summary_en": "Law no. 80/2025 aligns the farmers' compensation scheme with the VAT Directive: farmers outside the VAT system receive 10% on sales to collectors, processors or certified agritourism businesses that issue a fiscal invoice.",
+    "enables_sq": [
+      "Fermeri i regjistruar si prodhues bujqësor merr 10% të vlerës së shitjes si kompensim, pa u regjistruar vetë në TVSH.",
+      "Aplikimi bëhet online përmes e-Filing."
+    ],
+    "enables_en": [
+      "A farmer registered as an agricultural producer gets 10% of the sale value as compensation without registering for VAT.",
+      "Applications are made online through e-Filing."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 80/2025 \"Për disa ndryshime dhe shtesa në ligjin nr. 92/2014 'Për tatimin mbi vlerën e shtuar'\"",
+      "number": "80/2025",
+      "adopted": "2025-12-11",
+      "in_force": "2026-01",
+      "gazette": null,
+      "eu_act": "Council Directive 2006/112/EC, Arts. 295–305 (flat-rate scheme for farmers)"
+    },
+    "status": "in_force",
+    "status_note": "Applies to sales in 2026; the 2027 VAT amendments remove the 20% reference and appear to continue the scheme (end date beyond 2026 not confirmed).",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "PwC Albania – Tax Alert January 2026",
+        "url": "https://www.pwc.com/al/en/Tax_Alert_January_2026.pdf",
+        "kind": "other"
+      },
+      {
+        "title": "Scan TV – 10% VAT compensation for farmers in force",
+        "url": "https://scantv.al/english/lajme/shqiperia/kompensimi-10-i-tvsh-se-per-fermeret-ne-fuqi-skema-mbeshtet-kost-i28682",
+        "kind": "media"
+      },
+      {
+        "title": "AlProfit Consult – Paketa Fiskale 2027, nen për nen",
+        "url": "https://alprofitconsult.al/projektligjet-e-paketes-fiskale-2027/",
+        "kind": "other"
+      }
+    ],
+    "confidence": "high",
+    "notes": "EC 2026 report confirms the alignment; law number and date from PwC and media. Critics say many smallholders do not meet the criteria.",
+    "cluster": 3
+  },
+  {
+    "id": "tax-debt-cancellation-law-86-2025",
+    "chapters": [
+      16
+    ],
+    "areas": [
+      "tax-customs",
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "citizens"
+    ],
+    "title_sq": "Fshirja e borxheve tatimore dhe doganore të vjetra",
+    "title_en": "Cancellation of old tax and customs debts",
+    "summary_sq": "Ligji nr. 86/2025 fshin plotësisht detyrimet tatimore e doganore deri më 31.12.2014 dhe fal pjesërisht ato të 2015–2019 nëse paguhet pjesa tjetër; për 2020–2024 falen gjobat dhe kamatëvonesat nëse paguhet principali brenda 31.12.2026.",
+    "summary_en": "Law no. 86/2025 fully cancels tax and customs debts up to 31 December 2014 and partly cancels 2015–2019 debts if the rest is paid; for 2020–2024 fines and late interest are waived if the principal is paid by 31 December 2026.",
+    "enables_sq": [
+      "Borxhet tatimore e doganore deri në fund të 2014 fshihen automatikisht (përveç kontributeve të sigurimeve).",
+      "Për 2015–2019: paguan 50% deri më 30.06.2026 ose 75% deri më 31.12.2026 dhe pjesa tjetër, gjobat e kamatat falen.",
+      "Për 2020–2024: paguan principalin deri më 31.12.2026 dhe falen gjobat e kamatëvonesat.",
+      "Mund të tërhiqesh nga ankimi në gjykatë për të përfituar."
+    ],
+    "enables_en": [
+      "Tax and customs debts up to end-2014 are wiped automatically (social insurance contributions excluded).",
+      "For 2015–2019: pay 50% by 30 June 2026 or 75% by 31 December 2026 and the rest, plus fines and interest, is forgiven.",
+      "For 2020–2024: pay the principal by 31 December 2026 and fines and late interest are forgiven.",
+      "You can withdraw a pending court appeal in order to benefit."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 86/2025 \"Për fshirjen, shuarjen dhe pagesën e detyrimeve tatimore ndaj administratës tatimore qendrore e vendore dhe detyrimeve të pagueshme në doganë\"",
+      "number": "86/2025",
+      "adopted": "2025-12-12",
+      "in_force": "2026-01",
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Effects run 2026-01-01 to 2026-12-31: the remaining payment deadline is 31 December 2026. Guideline no. 11/2026 sets the procedure.",
+    "sources": [
+      {
+        "title": "Administrata Tatimore – Pyetje-përgjigje mbi ligjin e faljes dhe ligjin e paqes fiskale",
+        "url": "https://tatime.gov.al/pyetje-pergjigje-mbi-ligjin-e-faljes-dhe-ligjin-e-paqes-fiskale/",
+        "kind": "official"
+      },
+      {
+        "title": "Ligji nr. 86/2025 (text, via OpenCourts)",
+        "url": "https://opencourts.al/dokumenta/1768514185ligj-2025-12-12-86.pdf",
+        "kind": "other"
+      },
+      {
+        "title": "Boga & Associates – Tax Alert – Cancellation of Tax and Customs Obligations and Penalties (2026)",
+        "url": "https://bogalaw.com/pdf/2026%20-%201%20-%20Tax%20Alert%20-%20Cancellation%20of%20Tax%20and%20Customs%20Obligations%20and%20Penalties.pdf",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "Not an EU-alignment measure: the EC 2026 report warns it poses future tax-compliance risks. Show as a national measure inside the accession period, not as EU-driven.",
+    "cluster": 3
+  },
+  {
+    "id": "fiscal-peace-agreement-law-84-2025",
+    "chapters": [
+      16
+    ],
+    "areas": [
+      "tax-customs",
+      "business"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Marrëveshja e Paqes Fiskale për bizneset",
+    "title_en": "Fiscal Peace Agreement for businesses",
+    "summary_sq": "Ligji nr. 84/2025 lejon bizneset e kualifikuara të lidhin vullnetarisht një marrëveshje shumëvjeçare me tatimet: tatim fitimi i paracaktuar (fitimi i vitit të kaluar plus 18%), kontroll më i lehtë për një periudhë dhe rideklarim i pasqyrave financiare me normë shumë të ulët.",
+    "summary_en": "Law no. 84/2025 lets eligible businesses voluntarily sign a multi-year agreement with the tax authority: a pre-set profit tax (last year's taxable profit plus 18%), a lighter audit regime for a period and re-declaration of financial-statement items at a much reduced rate.",
+    "enables_sq": [
+      "Biznesi di paraprakisht sa tatim fitimi do paguajë dhe ka më pak kontrolle për periudhën e marrëveshjes.",
+      "Rideklaron elementë të pasqyrave financiare të deri në tre viteve të fundit me normë të reduktuar."
+    ],
+    "enables_en": [
+      "A business knows its profit tax in advance and faces fewer audits during the agreement.",
+      "It can re-declare financial-statement items for up to the three previous years at a reduced rate."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 84/2025 \"Për Marrëveshjen e Paqes Fiskale\"",
+      "number": "84/2025",
+      "adopted": "2025-12",
+      "in_force": "2026-01",
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Effects until tax year 2028. Guideline no. 10/2026; implementing guidelines approved 2026-05-15. Reported eligibility: gross annual income above ALL 14 million.",
+    "sources": [
+      {
+        "title": "Administrata Tatimore – Pyetje-përgjigje mbi ligjin e faljes dhe ligjin e paqes fiskale",
+        "url": "https://tatime.gov.al/pyetje-pergjigje-mbi-ligjin-e-faljes-dhe-ligjin-e-paqes-fiskale/",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Balkanweb – The President decrees the laws for Fiscal Peace and the cancellation of obligations",
+        "url": "https://www.balkanweb.com/en/presidenti-dekreton-ligjet-per-paqen-fiskale-dhe-fshirjen-e-detyrimeve-kur-nis-zbatimi/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The EC 2026 report 'raises concerns' about this law and the IMF has discussed it; it is not EU-driven. Media describe a 5% rate on re-declared amounts; not confirmed in the official text.",
+    "cluster": 3
+  },
+  {
+    "id": "tax-procedures-cash-limits-79-2025",
+    "chapters": [
+      16
+    ],
+    "areas": [
+      "tax-customs",
+      "business",
+      "consumer"
+    ],
+    "who": [
+      "businesses",
+      "consumers"
+    ],
+    "title_sq": "Procedurat tatimore: kufij më të ulët për pagesat në para në dorë",
+    "title_en": "Tax procedures: lower limits on cash payments",
+    "summary_sq": "Ligji nr. 79/2025 ul kufirin e pagesave cash mes bizneseve nga 150 mijë në 100 mijë lekë, vendos kufi 500 mijë lekë kur blerësi është individ dhe shkurton afatin për korrigjimin e deklaratave nga 36 në 24 muaj. Paketa 2027 zgjeron gjobën 10% për pagesat cash edhe te shitjet për konsumatorët.",
+    "summary_en": "Law no. 79/2025 cuts the cash-payment limit between businesses from ALL 150,000 to 100,000, sets a ALL 500,000 cap when the buyer is an individual and shortens the window to correct returns from 36 to 24 months. The 2027 package extends the 10% fine on cash payments to consumer sales.",
+    "enables_sq": [
+      "Pagesat mbi kufirin bëhen me bankë, gjë që lë gjurmë dhe mbron blerësin.",
+      "Individët korrigjojnë deklaratën vjetore të të ardhurave brenda gjashtë muajve."
+    ],
+    "enables_en": [
+      "Payments above the limit go through a bank, leaving a record that protects the buyer.",
+      "Individuals can correct their annual income declaration within six months."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 79/2025 \"Për disa ndryshime dhe shtesa në ligjin nr. 9920, datë 19.5.2008 'Për procedurat tatimore në Republikën e Shqipërisë'\"",
+      "number": "79/2025",
+      "adopted": "2025-12",
+      "in_force": "2026-01-30",
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Cash rules effective 2026-01-30 (reported). Further tax-procedure amendments adopted 2026-11-27 apply from 2027.",
+    "sources": [
+      {
+        "title": "AlProfit Consult – Tax changes for 2026 in Albania, the fiscal package",
+        "url": "https://alprofitconsult.al/en/expected-legal-changes-to-taxes-for-2026/",
+        "kind": "other"
+      },
+      {
+        "title": "Kuvendi – Projektligj ndryshime në ligjin 9920 (procedurat tatimore), 2025",
+        "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202511141233451349NDRYSHIME%209920%20-%20PROCEDURA%20TATIME.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "Monitor.al – Kuvendi miraton me 80 vota paketën (2026-11-27)",
+        "url": "https://monitor.al/kuvendi-miraton-me-80-vota-paketen-nga-tvsh-ja-21-te-dividendi-15-si-ndryshojne-taksat/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Mainly an anti-informality measure, not acquis alignment. Final text not checked; figures from an advisory firm.",
+    "cluster": 3
+  },
+  {
+    "id": "excise-tobacco-eu-minimum-path",
+    "chapters": [
+      16
+    ],
+    "areas": [
+      "tax-customs",
+      "health"
+    ],
+    "who": [
+      "consumers",
+      "businesses"
+    ],
+    "title_sq": "Akcizat drejt minimumeve të BE-së për duhanin",
+    "title_en": "Excise duties on the path to EU tobacco minimums",
+    "summary_sq": "Ndryshimet në ligjin e akcizave (ligji nr. 47/2026 dhe paketa 2027) vazhdojnë rritjen graduale të akcizës së cigareve deri në 2033 dhe nga 2030 shtojnë pjesën ad valorem mbi çmimin maksimal të shitjes, siç kërkon BE-ja.",
+    "summary_en": "Amendments to the excise law (Law no. 47/2026 and the 2027 package) continue the gradual rise in cigarette excise to 2033 and, from 2030, add an ad valorem part on the maximum retail price, as the EU requires.",
+    "enables_sq": [
+      "Çmimi maksimal i shitjes së cigareve deklarohet paraprakisht në doganë dhe shitja mbi të ndalohet.",
+      "Bizneset e duhanit dhe nikotinës kanë një kalendar të qartë akcizash deri në 2033 për të planifikuar çmimet."
+    ],
+    "enables_en": [
+      "The maximum retail price of cigarettes is declared to customs in advance, and selling above it is banned.",
+      "Tobacco and nicotine businesses get a clear excise calendar to 2033 for price planning."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 61/2012 \"Për akcizat në Republikën e Shqipërisë\", i ndryshuar me ligjin nr. 47/2026 dhe me ndryshimet e paketës fiskale 2027",
+      "number": "47/2026",
+      "adopted": "2026",
+      "in_force": "2026-06",
+      "gazette": "Fletorja Zyrtare nr. 115/2026 (2026-06-03)",
+      "eu_act": "Council Directive 2011/64/EU (tobacco excise structure and rates); Directive (EU) 2020/262 (general excise arrangements)"
+    },
+    "status": "in_force",
+    "status_note": "2027 amendments adopted 2026-11-27 apply from 2027-01-01; ad valorem component from 2030-01-01 (2% rising to 5% in 2033); minimum total excise EUR 90 per 1,000 cigarettes. Content of Law 47/2026 (a single addition) not verified.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "AlProfit Consult – Paketa Fiskale 2027, nen për nen",
+        "url": "https://alprofitconsult.al/projektligjet-e-paketes-fiskale-2027/",
+        "kind": "other"
+      },
+      {
+        "title": "Avokat.com – Fletorja Zyrtare Nr. 115, 2026 (summary)",
+        "url": "https://avokat.com/sq/fletore-zyrtare/2026/115",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Screening report Albania, Cluster 3",
+        "url": "https://enlargement.ec.europa.eu/document/download/92844bd9-7cf4-4fb1-bcc2-b42a18371480_en?filename=AL_Cluster_3_report_FINAL_clean_publication.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Rakia preferential rate and some fuel rates remain below EU minimums (EC). The 2027 fuel 'circulation tax' removal is a separate national-tax change.",
+    "cluster": 3
+  },
+  {
+    "id": "dac7-digital-platform-reporting-draft",
+    "chapters": [
+      16
+    ],
+    "areas": [
+      "tax-customs",
+      "digital"
+    ],
+    "who": [
+      "businesses",
+      "citizens"
+    ],
+    "title_sq": "Platformat digjitale raportojnë të ardhurat e shitësve (DAC7)",
+    "title_en": "Digital platforms report sellers' income (DAC7)",
+    "summary_sq": "Ministria e Financave hapi për konsultim më 15 korrik 2026 projektligjin për shkëmbimin automatik të informacionit nga operatorët e platformave digjitale, i përafruar plotësisht me DAC7. Platformat e qirave, transportit, shërbimeve dhe shitjes së mallrave do t'i raportojnë tatimeve të ardhurat e shitësve, dhe këto informacione shkëmbehen me shtetet e BE-së.",
+    "summary_en": "On 15 July 2026 the Ministry of Finance opened consultation on a draft law on automatic exchange of information by digital platform operators, fully aligned with DAC7. Platforms for rentals, transport, services and goods will report sellers' income to the tax authority, which exchanges it with EU states.",
+    "enables_sq": [
+      "Platformat e huaja (p.sh. për qira afatshkurtra) regjistrohen një herë në Shqipëri ose në një shtet të BE-së dhe raportojnë sipas rregullave të njëjta evropiane.",
+      "Shitësit dhe pronarët që japin me qira marrin nga platforma të njëjtin raport që merr tatimi, që ta plotësojnë deklaratën saktë."
+    ],
+    "enables_en": [
+      "Foreign platforms (e.g. short-term rentals) register once, in Albania or an EU state, and report under the same European rules.",
+      "Sellers and landlords get the same report from the platform as the tax authority, so they can file correctly."
+    ],
+    "law": {
+      "name_sq": "Projektligji \"Për shkëmbimin automatik të informacionit nga operatorët e platformave digjitale\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Council Directive (EU) 2021/514 (DAC7)"
+    },
+    "status": "draft",
+    "status_note": "Public consultation opened 2026-07-15. Annual reporting by 31 January of the following year once in force.",
+    "sources": [
+      {
+        "title": "Boga & Associates – Draft Law On the Automatic Exchange of Information by Digital Platform Operators (2026)",
+        "url": "https://bogalaw.com/pdf/Newsletter%20-%20On%20the%20Automatic%20Exchange%20of%20Information%20by%20Digital%20Platform%20Operators.pdf",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "EC 2026: Albania is preparing amendments to fully align with the Directive on administrative cooperation (DAC).",
+    "cluster": 3
+  },
+  {
+    "id": "e-invoicing-fiscalisation",
+    "chapters": [
+      16
+    ],
+    "areas": [
+      "tax-customs",
+      "digital",
+      "consumer"
+    ],
+    "who": [
+      "businesses",
+      "consumers"
+    ],
+    "title_sq": "Fatura elektronike dhe fiskalizimi në kohë reale",
+    "title_en": "E-invoicing and real-time fiscalisation",
+    "summary_sq": "Ligji \"Për faturën dhe sistemin e monitorimit të qarkullimit\" detyron që çdo faturë mes bizneseve të jetë elektronike dhe çdo kupon për konsumatorin të raportohet në kohë reale te tatimet. Komisioni Evropian e konsideron digjitalizimin e fiskalizimit të plotë.",
+    "summary_en": "The law 'On invoices and the circulation monitoring system' requires all business-to-business invoices to be electronic and every consumer receipt to be reported to the tax authority in real time. The European Commission considers the digitisation of fiscalisation complete.",
+    "enables_sq": [
+      "Konsumatori verifikon me kod QR nëse kuponi është i deklaruar te tatimet.",
+      "Bizneset dërgojnë dhe marrin fatura elektronike përmes sistemit qendror, pa letër.",
+      "Sistemi është bazë për deklarata TVSH-je të parambushura në të ardhmen."
+    ],
+    "enables_en": [
+      "Consumers check via QR code that a receipt was reported to the tax authority.",
+      "Businesses send and receive e-invoices through the central platform, without paper.",
+      "The system is the base for future pre-filled VAT returns."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 87/2019 \"Për faturën dhe sistemin e monitorimit të qarkullimit\"",
+      "number": "87/2019",
+      "adopted": "2019",
+      "in_force": "2021",
+      "gazette": null,
+      "eu_act": "Council Directive 2006/112/EC (invoicing rules); Directive 2014/55/EU (e-invoicing in public procurement), partly"
+    },
+    "status": "in_force",
+    "status_note": "Phased roll-out in 2021 (B2B/B2G e-invoices, then B2C fiscal receipts).",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Screening report Albania, Cluster 3",
+        "url": "https://enlargement.ec.europa.eu/document/download/92844bd9-7cf4-4fb1-bcc2-b42a18371480_en?filename=AL_Cluster_3_report_FINAL_clean_publication.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Law number and roll-out year from prior knowledge, not re-verified in an official source in this session; EU reports confirm the e-fiscalisation system is in operation.",
+    "cluster": 3
+  },
+  {
+    "id": "bank-of-albania-law-2026",
+    "chapters": [
+      17
+    ],
+    "areas": [
+      "finance"
+    ],
+    "who": [
+      "citizens",
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Ligji i ri për Bankën e Shqipërisë: pavarësi sipas standardeve të BE-së",
+    "title_en": "New Bank of Albania law: independence to EU standards",
+    "summary_sq": "Kuvendi miratoi më 29 tetor 2026, me 84 vota, ligjin e ri \"Për Bankën e Shqipërisë\". Ai forcon pavarësinë institucionale dhe financiare të bankës qendrore, ndalon financimin monetar të qeverisë dhe sipas Komisionit Evropian e përafron ligjin me acquis-in.",
+    "summary_en": "On 29 October 2026 Parliament adopted, with 84 votes, a new 'Law on the Bank of Albania'. It strengthens the central bank's institutional and financial independence, bans monetary financing of the government and, according to the European Commission, aligns the law with the acquis.",
+    "enables_sq": [
+      "Stabiliteti i çmimeve mbetet objektivi kryesor, i mbrojtur nga ndërhyrjet politike, gjë që ndihmon kursimet dhe kreditë.",
+      "Qeveria nuk mund të financohet drejtpërdrejt nga banka qendrore.",
+      "Hapet baza ligjore që leku digjital të jetë mjet ligjor pagese, kur Banka të vendosë ta emetojë."
+    ],
+    "enables_en": [
+      "Price stability stays the main goal, shielded from political interference, which protects savings and loans.",
+      "The government cannot be financed directly by the central bank.",
+      "A legal basis for a digital lek as legal tender, if and when the Bank decides to issue it."
+    ],
+    "law": {
+      "name_sq": "Ligji \"Për Bankën e Shqipërisë\" (2026)",
+      "number": null,
+      "adopted": "2026-10-29",
+      "in_force": "2027-01-01",
+      "gazette": null,
+      "eu_act": "TFEU Arts. 123–124, 130; Statute of the ESCB and ECB"
+    },
+    "status": "adopted",
+    "status_note": "Most provisions apply from 2027-01-01; public-procurement rules for the Bank from 2028-01-01; governor immunity provisions depend on Criminal Procedure Code amendments.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Ekofin – The Assembly approves the new law on the Bank of Albania (2026-10-29)",
+        "url": "https://ekofin.al/en/the-assembly-approves-the-new-law-on-the-bank-of-albania-with-some-changes-from-the-initial-proposal/",
+        "kind": "media"
+      },
+      {
+        "title": "Euronews Albania – Parliament approves Bank of Albania law with 84 votes",
+        "url": "https://euronews.al/en/albanian-parliament-approves-amendments-to-bank-of-albania-law-with-84-votes/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Law number not found. The digital-lek article is reported from the draft (Art. 16); confirm it survived in the final text.",
+    "cluster": 3
+  },
+  {
+    "id": "minimum-wage-50000-2026",
+    "chapters": [
+      19
+    ],
+    "areas": [
+      "labour-social"
+    ],
+    "who": [
+      "workers",
+      "businesses"
+    ],
+    "title_sq": "Paga minimale 50 mijë lekë",
+    "title_en": "Minimum wage of ALL 50,000",
+    "summary_sq": "Me VKM nr. 776, datë 19.12.2025, paga minimale mujore u rrit nga 40 mijë në 50 mijë lekë nga 1 janari 2026 (287,3 lekë për orë për 174 orë pune). Rritet edhe baza minimale e kontributeve.",
+    "summary_en": "By Council of Ministers Decision no. 776 of 19 December 2025, the monthly minimum wage rose from ALL 40,000 to 50,000 from 1 January 2026 (ALL 287.3 per hour for 174 working hours). The minimum contribution base rises too.",
+    "enables_sq": [
+      "Çdo punonjës me kohë të plotë ka të drejtë për të paktën 50 mijë lekë bruto në muaj.",
+      "Kontributet minimale për pension llogariten mbi 50 mijë lekë, pra edhe pensioni i ardhshëm del më i lartë."
+    ],
+    "enables_en": [
+      "Every full-time employee is entitled to at least ALL 50,000 gross a month.",
+      "Minimum pension contributions are calculated on ALL 50,000, so future pensions build up faster."
+    ],
+    "law": {
+      "name_sq": "VKM nr. 776, datë 19.12.2025 \"Për përcaktimin e pagës minimale në shkallë vendi\"",
+      "number": "776/2025 (VKM)",
+      "adopted": "2025-12-19",
+      "in_force": "2026-01-01",
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Government decision under the Labour Code, not a law. Maximum contribution base ALL 186,416 from 2026.",
+    "sources": [
+      {
+        "title": "Boga & Associates – Tax Alert – On Determining the National Minimum Wage (2025)",
+        "url": "https://bogalaw.com/pdf/2025%20-%204%20-%20Tax%20Alert%20-%20On%20Determining%20the%20National%20Minimum%20Wage.pdf",
+        "kind": "other"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Single law-firm source with the decision number; not checked in the gazette. Not an acquis measure as such (the EU minimum-wage directive is not part of the screening benchmarks cited), but part of Chapter 19 social policy.",
+    "cluster": 3
+  },
+  {
+    "id": "labour-code-annual-leave-22-days",
+    "chapters": [
+      19
+    ],
+    "areas": [
+      "labour-social"
+    ],
+    "who": [
+      "workers",
+      "businesses"
+    ],
+    "title_sq": "Të paktën 22 ditë pune pushim vjetor me pagesë",
+    "title_en": "At least 22 working days of paid annual leave",
+    "summary_sq": "Ndryshimi i Kodit të Punës me ligjin nr. 91/2024 sqaron që çdo punonjës ka të drejtë për jo më pak se 22 ditë pune pushim vjetor të paguar.",
+    "summary_en": "The Labour Code amendment by Law no. 91/2024 clarifies that every employee is entitled to no less than 22 working days of paid annual leave.",
+    "enables_sq": [
+      "Kërkon nga punëdhënësi të paktën 22 ditë pune pushim të paguar në vit."
+    ],
+    "enables_en": [
+      "Claim at least 22 working days of paid leave a year from your employer."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 91/2024 për ndryshime në ligjin nr. 7961/1995 \"Kodi i Punës i Republikës së Shqipërisë\"",
+      "number": "91/2024",
+      "adopted": "2024",
+      "in_force": "2024-08",
+      "gazette": "Published 2024-08-09",
+      "eu_act": "Directive 2003/88/EC (working time), Art. 7"
+    },
+    "status": "in_force",
+    "status_note": "In force 15 days after publication (2024-08-09).",
+    "sources": [
+      {
+        "title": "PwC Albania – Labour Code amendment: annual paid vacation entitlements",
+        "url": "https://www.pwc.com/al/en/Publications/Annual_Paid_Vacation_Entitlements.html",
+        "kind": "other"
+      },
+      {
+        "title": "Global Expansion – Albania employment guide 2026",
+        "url": "https://www.globalexpansion.com/countrypedia/albania",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Details from search summaries of secondary sources (PwC page returned 403 to direct fetch). EC 2026: limited progress on labour law; an inter-institutional working group on approximating labour legislation was set up. No 2025–2026 Labour Code amendment found (parental leave, remote work, pay transparency still to be aligned).",
+    "cluster": 3
+  },
+  {
+    "id": "foreigners-law-2025-unique-permit",
+    "chapters": [
+      19,
+      2,
+      24
+    ],
+    "areas": [
+      "migration-travel",
+      "labour-social"
+    ],
+    "who": [
+      "workers",
+      "businesses",
+      "students",
+      "citizens"
+    ],
+    "title_sq": "Ligji i rishikuar për të huajt: leje unike më shpejt, lehtësi për qytetarët e BE-së",
+    "title_en": "Revised foreigners law: faster single work-and-residence permit, easier stays for EU citizens",
+    "summary_sq": "Ligji për të huajt u rishikua në qershor 2025, pjesërisht sipas direktivave të BE-së për lejen unike, Kartën Blu, studentët e kërkuesit dhe lëvizjen e lirë. Aktet zbatuese u miratuan gjatë 2026.",
+    "summary_en": "The Law on Foreigners was revised in June 2025, partly in line with EU directives on the single permit, the Blue Card, students and researchers, and free movement. Implementing acts were adopted during 2026.",
+    "enables_sq": [
+      "Punëdhënësi ose një agjenci e licencuar mund të aplikojë për lejen unike të punonjësit të huaj; afati maksimal i shqyrtimit është katër javë.",
+      "Qytetarët e BE-së dhe familjarët e tyre qëndrojnë mbi tre muaj pa leje unike ose leje qëndrimi, nëse punojnë, studiojnë ose kanë mjete e sigurim shëndetësor.",
+      "Krijohet leje e re për punëtorët shtëpiakë; investitorët marrin leje qëndrimi të zakonshme pa miratim nga Agjencia e Punësimit.",
+      "Studentët dhe kërkuesit e huaj ndjekin rregulla të përditësuara sipas BE-së."
+    ],
+    "enables_en": [
+      "An employer or licensed agency can apply for a foreign worker's single permit; processing takes at most four weeks.",
+      "EU citizens and their families can stay over three months without a single or residence permit if they work, study or have means and health insurance.",
+      "A new permit for domestic workers; investors get a standard residence permit without Employment Agency approval.",
+      "Foreign students and researchers follow updated EU-style rules."
+    ],
+    "law": {
+      "name_sq": "Ligj për disa ndryshime në ligjin nr. 79/2021 \"Për të huajt\" (2025)",
+      "number": null,
+      "adopted": "2025-06",
+      "in_force": "2025",
+      "gazette": null,
+      "eu_act": "Directive (EU) 2024/1233 (single permit); Directive (EU) 2021/1883 (Blue Card); Directive (EU) 2016/801 (students and researchers); Directive 2004/38/EC (free movement), partly"
+    },
+    "status": "in_force",
+    "status_note": "Secondary legislation adopted in 2026 (EC 2026). 18,156 work permits issued in 2025, 3,130 to EU citizens.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Boga & Associates – Draft Law On Amending Law No. 79/2021 On Foreigners (2025)",
+        "url": "https://bogalaw.com/pdf/On%20Foreigners%20%20-%20Albania.pdf",
+        "kind": "other"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Adoption in June 2025 confirmed by the EC; the listed provisions come from the draft as submitted to Parliament on 2025-03-28 and may have changed. Law number not found.",
+    "cluster": 3
+  },
+  {
+    "id": "digital-nomad-permit-and-tax-status",
+    "chapters": [
+      19,
+      20
+    ],
+    "areas": [
+      "migration-travel",
+      "tax-customs",
+      "labour-social"
+    ],
+    "who": [
+      "workers",
+      "businesses",
+      "travellers"
+    ],
+    "title_sq": "Nomadët digjitalë: punë në distancë nga Shqipëria me leje unike",
+    "title_en": "Digital nomads: work remotely from Albania with a single permit",
+    "summary_sq": "Ligji për të huajt parashikon leje unike për nomadët digjitalë dhe ndryshimi i ligjit për startup-et (ligji nr. 36/2023) u jep atyre lehtësi tatimore: për 12 muaj nuk konsiderohen rezidentë tatimorë dhe nuk krijojnë seli të përhershme për punëdhënësin e huaj.",
+    "summary_en": "The Law on Foreigners provides a single permit for digital nomads, and the startup-law amendment (Law no. 36/2023) gives them tax relief: for 12 months they are not tax residents and do not create a permanent establishment for their foreign employer.",
+    "enables_sq": [
+      "I huaji që punon në distancë për një kompani ose klientë jashtë Shqipërisë jeton dhe punon ligjërisht këtu me leje unike për nomad digjital.",
+      "Për 12 muajt e parë nuk paguan tatim në Shqipëri si rezident tatimor.",
+      "Kompania e huaj nuk rrezikon të konsiderohet e vendosur në Shqipëri vetëm sepse punonjësi i saj punon nga këtu."
+    ],
+    "enables_en": [
+      "A foreigner working remotely for a company or clients outside Albania can live and work here legally with a digital-nomad single permit.",
+      "For the first 12 months they are not taxed in Albania as a tax resident.",
+      "The foreign company does not risk being treated as established in Albania just because its employee works from here."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 79/2021 \"Për të huajt\" dhe ligji nr. 36/2023 për ndryshime në ligjin nr. 25/2022 \"Për mbështetjen dhe zhvillimin e startup-eve\"",
+      "number": "36/2023",
+      "adopted": "2023",
+      "in_force": "2023-06-28",
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Single permit for digital nomads is issued under Law 79/2021 and its implementing decisions; check the 2025 revision of the foreigners law for any changes to this category.",
+    "sources": [
+      {
+        "title": "KPMG Albania – Recent amendment of the law on support and development of start-ups (2023)",
+        "url": "https://kpmg.com/al/en/insights/2023/07/recent-amendment-of-the-law-on--support-and-development-of-start.html",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Not an EU-acquis measure; it belongs to Albania's competitiveness and labour-market policy under Chapters 19/20. Permit duration and renewal rules were not verified in this session.",
+    "cluster": 3
+  },
+  {
+    "id": "youth-law-youth-guarantee",
+    "chapters": [
+      19,
+      26
+    ],
+    "areas": [
+      "labour-social",
+      "education"
+    ],
+    "who": [
+      "citizens",
+      "students",
+      "workers"
+    ],
+    "title_sq": "Garancia për Rininë shtrihet në gjithë vendin",
+    "title_en": "Youth Guarantee rolled out nationwide",
+    "summary_sq": "Ndryshimet në ligjin për rininë (prill 2025) përfshijnë dispozita për të rinjtë që nuk punojnë, nuk studiojnë dhe nuk ndjekin trajnim (NEET). Në qershor 2026 u miratua plani 2026–2028 që e kalon Garancinë për Rininë nga pilot në tre bashki në gjithë vendin.",
+    "summary_en": "The April 2025 amendments to the Law on Youth add provisions on young people not in employment, education or training (NEET). In June 2026 the 2026–2028 plan moved the Youth Guarantee from a pilot in three municipalities to a nationwide scheme.",
+    "enables_sq": [
+      "I ri pa punë e pa shkollë regjistrohet në zyrën e punësimit dhe brenda një kohe të shkurtër merr ofertë pune, praktike, trajnimi ose rikthimi në shkollë.",
+      "Programi tani vlen në gjithë Shqipërinë, jo vetëm në bashkitë pilot."
+    ],
+    "enables_en": [
+      "A young person out of work and education registers with the employment office and receives an offer of a job, traineeship, training or return to education within a short time.",
+      "The scheme now applies across Albania, not only in pilot municipalities."
+    ],
+    "law": {
+      "name_sq": "Ligj për ndryshime në ligjin \"Për rininë\" (2025); Plani i Zbatimit të Garancisë për Rininë 2026–2028",
+      "number": null,
+      "adopted": "2025-04",
+      "in_force": "2025",
+      "gazette": null,
+      "eu_act": "Council Recommendation of 30 October 2020 on the reinforced Youth Guarantee (2020/C 372/01)"
+    },
+    "status": "in_force",
+    "status_note": "Nationwide implementation plan approved June 2026.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Law number not found. The EU Youth Guarantee is a Council recommendation, not binding acquis.",
+    "cluster": 3
+  },
+  {
+    "id": "startup-law-status-and-support",
+    "chapters": [
+      20,
+      25
+    ],
+    "areas": [
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Statusi 'startup' dhe mbështetja shtetërore për startup-et",
+    "title_en": "'Startup' status and state support for startups",
+    "summary_sq": "Ligji nr. 25/2022 krijon statusin ligjor të startup-it dhe Agjencinë e Startup-eve. Bizneset e reja inovative regjistrohen në Regjistrin e Startup-eve dhe përfitojnë 24 muaj inkubim të rinovueshëm dhe akses në skemat e grantit; thirrja e parë (dhjetor 2024) kishte 3 milionë euro.",
+    "summary_en": "Law no. 25/2022 creates a legal startup status and a Startup Agency. Innovative new firms register in the Startup Register and get a renewable 24-month incubation period and access to grant schemes; the first call (December 2024) was worth EUR 3 million.",
+    "enables_sq": [
+      "Regjistrohesh si startup me vetëdeklarim dhe ruan statusin dhe përfitimet për 24 muaj, me mundësi rinovimi.",
+      "Aplikon për grante nga Agjencia e Startup-eve; përparësi kanë startup-et e drejtuara nga gra dhe ato të gjelbra ose digjitale.",
+      "Inkubatorët dhe akseleratorët njihen si 'lehtësues' dhe mund të marrin mbështetje."
+    ],
+    "enables_en": [
+      "Register as a startup by self-declaration and keep the status and benefits for 24 months, renewable.",
+      "Apply for Startup Agency grants; women-led, green and digital startups get priority.",
+      "Incubators and accelerators are recognised as 'facilitators' and can receive support."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 25/2022 \"Për mbështetjen dhe zhvillimin e startup-eve\", i ndryshuar me ligjin nr. 36/2023",
+      "number": "25/2022",
+      "adopted": "2022-03-10",
+      "in_force": "2022",
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "Ligji për mbështetjen dhe zhvillimin e startup-eve (text, Ministry/Sipërmarrja)",
+        "url": "https://www.sipermarrja.gov.al/wp-content/uploads/2023/08/Ligji-per-mbeshtetjen-dhe-zhvillimin-e-startup-eve.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "UNCTAD Investment Policy Monitor – Albania startup law (2022)",
+        "url": "https://investmentpolicy.unctad.org/investment-policy-monitor/measures/3948/provides-financial-support-to-national-and-foreign-startups",
+        "kind": "other"
+      },
+      {
+        "title": "KPMG Albania – Amendment of the startup law (2023)",
+        "url": "https://kpmg.com/al/en/insights/2023/07/recent-amendment-of-the-law-on--support-and-development-of-start.html",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Official text linked but not read in this session; adoption date from UNCTAD. Not acquis-driven but part of Chapter 20/25 innovation policy and the Reform Agenda.",
+    "status_note": null,
+    "cluster": 3
+  },
+  {
+    "id": "startup-law-amendments-growth-plan",
+    "chapters": [
+      20,
+      25
+    ],
+    "areas": [
+      "business",
+      "finance"
+    ],
+    "who": [
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Ndryshime në ligjin për startup-et: grante, bashkë-investime dhe lehtësi tatimore",
+    "title_en": "Startup law amendments: grants, co-investment and tax breaks",
+    "summary_sq": "Komisioni parlamentar për Çështjet Ligjore miratoi më 15 dhjetor 2025 ndryshimet në ligjin për startup-et që krijojnë një kornizë të unifikuar për startup-et dhe inovacionin, me grante, bashkë-investime, lehtësi tatimore dhe mbrojtje të pronësisë intelektuale, të lidhura me Planin e Rritjes së BE-së.",
+    "summary_en": "On 15 December 2025 Parliament's Legal Affairs Committee approved amendments to the startup law creating a unified framework for startups and innovation, with grants, co-investment, tax breaks and IP protection, linked to the EU Growth Plan.",
+    "enables_sq": [
+      "Startup-et marrin bashkë-investim publik krahas investitorëve privatë dhe instrumente financiare nga Plani i Rritjes së BE-së.",
+      "Parashikohen lehtësi tatimore për startup-et dhe për firmat që investojnë në to."
+    ],
+    "enables_en": [
+      "Startups get public co-investment alongside private investors and financial instruments under the EU Growth Plan.",
+      "Tax breaks are foreseen for startups and for firms investing in them."
+    ],
+    "law": {
+      "name_sq": "Projektligj për ndryshime në ligjin nr. 25/2022 \"Për mbështetjen dhe zhvillimin e startup-eve\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_parliament",
+    "status_note": "Committee approval 2025-12-15. Final plenary vote not confirmed in this research; may already be adopted.",
+    "sources": [
+      {
+        "title": "Albanian Daily News – Committee okays changes to law on startups (2025-12-16)",
+        "url": "https://albaniandailynews.com/news/committee-okays-changes-to-law-on-startups",
+        "kind": "media"
+      },
+      {
+        "title": "Reform Agenda Albania – Annex III to Commission Implementing Decision (Growth Plan)",
+        "url": "https://reform-monitor.org/wp-content/uploads/2025/05/Reform-agenda-Albania.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "low",
+    "notes": "Single media source; specific tax-break rules not seen. Reform Agenda includes improving the legal framework for equity investment in startups (Dec 2025 milestone).",
+    "cluster": 3
+  },
+  {
+    "id": "late-payments-law-81-2026",
+    "chapters": [
+      20,
+      6
+    ],
+    "areas": [
+      "business",
+      "procurement",
+      "justice"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Pagesa brenda 60 ditëve: ligji i ri për vonesat në pagesa",
+    "title_en": "Get paid within 60 days: new late-payments law",
+    "summary_sq": "Ligji nr. 81/2026, i përafruar plotësisht me Direktivën 2011/7/BE, kufizon afatet e pagesës mes bizneseve dhe nga autoritetet publike në 60 ditë, kontrollin e marrjes së mallit në 30 ditë dhe vendos kamatëvonesë automatike.",
+    "summary_en": "Law no. 81/2026, fully aligned with Directive 2011/7/EU, caps payment terms between businesses and from public authorities at 60 days, acceptance checks at 30 days, and makes late-payment interest automatic.",
+    "enables_sq": [
+      "Furnitori merr pagesën brenda 60 ditëve (ose afatit të ligjit, nëse nuk ka marrëveshje); përndryshe kamatëvonesa nis automatikisht.",
+      "Klauzolat që shtyjnë artificialisht datën e marrjes së faturës janë të pavlefshme.",
+      "Për faturat e papaguara dhe të pakontestuara, gjykata lëshon urdhër ekzekutimi brenda 90 ditëve.",
+      "Edhe profesionistët e lirë dhe personat fizikë tregtarë mbrohen; vlen për të gjitha autoritetet kontraktore publike."
+    ],
+    "enables_en": [
+      "A supplier gets paid within 60 days (or the statutory term if none was agreed); otherwise interest runs automatically.",
+      "Clauses that artificially delay the invoice-receipt date are void.",
+      "For unpaid, uncontested invoices, the court issues an enforcement order within 90 days.",
+      "Sole traders and liberal professions are covered too; it applies to all public contracting authorities."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 81/2026 \"Për disa ndryshime në ligjin nr. 48/2014 'Për pagesat e vonuara në detyrimet kontraktore dhe transaksionet tregtare'\"",
+      "number": "81/2026",
+      "adopted": "2026-07",
+      "in_force": "2026-08-20",
+      "gazette": "Published 2026-08-05",
+      "eu_act": "Directive 2011/7/EU (late payment in commercial transactions)"
+    },
+    "status": "in_force",
+    "status_note": "In force 15 days after publication (2026-08-05). The 30/60-day limits must be applied six months after entry into force (about February 2027).",
+    "sources": [
+      {
+        "title": "Boga & Associates – Law No. 81/2026 On Late Payments in Contractual and Commercial Obligations",
+        "url": "https://bogalaw.com/pdf/Newsletter%20-%20On%20Late%20Payments%20in%20Contractual%20and%20Commercial%20Obligations.pdf",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Screening report Albania, Cluster 3",
+        "url": "https://enlargement.ec.europa.eu/document/download/92844bd9-7cf4-4fb1-bcc2-b42a18371480_en?filename=AL_Cluster_3_report_FINAL_clean_publication.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "EC 2026 report confirms alignment with the late payments directive; number and publication date from Boga & Associates. Adoption month inferred from publication.",
+    "cluster": 3
+  },
+  {
+    "id": "strategic-investor-status-ends-2026",
+    "chapters": [
+      20
+    ],
+    "areas": [
+      "business",
+      "environment"
+    ],
+    "who": [
+      "investors",
+      "businesses"
+    ],
+    "title_sq": "Statusi i investitorit strategjik: afati i fundit 31 dhjetor 2026",
+    "title_en": "Strategic investor status: last deadline 31 December 2026",
+    "summary_sq": "Ndryshimet e shkurtit 2025 në ligjin nr. 55/2015 për investimet strategjike e zgjatën aplikimin për statusin e investitorit strategjik deri në fund të 2026. Qeveria ka njoftuar se ligji do të shfuqizohet dhe do të zëvendësohet me një ligj të ri të unifikuar për investimet, siç kërkon BE-ja.",
+    "summary_en": "February 2025 amendments to Law no. 55/2015 on strategic investments extended applications for strategic investor status until end-2026. The government has announced the law will be repealed and replaced by a new unified investment law, as the EU requests.",
+    "enables_sq": [
+      "Deri më 31.12.2026 investitorët mund të aplikojnë ende për statusin 'investitor strategjik' me procedurë të përshpejtuar.",
+      "Pas kësaj, ligji i ri i investimeve (në përgatitje) synon trajtim të barabartë për të gjithë investitorët."
+    ],
+    "enables_en": [
+      "Until 31 December 2026 investors can still apply for 'strategic investor' status with a fast-track procedure.",
+      "After that, the new investment law (in preparation) aims at equal treatment for all investors."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 55/2015 \"Për investimet strategjike në Republikën e Shqipërisë\", i ndryshuar (2025)",
+      "number": "55/2015",
+      "adopted": "2025-02",
+      "in_force": "2025",
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Status window closes 2026-12-31. Reform Agenda milestone: unified investment law adopted by December 2026; EC 2026 says Albania must speed this up. No draft found in official consultation.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Reform Agenda Albania – Annex III to Commission Implementing Decision (Growth Plan)",
+        "url": "https://reform-monitor.org/wp-content/uploads/2025/05/Reform-agenda-Albania.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Albanian Daily News – Strategic investor status deadline extended (2025-01-28)",
+        "url": "https://albaniandailynews.com/news/strategic-investor-status-deadline-extended",
+        "kind": "media"
+      },
+      {
+        "title": "Euronews Albania – Will the Strategic Investments Law be repealed? Rama: we will approve a new draft law",
+        "url": "https://euronews.al/en/?p=85097",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "EU and European Parliament criticise the strategic-investment regime (fast-track permits, weaker environmental scrutiny). Present as an expiring national regime, not an EU-driven opportunity.",
+    "cluster": 3
+  },
+  {
+    "id": "mountain-package-law-20-2025",
+    "chapters": [
+      20,
+      22
+    ],
+    "areas": [
+      "business",
+      "tourism",
+      "property"
+    ],
+    "who": [
+      "investors",
+      "businesses",
+      "farmers"
+    ],
+    "title_sq": "Paketa Malore: 10 vjet pa taksa për investimet në zonat malore",
+    "title_en": "Mountain Package: 10 years of tax exemptions for investments in mountain areas",
+    "summary_sq": "Ligji nr. 20/2025 \"Për paketën malore\" u jep 500 projekteve të para të miratuara në 'zonat me përparësi zhvillimi' malore përjashtim për 10 vjet nga tatimi mbi fitimin, taksa e pasurisë, TVSH për disa shërbime dhe taksa e ndikimit në infrastrukturë.",
+    "summary_en": "Law no. 20/2025 'On the Mountain Package' gives the first 500 approved projects in mountain 'priority development zones' a 10-year exemption from profit tax, property tax, VAT on some services and the infrastructure impact fee.",
+    "enables_sq": [
+      "Hap agroturizëm, turizëm ose prodhim të vogël në zonat malore pa paguar tatim fitimi e taksë pasurie për 10 vjet.",
+      "Kush e ka poseduar tokë shtetërore të paktën 10 vjet mund ta blejë për 1 euro, e lidhur me një projekt investimi të miratuar."
+    ],
+    "enables_en": [
+      "Open agritourism, tourism or small-scale production in mountain areas without profit or property tax for 10 years.",
+      "People who have held state land for at least 10 years can buy it for EUR 1, tied to an approved investment project."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 20/2025 \"Për paketën malore\"",
+      "number": "20/2025",
+      "adopted": "2025",
+      "in_force": "2025",
+      "gazette": null,
+      "eu_act": null
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "FAOLEX – Law No. 20/2025 on the Mountain Package",
+        "url": "https://faolex.fao.org/ru/documents/LEX-FAOC242130/law-no-20-2025-on-the-mountain-package-alb-2025",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "National incentive scheme, not acquis; EC flags it needs attention to biodiversity and to EU state-aid rules. Exact adoption date not confirmed (FAOLEX listing 2025-03-13).",
+    "status_note": null,
+    "cluster": 3
+  },
+  {
+    "id": "single-market-programme-een",
+    "chapters": [
+      20
+    ],
+    "areas": [
+      "business"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Pjesëmarrje në Programin e Tregut të Vetëm të BE-së",
+    "title_en": "Participation in the EU Single Market Programme",
+    "summary_sq": "Shqipëria nënshkroi në fund të dhjetorit 2023 marrëveshjen për Programin e Tregut të Vetëm (2021–2027) dhe është anëtare e Rrjetit Evropian të Ndërmarrjeve (EEN).",
+    "summary_en": "Albania signed the Single Market Programme (2021–2027) agreement in late December 2023 and is a member of the Enterprise Europe Network (EEN).",
+    "enables_sq": [
+      "NVM-të shqiptare gjejnë partnerë biznesi në BE dhe marrin këshillim falas për eksport e inovacion përmes EEN.",
+      "Sipërmarrësit e rinj shkojnë disa muaj te një sipërmarrës me përvojë në BE me programin 'Erasmus për Sipërmarrësit e Rinj'.",
+      "Institucionet shqiptare aplikojnë për fonde të BE-së për mbikëqyrjen e tregut, mbrojtjen e konsumatorit dhe statistikat."
+    ],
+    "enables_en": [
+      "Albanian SMEs find EU business partners and get free export and innovation advice through the EEN.",
+      "Young entrepreneurs spend months with an experienced EU entrepreneur under 'Erasmus for Young Entrepreneurs'.",
+      "Albanian institutions apply for EU funding for market surveillance, consumer protection and statistics."
+    ],
+    "law": {
+      "name_sq": "Marrëveshja BE–Shqipëri për pjesëmarrjen në Programin e Tregut të Vetëm (2023)",
+      "number": null,
+      "adopted": "2023-12",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2021/690 (Single Market Programme)"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "European Commission – Screening report Albania, Cluster 3",
+        "url": "https://enlargement.ec.europa.eu/document/download/92844bd9-7cf4-4fb1-bcc2-b42a18371480_en?filename=AL_Cluster_3_report_FINAL_clean_publication.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Ratification law number and entry-into-force date not found; EC 2026 confirms Albania is participating.",
+    "status_note": null,
+    "cluster": 3
+  },
+  {
+    "id": "tourism-law-83-2026-beach-access",
+    "chapters": [
+      20
+    ],
+    "areas": [
+      "tourism",
+      "consumer",
+      "environment"
+    ],
+    "who": [
+      "citizens",
+      "travellers",
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Ligji i turizmit: plazh i hapur për të gjithë dhe regjistrim elektronik i mysafirëve",
+    "title_en": "Tourism law: beaches open to all and electronic guest registration",
+    "summary_sq": "Ligji nr. 83/2026 ndalon gardhet dhe pengesat që bllokojnë hyrjen e lirë në bregdet, kërkon regjistrim elektronik të mysafirëve në strukturat akomoduese, vendos dy hapa për kategorizimin e hoteleve dhe lejon pezullimin sezonal të ndërtimeve në zonat turistike.",
+    "summary_en": "Law no. 83/2026 bans fences and barriers that block free access to the shore, requires electronic guest registration in accommodation, sets a two-step hotel classification and allows seasonal suspension of construction in tourist areas.",
+    "enables_sq": [
+      "Çdokush hyn lirshëm në bregdet; operatorët e plazheve nuk mund të vendosin gardhe a mure (gjobë 200 mijë lekë).",
+      "Në sezon turistik qeveria mund të ndalojë punimet e ndërtimit që prishin qetësinë e zonave turistike.",
+      "Hotelet marrin certifikatë kategorizimi paraprake para lejes së ndërtimit, pastaj klasifikim pas përfundimit."
+    ],
+    "enables_en": [
+      "Anyone can freely access the shore; beach operators cannot put up fences or walls (fine ALL 200,000).",
+      "In tourist season the government can halt construction works that disturb tourist areas.",
+      "Hotels get a preliminary category certificate before the building permit, then a classification after completion."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 83/2026 \"Për disa ndryshime në ligjin nr. 93/2015 'Për turizmin'\"",
+      "number": "83/2026",
+      "adopted": "2026-07",
+      "in_force": "2026-08",
+      "gazette": "Published 2026-07-30",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Hotel categories now set by Council of Ministers decision.",
+    "sources": [
+      {
+        "title": "Boga & Associates – Law No. 83/2026 On amending Law No. 93/2015 On Tourism",
+        "url": "https://bogalaw.com/pdf/Newsletter%20-%20On%20Tourism%20.pdf",
+        "kind": "other"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "National sectoral law; EC 2026 (Chapter 20) asks for sustainable tourism management and tourism data. Entry-into-force date assumed standard 15 days after publication; not verified.",
+    "cluster": 3
+  },
+  {
+    "id": "horizon-europe-association",
+    "chapters": [
+      25
+    ],
+    "areas": [
+      "education",
+      "business"
+    ],
+    "who": [
+      "students",
+      "businesses",
+      "public-sector"
+    ],
+    "title_sq": "Shqipëria e asociuar plotësisht në Horizon Europe",
+    "title_en": "Albania fully associated to Horizon Europe",
+    "summary_sq": "Shqipëria është e asociuar në Horizon Europe, programi i BE-së për kërkim dhe inovacion 2021–2027, me marrëveshje që prodhon efekte ligjore që nga 2022. 2025–2026 ishte viti më i suksesshëm: 15 grante me 3,78 milionë euro kontribut të BE-së.",
+    "summary_en": "Albania is associated to Horizon Europe, the EU's 2021–2027 research and innovation programme, under an agreement producing legal effects since 2022. 2025–2026 was its best year: 15 grants worth EUR 3.78 million in EU contribution.",
+    "enables_sq": [
+      "Universitetet, kërkuesit dhe firmat shqiptare aplikojnë për grante Horizon Europe me të njëjtat kushte si ato të BE-së.",
+      "Kërkuesit marrin bursa Marie Skłodowska-Curie dhe grante të Këshillit Evropian të Kërkimit.",
+      "Startup-et inovative aplikojnë në Këshillin Evropian të Inovacionit (EIC)."
+    ],
+    "enables_en": [
+      "Albanian universities, researchers and firms apply for Horizon Europe grants on the same terms as EU entities.",
+      "Researchers can win Marie Skłodowska-Curie fellowships and European Research Council grants.",
+      "Innovative startups can apply to the European Innovation Council (EIC)."
+    ],
+    "law": {
+      "name_sq": "Marrëveshja BE–Shqipëri për asocimin në Horizon Europe (2021–2027)",
+      "number": null,
+      "adopted": "2022",
+      "in_force": "2022",
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2021/695 (Horizon Europe)"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "European Commission – List of participating countries in Horizon Europe, v4.2 (2026-10-07)",
+        "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/list-3rd-country-participation_horizon-euratom_en.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Screening report Albania, Cluster 3",
+        "url": "https://enlargement.ec.europa.eu/document/download/92844bd9-7cf4-4fb1-bcc2-b42a18371480_en?filename=AL_Cluster_3_report_FINAL_clean_publication.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "EU source confirms association (moved to 'legal effects' list in the 2022-07-01 update); ratification law number not found. Also: COST member since 2018, EUREKA full member since July 2021; Elbasan holds the EU Climate-Neutral Cities Mission Label.",
+    "status_note": null,
+    "cluster": 3
+  },
+  {
+    "id": "vet-dual-and-lifelong-qualifications",
+    "chapters": [
+      26,
+      19
+    ],
+    "areas": [
+      "education",
+      "labour-social"
+    ],
+    "who": [
+      "students",
+      "workers",
+      "businesses"
+    ],
+    "title_sq": "Arsim profesional dual dhe njohje e aftësive të fituara në punë",
+    "title_en": "Dual vocational training and recognition of skills learned at work",
+    "summary_sq": "Korniza ligjore për arsimin profesional (ligji nr. 15/2017) u përditësua për sistemin dual me përfshirjen e punëdhënësve, që nga 2025–2026 në 15 shkolla. Në qershor 2026 u plotësua korniza rregullatore që përfshin kualifikimet e të nxënit gjatë gjithë jetës në katalogun kombëtar.",
+    "summary_en": "The vocational education framework (Law no. 15/2017) was updated for a dual system with employer participation, now in 15 schools in 2025–2026. In June 2026 the regulatory framework adding lifelong-learning qualifications to the national catalogue was completed.",
+    "enables_sq": [
+      "Nxënësit e shkollave profesionale mësojnë një pjesë të kohës te një punëdhënës real.",
+      "Të rriturit marrin certifikatë kualifikimi zyrtare për aftësitë e fituara në punë ose në kurse jo-formale.",
+      "Kualifikimet shqiptare janë të lidhura me Kornizën Evropiane të Kualifikimeve, gjë që i bën më të kuptueshme jashtë vendit."
+    ],
+    "enables_en": [
+      "Vocational students spend part of their training with a real employer.",
+      "Adults can get an official qualification certificate for skills learned at work or in non-formal courses.",
+      "Albanian qualifications are referenced to the European Qualifications Framework, making them easier to understand abroad."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 15/2017 \"Për arsimin dhe formimin profesional\", me aktet nënligjore të 2025–2026",
+      "number": "15/2017",
+      "adopted": "2017",
+      "in_force": "2017",
+      "gazette": null,
+      "eu_act": "Council Recommendation on the European Qualifications Framework (2017); Council Recommendation on validation of non-formal and informal learning (2012)"
+    },
+    "status": "in_force",
+    "status_note": "Lifelong-learning qualifications framework completed June 2026; adult participation still low.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Screening report Albania, Cluster 3",
+        "url": "https://enlargement.ec.europa.eu/document/download/92844bd9-7cf4-4fb1-bcc2-b42a18371480_en?filename=AL_Cluster_3_report_FINAL_clean_publication.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The 2024–2026 changes are mainly implementing acts; specific act numbers not found.",
+    "cluster": 3
+  },
+  {
+    "id": "education-agency-and-pre-university-law-2026",
+    "chapters": [
+      26
+    ],
+    "areas": [
+      "education",
+      "public-admin"
+    ],
+    "who": [
+      "students",
+      "citizens",
+      "public-sector"
+    ],
+    "title_sq": "Agjencia Kombëtare e Shërbimeve Arsimore dhe ndryshime në ligjin për arsimin parauniversitar",
+    "title_en": "National Agency for Educational Services and pre-university education amendments",
+    "summary_sq": "Ligji nr. 43/2026 krijoi Agjencinë Kombëtare të Shërbimeve Arsimore (mars–maj 2026) dhe ligji nr. 26/2026 solli shtesa në ligjin për sistemin arsimor parauniversitar. U krijua edhe Inspektorati Qendror i Arsimit Parauniversitar.",
+    "summary_en": "Law no. 43/2026 created the National Agency for Educational Services (2026) and Law no. 26/2026 amended the pre-university education law. A Central Inspectorate of Pre-University Education was also set up.",
+    "enables_sq": [
+      "Prindërit dhe nxënësit kanë një agjenci të vetme kombëtare për shërbimet arsimore.",
+      "Shkollat kontrollohen nga një inspektorat qendror që verifikon zbatimin e ligjit."
+    ],
+    "enables_en": [
+      "Parents and pupils deal with a single national agency for educational services.",
+      "Schools are overseen by a central inspectorate that checks legal compliance."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 43/2026 (Agjencia Kombëtare e Shërbimeve Arsimore); ligji nr. 26/2026 për ndryshime në ligjin \"Për sistemin arsimor parauniversitar\"",
+      "number": "43/2026",
+      "adopted": "2026",
+      "in_force": "2026-05",
+      "gazette": "Fletorja Zyrtare nr. 102/2026 (2026-05-18); nr. 77/2026 (2026-04-15) for Law 26/2026",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Avokat.com – Fletorja Zyrtare Nr. 102, 2026 (summary)",
+        "url": "https://avokat.com/sq/fletore-zyrtare/2026/102",
+        "kind": "other"
+      },
+      {
+        "title": "Avokat.com – Fletorja Zyrtare Nr. 77, 2026 (summary)",
+        "url": "https://avokat.com/sq/fletore-zyrtare/2026/77",
+        "kind": "other"
+      }
+    ],
+    "confidence": "low",
+    "notes": "Gazette data from an unofficial summary site; content of Law 26/2026 not known. EC dates the agency to March 2026. Thin on concrete new rights; consider merging or dropping in the app.",
+    "status_note": null,
+    "cluster": 3
+  },
+  {
+    "id": "eu-education-culture-programmes",
+    "chapters": [
+      26
+    ],
+    "areas": [
+      "education"
+    ],
+    "who": [
+      "students",
+      "citizens",
+      "businesses",
+      "public-sector"
+    ],
+    "title_sq": "Erasmus+ dhe Evropa Krijuese: studime, shkëmbime dhe fonde kulturore",
+    "title_en": "Erasmus+ and Creative Europe: study exchanges and culture funding",
+    "summary_sq": "Shqipëria merr pjesë plotësisht në programin Evropa Krijuese 2021–2027 dhe në dimensionin ndërkombëtar të Erasmus+. Në 2025 pati pjesëmarrjen më të lartë institucionale (762 raste) dhe ka nisur përgatitjen e strukturave për asocim të plotë në Erasmus+.",
+    "summary_en": "Albania participates fully in Creative Europe 2021–2027 and in the international dimension of Erasmus+. 2025 saw the highest institutional participation yet (762 instances) and preparations for full Erasmus+ association have started.",
+    "enables_sq": [
+      "Studentët dhe pedagogët shqiptarë shkojnë një semestër në universitete të BE-së me bursë Erasmus+.",
+      "Artistët, teatrot, botuesit dhe organizatat kulturore aplikojnë për fonde të Evropës Krijuese me partnerë evropianë.",
+      "Me asocimin e plotë në Erasmus+ (në përgatitje), edhe nxënësit, mësuesit dhe të rinjtë do të aplikonin si në një shtet anëtar."
+    ],
+    "enables_en": [
+      "Albanian students and staff spend a semester at EU universities with Erasmus+ grants.",
+      "Artists, theatres, publishers and cultural organisations apply for Creative Europe funding with European partners.",
+      "With full Erasmus+ association (in preparation), pupils, teachers and youth would apply as in a member state."
+    ],
+    "law": {
+      "name_sq": "Marrëveshja BE–Shqipëri për pjesëmarrjen në programin Evropa Krijuese 2021–2027; Erasmus+ (vend partner)",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2021/818 (Creative Europe); Regulation (EU) 2021/817 (Erasmus+)"
+    },
+    "status": "in_force",
+    "status_note": "Creative Europe: full participation. Erasmus+: partner-country (international dimension) only; association agreement not yet signed.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Screening report Albania, Cluster 3",
+        "url": "https://enlargement.ec.europa.eu/document/download/92844bd9-7cf4-4fb1-bcc2-b42a18371480_en?filename=AL_Cluster_3_report_FINAL_clean_publication.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Creative Europe agreement ratification law not found. Erasmus+ association is a preparation step, not yet a legal act; do not present it as done.",
+    "cluster": 3
+  },
+  {
+    "id": "customs-code-amendments-2026",
+    "chapters": [
+      29
+    ],
+    "areas": [
+      "tax-customs",
+      "business",
+      "transport"
+    ],
+    "who": [
+      "businesses",
+      "travellers"
+    ],
+    "title_sq": "Ndryshime në Kodin Doganor sipas Kodit Doganor të BE-së",
+    "title_en": "Customs Code amendments aligned with the EU Customs Code",
+    "summary_sq": "Paketa që ndryshon Kodin Doganor (ligji nr. 102/2014), në Kuvend që në dhjetor 2026, e afron më shumë me Kodin Doganor të Bashkimit: kufi për kamatëvonesat, ankime më të qarta, heqje garancie për mallra të vogla, dritare unike kombëtare dhe njohje e statusit OEA të huaj.",
+    "summary_en": "The package amending the Customs Code (Law no. 102/2014), before Parliament since December 2026, brings it closer to the Union Customs Code: a cap on late interest, clearer appeals, guarantee waivers for small consignments, a national single window and recognition of foreign AEO status.",
+    "enables_sq": [
+      "Doganat mund të heqin garancinë për mallra me vlerë deri në rreth 1.000 euro ose deri në 1.000 kg.",
+      "Kamatëvonesa doganore nuk mund të kalojë shumën e vetë detyrimit.",
+      "Merr arsyet para një vendimi negativ dhe ke të drejtë të përgjigjesh; ankimi te Drejtoria e Përgjithshme vendoset brenda 30 ditëve.",
+      "Kursi i këmbimit doganor vlen për muajin kalendarik, gjë që e bën llogaritjen më të parashikueshme.",
+      "Produktet e riparuara jashtë vendit mund të rihyjnë pa detyrime doganore, kur ka marrëveshje me vendin përkatës."
+    ],
+    "enables_en": [
+      "Customs can waive the guarantee for goods worth up to about EUR 1,000 or weighing up to 1,000 kg.",
+      "Customs late-payment interest can no longer exceed the duty itself.",
+      "You get the reasons before a negative decision and can respond; appeals to the Directorate General are decided within 30 days.",
+      "The customs exchange rate applies per calendar month, making costs more predictable.",
+      "Goods repaired abroad can re-enter duty-free where an agreement with that country provides for it."
+    ],
+    "law": {
+      "name_sq": "Projektligj për ndryshime në ligjin nr. 102/2014 \"Kodi Doganor i Republikës së Shqipërisë\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) No 952/2013 (Union Customs Code)"
+    },
+    "status": "in_parliament",
+    "status_note": "Public consultation September 2026; reached Parliament by 2026-12-11. Businesses are lobbying to drop the rule that duties must be prepaid before a court appeal (Arts. 282–283).",
+    "sources": [
+      {
+        "title": "Ekofin – Kodi Doganor drejt ndryshimit (2026-09-21)",
+        "url": "https://ekofin.al/kodi-doganor-drejt-ndryshimit-kufizohet-kamatevonesa-dhe-rishkruhen-rregullat-per-ankimet-e-biznesit/",
+        "kind": "media"
+      },
+      {
+        "title": "BoldNews – Ndryshojnë rregullat për importuesit dhe eksportuesit, rishikohet Kodi Doganor (2026-12-11)",
+        "url": "https://boldnews.al/2026/12/11/ndryshojne-rregullat-per-importuesit-dhe-eksportuesit-rishikohet-kodi-doganor/",
+        "kind": "media"
+      },
+      {
+        "title": "Albanian Customs – Albanian customs at the forefront of the European integration process (2026)",
+        "url": "https://dogana.gov.al/english/d/171/219/0/473/albanian-customs-at-the-forefront-of-the-european-integration-process",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Customs earlier described this as a full new Code sent to EU services with adoption planned for September 2026; media in Sept–Dec 2026 describe it as amendments to Law 102/2014. Final text may change in Parliament.",
+    "cluster": 3
+  },
+  {
+    "id": "ncts-common-transit-preparation",
+    "chapters": [
+      29
+    ],
+    "areas": [
+      "tax-customs",
+      "transport",
+      "business"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Tranziti elektronik NCTS dhe rruga drejt Konventës së Tranzitit të Përbashkët",
+    "title_en": "Electronic transit (NCTS) and the road to the Common Transit Convention",
+    "summary_sq": "Doganat po vendosin sistemin evropian të tranzitit elektronik NCTS (faza 5): portali për tregtarët nga 1 korriku 2026, pilot deri në shtator dhe përdorim në të gjitha degët doganore nga 1 tetori 2026 (sipas planit). Ndryshimet në Kodin Doganor në Kuvend përgatitin aderimin në Konventën e Tranzitit të Përbashkët.",
+    "summary_en": "Customs is rolling out the EU electronic transit system NCTS (phase 5): trader portal from 1 July 2026, pilot until September and use in all customs offices from 1 October 2026 (as planned). Customs Code amendments before Parliament prepare accession to the Common Transit Convention.",
+    "enables_sq": [
+      "Transportuesit dhe agjentët doganorë deklarojnë tranzitin elektronikisht dhe e ndjekin statusin në kohë reale, me më pak letra.",
+      "Pas aderimit në Konventë (ende jo): kamionët do të kalojnë BE-në dhe vendet e Konventës me një dokument tranziti dhe një garanci të vetme."
+    ],
+    "enables_en": [
+      "Hauliers and customs brokers file transit declarations electronically and track their status in real time, with less paper.",
+      "After accession to the Convention (not yet): trucks would cross the EU and other Convention countries on one transit document and one guarantee."
+    ],
+    "law": {
+      "name_sq": "Ndryshimet në Kodin Doganor për procedurat e tranzitit (projektligj); Konventa për regjimin e përbashkët të tranzitit (aderim në përgatitje)",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Convention on a common transit procedure (1987); Union Customs Code transit rules"
+    },
+    "status": "in_parliament",
+    "status_note": "Albania has not yet been invited to accede to the CTC (Georgia joined 2025-02-01, Moldova and Montenegro 2025-11-01). Whether the 2026-10-01 nationwide NCTS go-live happened was not confirmed. 2025–2030 customs IT strategy approved 2025-11-27.",
+    "sources": [
+      {
+        "title": "Albanian Customs – New Computerized Transit System NCTS-P5",
+        "url": "https://dogana.gov.al/english/c/170/341/new-computerized-transit-system-ncts-p5",
+        "kind": "official"
+      },
+      {
+        "title": "Albanian Customs – 2025–2030 strategy for modernisation and harmonisation of customs IT systems with the EU",
+        "url": "https://dogana.gov.al/english/d/171/219/0/450/the-20252030-strategy-for-the-modernization-and-harmonization-of-albanian-customs-information-systems-with-the-eu-is-approved-published-on-27-11-2025",
+        "kind": "official"
+      },
+      {
+        "title": "EU Access2Markets – Moldova and Montenegro joined the Common Transit Convention (2025-12-01)",
+        "url": "https://trade.ec.europa.eu/access-to-markets/en/news/moldova-and-montenegro-joined-common-transit-convention-and-convention-simplification-formalities",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Do not say trucks already cross the EU on one document: CTC accession has not happened. Status reflects the legal amendment in Parliament; the IT roll-out is administrative.",
+    "cluster": 3
+  },
+  {
+    "id": "authorised-economic-operator-programme",
+    "chapters": [
+      29
+    ],
+    "areas": [
+      "tax-customs",
+      "business"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Operatori Ekonomik i Autorizuar (OEA): kalim më i shpejtë në doganë",
+    "title_en": "Authorised Economic Operator (AEO): faster customs clearance",
+    "summary_sq": "Sipas Kodit Doganor (ligji nr. 102/2014), bizneset e besueshme marrin statusin OEA me thjeshtime dhe më pak kontrolle. Në 2026 kishte 23 OEA; ka marrëveshje njohjeje reciproke me Serbinë dhe Maqedoninë e Veriut.",
+    "summary_en": "Under the Customs Code (Law no. 102/2014), trusted businesses can obtain AEO status with simplifications and fewer controls. There were 23 AEOs in 2026, and mutual recognition agreements with Serbia and North Macedonia.",
+    "enables_sq": [
+      "Importuesit dhe eksportuesit e besueshëm kanë më pak kontrolle fizike dhe procedura të thjeshtuara.",
+      "Statusi OEA njihet edhe në Serbi e Maqedoni të Veriut, që shkurton kohën në kufi.",
+      "Me ndryshimet e reja të Kodit, Shqipëria mund të njohë edhe statusin OEA të partnerëve të tjerë."
+    ],
+    "enables_en": [
+      "Trusted importers and exporters face fewer physical checks and simplified procedures.",
+      "AEO status is also recognised in Serbia and North Macedonia, cutting border time.",
+      "Under the new Code amendments, Albania can also recognise other partners' AEO status."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 102/2014 \"Kodi Doganor i Republikës së Shqipërisë\"",
+      "number": "102/2014",
+      "adopted": "2014-07-31",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) No 952/2013 (Union Customs Code), Arts. 38–39"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "Albanian Customs – Law no. 102/2014 Customs Code (unofficial translation)",
+        "url": "https://dogana.gov.al/english/dokument/2836/law-no-102-dated-3172014-customs-code-of-the-republic-of-albania-unofficial-translation",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "AEO count 18 at end-2024, 23 in 2026 (EC). Mutual recognition with the EU itself does not exist yet.",
+    "status_note": null,
+    "cluster": 3
+  },
+  {
+    "id": "dual-use-and-drug-precursors-2026",
+    "chapters": [
+      29,
+      30
+    ],
+    "areas": [
+      "tax-customs",
+      "security",
+      "business"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Kontrolli i mallrave me përdorim të dyfishtë dhe i prekursorëve sipas BE-së",
+    "title_en": "EU-style controls on dual-use goods and drug precursors",
+    "summary_sq": "Në 2026 u miratuan ndryshime ligjore për t'u përafruar me acquis-in e BE-së për prekursorët e drogës dhe mallrat me përdorim të dyfishtë (civil dhe ushtarak).",
+    "summary_en": "In 2026 legal amendments were adopted to align with EU rules on drug precursors and dual-use (civil and military) goods.",
+    "enables_sq": [
+      "Eksportuesit e teknologjisë, kimikateve dhe pajisjeve me përdorim të dyfishtë ndjekin të njëjtat rregulla licencimi si në BE, gjë që lehtëson tregtinë me partnerët evropianë."
+    ],
+    "enables_en": [
+      "Exporters of technology, chemicals and equipment with dual use follow the same licensing rules as in the EU, easing trade with European partners."
+    ],
+    "law": {
+      "name_sq": "Ndryshime ligjore për prekursorët e drogës dhe mallrat me përdorim të dyfishtë (2026)",
+      "number": null,
+      "adopted": "2026",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2021/821 (dual-use items); Regulation (EC) No 111/2005 (drug precursors trade)"
+    },
+    "status": "adopted",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 final (Cluster 3)",
+        "url": "https://enlargement.ec.europa.eu/document/download/e1b64af7-2126-4f25-8da2-238d56d7dfa3_en?filename=albania-report-2026.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "low",
+    "notes": "Single EU source with no law numbers or dates; status set to 'adopted' because entry into force was not confirmed.",
+    "status_note": null,
+    "cluster": 3
+  }
+]

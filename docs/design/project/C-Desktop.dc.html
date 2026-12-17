@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<title>C · Harta e kapitujve · desktop</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+.t{--bg:#f5f7fb;--card:#ffffff;--ink:#0f172a;--mute:#475569;--line:#dbe2ee;--acc:#0f766e;--accSoft:#e0f2ef;--accInk:#ffffff;--tile:#eef2f8;--okBg:#e0f2ef;--ok:#0f5f58;--adBg:#e6eeff;--ad:#1e40af;--paBg:#fdf1dc;--pa:#8a4b06;--drBg:#eef0f3;--dr:#3f4654}
+.t.dark{--bg:#0b1220;--card:#121b2f;--ink:#e6edf7;--mute:#9aa8bd;--line:#22304d;--acc:#2dd4bf;--accSoft:#0f2e34;--accInk:#04201c;--tile:#16213a;--okBg:#0f2e34;--ok:#5eead4;--adBg:#18264a;--ad:#a8c1ff;--paBg:#3a2a0e;--pa:#fcd38a;--drBg:#1d2638;--dr:#cbd5e1}
+.t svg{flex:none}
+.t .num{font-family:'Space Grotesk',Inter,sans-serif}
+.t .pill{flex:none;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px}
+.t .row{text-decoration:none;color:var(--ink);display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-top:1px solid var(--line)}
+a{color:var(--acc)}a:hover{color:var(--ink)}
+</style>
+</helmet>
+<div class="t {{mode}}" style="min-height: 1100px; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif">
+  <header style="border-bottom: 1px solid var(--line)">
+    <div style="max-width: 1360px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px">
+      <div style="margin-right: 12px"><div class="num" style="font-size: 20px; font-weight: 700">Albania EU Integration</div><div style="font-size: 12px; color: var(--mute)">Harta e anëtarësimit në BE</div></div>
+      <nav aria-label="Navigimi kryesor" style="display: flex; gap: 4px">
+        <a href="#" style="text-decoration: none; padding: 10px 14px; border-radius: 10px; background: var(--accSoft); color: var(--acc); font-size: 14px; font-weight: 600">Harta</a>
+        <a href="#" style="text-decoration: none; padding: 10px 14px; border-radius: 10px; color: var(--mute); font-size: 14px">Lista</a>
+        <a href="#" style="text-decoration: none; padding: 10px 14px; border-radius: 10px; color: var(--mute); font-size: 14px">Afatet</a>
+        <a href="#" style="text-decoration: none; padding: 10px 14px; border-radius: 10px; color: var(--mute); font-size: 14px">Ruajtur</a>
+      </nav>
+      <div style="flex: 1 1 240px; display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--mute)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <label for="qCd" style="position: absolute; left: -9999px">Kërko</label>
+        <input id="qCd" placeholder="Kërko kapitull, ligj ose temë" style="flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--ink); font: 14px Inter, sans-serif">
+      </div>
+      <label for="whoC" style="position: absolute; left: -9999px">Për kë</label>
+      <select id="whoC" style="height: 44px; padding: 0 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: 14px Inter, sans-serif"><option>Për kë: Të gjithë</option></select>
+      <button style="height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: 600 13px Inter, sans-serif">SQ · EN</button>
+    </div>
+  </header>
+
+  <div style="max-width: 1360px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+    <main style="flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+      <section style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 32px">
+        <div>
+          <div style="display: flex; align-items: baseline; gap: 10px">
+            <span class="num" style="font-size: 84px; font-weight: 700; line-height: 0.9; color: var(--acc)">4</span>
+            <span class="num" style="font-size: 36px; font-weight: 600; color: var(--mute)">/ 33</span>
+          </div>
+          <div style="font-size: 15px; color: var(--mute); margin-top: 6px">kapituj të mbyllur përkohësisht</div>
+        </div>
+        <div style="display: flex; gap: 28px">
+          <div><div class="num" style="font-size: 32px; font-weight: 700">200</div><div style="font-size: 13px; color: var(--mute)">ndryshime</div></div>
+          <div><div class="num" style="font-size: 32px; font-weight: 700">157</div><div style="font-size: 13px; color: var(--mute)">në fuqi</div></div>
+          <div><div class="num" style="font-size: 32px; font-weight: 700">€398.5m</div><div style="font-size: 13px; color: var(--mute)">nga €922.1m e Planit të Rritjes</div></div>
+        </div>
+        <div style="flex: 1 1 220px; padding: 14px 16px; border-radius: 14px; background: var(--accSoft); font-size: 14px; line-height: 1.5">Sot, 15 dhjetor: konferenca e 11-të. Priten të mbyllen kapitujt 7 dhe 13.</div>
+      </section>
+
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+        <sc-for list="{{clusters}}" as="g" hint-placeholder-count="6">
+          <section style="background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px">
+            <div style="display: flex; align-items: baseline; gap: 8px; margin-bottom: 12px">
+              <span class="num" style="font-size: 13px; font-weight: 600; color: var(--acc)">Grupi {{g.k}}</span>
+              <h2 style="margin: 0; font-size: 15px; font-weight: 600; flex: 1">{{g.name}}</h2>
+              <span style="font-size: 12px; color: var(--mute)">{{g.summary}}</span>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px">
+              <sc-for list="{{g.chapters}}" as="c" hint-placeholder-count="5">
+                <sc-if value="{{c.closed}}" hint-placeholder-val="{{false}}">
+                  <button aria-label="Kapitulli {{c.n}}, i mbyllur" style="height: 52px; border-radius: 10px; border: 0; background: var(--acc); color: var(--accInk); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 0">
+                    <span class="num" style="font-size: 16px; font-weight: 700; line-height: 1">{{c.n}}</span>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                </sc-if>
+                <sc-if value="{{c.open}}" hint-placeholder-val="{{true}}">
+                  <button aria-label="Kapitulli {{c.n}}, {{c.count}} ndryshime" style="height: 52px; border-radius: 10px; border: {{c.border}}; background: var(--tile); color: var(--ink); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding: 0">
+                    <span class="num" style="font-size: 16px; font-weight: 600; line-height: 1">{{c.n}}</span>
+                    <span style="font-size: 11px; color: var(--mute); line-height: 1">{{c.count}}</span>
+                  </button>
+                </sc-if>
+              </sc-for>
+            </div>
+          </section>
+        </sc-for>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--mute)">
+        <span style="display: flex; align-items: center; gap: 6px"><span style="width: 12px; height: 12px; border-radius: 3px; background: var(--acc)"></span>Mbyllur</span>
+        <span style="display: flex; align-items: center; gap: 6px"><span style="width: 12px; height: 12px; border-radius: 3px; background: var(--tile); border: 1px solid var(--line)"></span>I hapur · numri poshtë = ndryshime në Albania EU Integration</span>
+      </div>
+    </main>
+
+    <aside aria-label="Kapitulli i zgjedhur" style="flex: 1 1 340px; max-width: 420px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px">
+      <div style="font-size: 12px; color: var(--mute)">Kapitulli 9 · Grupi 2, Tregu i brendshëm</div>
+      <h2 class="num" style="margin: 4px 0 2px; font-size: 26px; font-weight: 600">Shërbimet financiare</h2>
+      <div style="font-size: 13px; color: var(--mute)">15 ndryshime · 10 në fuqi · 4 të miratuara · 1 projekt</div>
+      <div style="display: flex; gap: 8px; margin: 14px 0 4px">
+        <button style="height: 36px; padding: 0 12px; border-radius: 999px; border: 0; background: var(--ink); color: var(--bg); font: 600 13px Inter, sans-serif">Të gjitha</button>
+        <button style="height: 36px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--ink); font: 500 13px Inter, sans-serif">Qytetarë</button>
+        <button style="height: 36px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--ink); font: 500 13px Inter, sans-serif">Biznese</button>
+      </div>
+      <a href="#" class="row"><div style="flex: 1; min-width: 0"><div style="font-size: 15px; font-weight: 600; line-height: 1.35">Euro nga BE-ja me rreth 2 € tarifë (SEPA)</div><div style="font-size: 13px; color: var(--mute); margin-top: 2px">Paratë mbërrijnë deri ditën tjetër të punës</div></div><span class="pill" style="background: var(--okBg); color: var(--ok)">Në fuqi</span></a>
+      <a href="#" class="row"><div style="flex: 1; min-width: 0"><div style="font-size: 15px; font-weight: 600; line-height: 1.35">Pagesa brenda sekondave, 24/7 (IPSA)</div><div style="font-size: 13px; color: var(--mute); margin-top: 2px">Në lekë dhe euro, edhe në fundjavë</div></div><span class="pill" style="background: var(--okBg); color: var(--ok)">Në fuqi</span></a>
+      <a href="#" class="row"><div style="flex: 1; min-width: 0"><div style="font-size: 15px; font-weight: 600; line-height: 1.35">Banka e parë digjitale</div><div style="font-size: 13px; color: var(--mute); margin-top: 2px">Bankë e licencuar pa degë, përmes aplikacionit</div></div><span class="pill" style="background: var(--okBg); color: var(--ok)">Në fuqi</span></a>
+      <a href="#" class="row"><div style="flex: 1; min-width: 0"><div style="font-size: 15px; font-weight: 600; line-height: 1.35">Kripto-asetet me licencë nga AMF</div><div style="font-size: 13px; color: var(--mute); margin-top: 2px">Ligji 136/2026</div></div><span class="pill" style="background: var(--adBg); color: var(--ad)">Miratuar</span></a>
+      <a href="#" class="row"><div style="flex: 1; min-width: 0"><div style="font-size: 15px; font-weight: 600; line-height: 1.35">Mbikëqyrje e përbashkët për bankë + sigurime</div><div style="font-size: 13px; color: var(--mute); margin-top: 2px">Ligji 135/2026 · nga 1 qershor 2027</div></div><span class="pill" style="background: var(--adBg); color: var(--ad)">Miratuar</span></a>
+      <a href="#" class="row"><div style="flex: 1; min-width: 0"><div style="font-size: 15px; font-weight: 600; line-height: 1.35">Sigurimet sipas Solvency II</div><div style="font-size: 13px; color: var(--mute); margin-top: 2px">Projektligj</div></div><span class="pill" style="background: var(--drBg); color: var(--dr)">Projekt</span></a>
+      <a href="#" style="display: block; padding-top: 14px; border-top: 1px solid var(--line); font-size: 14px; font-weight: 600; text-decoration: none">Shiko të 15 →</a>
+    </aside>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":true},"$preview":{"width":1440,"height":1100}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const counts = {1:1,2:4,3:5,4:8,5:3,6:7,7:8,8:1,9:15,10:14,11:14,12:10,13:3,14:12,15:14,16:10,17:2,18:1,19:7,20:8,21:4,22:5,23:22,24:13,25:4,26:5,27:10,28:4,29:7,30:14,31:4,32:2,33:1};
+    const closed = [20, 25, 26, 30];
+    const groups = [
+      { k: 1, name: 'Themelet', list: [23, 24, 5, 18, 32] },
+      { k: 2, name: 'Tregu i brendshëm', list: [1, 2, 3, 4, 6, 7, 8, 9, 28] },
+      { k: 3, name: 'Konkurrueshmëria', list: [10, 16, 17, 19, 20, 25, 26, 29] },
+      { k: 4, name: 'Agjenda e gjelbër', list: [14, 15, 21, 27] },
+      { k: 5, name: 'Bujqësia dhe kohezioni', list: [11, 12, 13, 22, 33] },
+      { k: 6, name: 'Marrëdhëniet me jashtë', list: [30, 31] }
+    ];
+    const clusters = groups.map(function (g) {
+      const chapters = g.list.map(function (n) {
+        const isClosed = closed.indexOf(n) >= 0;
+        return { n: n, count: counts[n] || 0, closed: isClosed, open: !isClosed, border: n === 9 ? '2px solid var(--acc)' : '1px solid var(--line)' };
+      });
+      const shut = chapters.filter(function (c) { return c.closed; }).length;
+      return { k: g.k, name: g.name, chapters: chapters, summary: shut + ' / ' + chapters.length + ' mbyllur' };
+    });
+    return { mode: (this.props.dark ?? true) ? 'dark' : '', clusters: clusters };
+  }
+}
+</script>
+</body>
+</html>

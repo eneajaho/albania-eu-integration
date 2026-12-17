@@ -1,0 +1,790 @@
+{
+  "date": "2026-12-15",
+  "window": {
+    "since": "2026-10-31",
+    "to": "2026-12-15"
+  },
+  "eu_side": "Council RSS: the 11th IGC with Albania is today, 15 December 2026 (media advisory of 14 Dec); not yet held when this ran (01:00 Tirana), so no timeline/progress change. Commission RSS: nothing new for Albania since the 4 Dec Growth Plan payment, already in the data.",
+  "patches": [
+    {
+      "id": "professional-qualifications-draft",
+      "law": {
+        "name_sq": "Projektligji \"Për njohjen e kualifikimeve profesionale të fituara në shtetet anëtare të Bashkimit Evropian, Zonës Ekonomike Evropiane dhe Konfederatës së Zvicrës, si dhe për vlerësimin e proporcionalitetit të rregullave për aksesin dhe ushtrimin e profesioneve të rregulluara në Republikën e Shqipërisë\"",
+        "eu_act": "Directive 2005/36/EC (professional qualifications), as amended by Directive 2013/55/EU and Directive (EU) 2024/505; Directive (EU) 2018/958 (proportionality test) – full"
+      },
+      "status_note": "Filed in Parliament 2026-11-25 as an MP bill; it also adds the EU proportionality test for new rules on regulated professions (Directive (EU) 2018/958).",
+      "sources": [
+        {
+          "title": "Kuvendi – Relacion, projektligji për njohjen e kualifikimeve profesionale",
+          "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202612071554305037Relacion.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+          "kind": "eu"
+        },
+        {
+          "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4 Nov 2025)",
+          "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+          "kind": "eu"
+        }
+      ]
+    }
+  ],
+  "additions": [
+    {
+      "id": "deposit-insurance-law-2026-draft",
+      "cluster": 2,
+      "chapters": [
+        9
+      ],
+      "areas": [
+        "finance",
+        "consumer"
+      ],
+      "who": [
+        "citizens",
+        "consumers",
+        "businesses"
+      ],
+      "title_sq": "Sigurim më i lartë i depozitave: deri në 6 milionë lekë nga korriku 2027",
+      "title_en": "Higher deposit insurance: up to ALL 6 million from July 2027",
+      "summary_sq": "Projektligji i qeverisë \"Për sigurimin e depozitave\" (depozituar më 24 nëntor 2026) transpozon plotësisht Direktivën 2014/49/BE, të ndryshuar me Direktivën 2026/804/BE. Nga 1 korriku 2027 mbulimi për depozitat në banka rritet nga 2.5 në 6 milionë lekë; për shoqëritë e kursim-kreditit mbetet 2 milionë lekë. Nivelet e BE-së (100 000 euro, pagesa brenda 7 ditëve pune) zbatohen nga anëtarësimi.",
+      "summary_en": "The government's deposit insurance bill (filed 24 November 2026) fully transposes Directive 2014/49/EU as amended by Directive 2026/804/EU. From 1 July 2027 bank-deposit cover rises from ALL 2.5 million to ALL 6 million; savings-and-loan cover stays at ALL 2 million. EU levels (EUR 100,000, payout within 7 working days) apply from accession.",
+      "enables_sq": [
+        "Nga 1 korriku 2027, paratë e tua në bankë sigurohen deri në 6 milionë lekë (sot 2.5 milionë).",
+        "Nëse sapo ke shitur shtëpinë ose ke marrë trashëgimi, pension apo dëmshpërblim, ato para mbrohen deri në 15 milionë lekë shtesë për 6 muaj.",
+        "Me anëtarësimin në BE, mbulimi bëhet sa 100 000 euro dhe paratë kthehen brenda 7 ditëve pune."
+      ],
+      "enables_en": [
+        "From 1 July 2027, your bank deposits are insured up to ALL 6 million (ALL 2.5 million today).",
+        "If you have just sold your home or received an inheritance, pension or compensation, that money is covered for up to ALL 15 million extra for 6 months.",
+        "On EU accession, cover rises to the equivalent of EUR 100,000 and you are paid back within 7 working days."
+      ],
+      "law": {
+        "name_sq": "Projektligji \"Për sigurimin e depozitave\"",
+        "number": null,
+        "adopted": null,
+        "in_force": null,
+        "gazette": null,
+        "eu_act": "Directive 2014/49/EU (deposit guarantee schemes), as amended by Directive 2026/804/EU – full (copy-out)"
+      },
+      "status": "in_parliament",
+      "status_note": "Government bill filed 2026-11-24; committee report dated 2026-12-11. Coverage rise and the temporary-high-balance regime apply from 2027-07-01; EU coverage level, 7-day payout and cross-border rules from accession.",
+      "sources": [
+        {
+          "title": "Kuvendi – Relacion, projektligji \"Për sigurimin e depozitave\"",
+          "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202611261026475166RELACION%20-%20SIGURIMI%20I%20DEPOZITAVE_.pdf",
+          "kind": "official"
+        }
+      ],
+      "confidence": "high",
+      "notes": "Figures from the explanatory report; the voted text may differ."
+    },
+    {
+      "id": "dora-financial-digital-resilience-draft",
+      "cluster": 2,
+      "chapters": [
+        9
+      ],
+      "areas": [
+        "finance",
+        "digital"
+      ],
+      "who": [
+        "consumers",
+        "businesses",
+        "investors"
+      ],
+      "title_sq": "Bankat dhe siguruesit duhet t'u bëjnë ballë incidenteve kibernetike (DORA)",
+      "title_en": "Banks and insurers must withstand cyber incidents (DORA)",
+      "summary_sq": "Projektligji për qëndrueshmërinë operacionale digjitale në sektorin financiar (depozituar nga grupi parlamentar socialist më 20 nëntor 2026) u jep Bankës së Shqipërisë dhe AMF-së kompetenca mbikëqyrjeje dhe sanksione për rrezikun e TIK-ut, si përgatitje për Rregulloren (BE) 2022/2554 (DORA). Lidhet me piketën mbyllëse nr. 4 të kapitullit 9. Deri në anëtarësim zbatohen rregulloret kombëtare; pas tij, DORA zbatohet drejtpërdrejt.",
+      "summary_en": "The bill on digital operational resilience in the financial sector (filed by the Socialist parliamentary group on 20 November 2026) gives the Bank of Albania and the Financial Supervisory Authority supervisory powers and sanctions on ICT risk, preparing for Regulation (EU) 2022/2554 (DORA). It serves Chapter 9 closing benchmark 4. National regulations apply until accession; DORA applies directly after it.",
+      "enables_sq": [
+        "Banka, siguruesi apo fondi yt duhet të menaxhojë rrezikun e TIK-ut, të testojë sistemet dhe të raportojë incidentet e mëdha te mbikëqyrësi, përndryshe gjobitet.",
+        "Ofruesit kritikë të shërbimeve TIK për sektorin financiar (p.sh. cloud) regjistrohen në një regjistër të vetëm kombëtar dhe inspektohen.",
+        "Edhe drejtuesit e institucioneve financiare mund të sanksionohen personalisht për shkeljet."
+      ],
+      "enables_en": [
+        "Your bank, insurer or fund must manage ICT risk, test its systems and report major incidents to the supervisor, or be fined.",
+        "Critical ICT providers to the financial sector (e.g. cloud) are listed in a single national register and inspected.",
+        "Managers of financial firms can also be sanctioned personally for breaches."
+      ],
+      "law": {
+        "name_sq": "Projektligji \"Për përcaktimin e përgjegjësive dhe zbatimin e masave për qëndrueshmërinë operacionale digjitale në sektorin financiar\"",
+        "number": null,
+        "adopted": null,
+        "in_force": null,
+        "gazette": null,
+        "eu_act": "Regulation (EU) 2022/2554 (DORA) – competent authorities, supervisory powers and sanctions"
+      },
+      "status": "in_parliament",
+      "status_note": "MP bill filed by the Socialist parliamentary group 2026-11-20 (prot. 6675).",
+      "sources": [
+        {
+          "title": "Kuvendi – Projektligj dhe relacion (prot. 6675), qëndrueshmëria operacionale digjitale",
+          "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202612031457192351Projektligj%20dhe%20relacion%20%28prot%206675%29.pdf",
+          "kind": "official"
+        }
+      ],
+      "confidence": "high",
+      "notes": "Scanned document read by OCR."
+    },
+    {
+      "id": "customs-national-single-window-draft",
+      "cluster": 3,
+      "chapters": [
+        29
+      ],
+      "areas": [
+        "tax-customs",
+        "digital",
+        "business"
+      ],
+      "who": [
+        "businesses"
+      ],
+      "title_sq": "Dritarja e Vetme Kombëtare për Doganat: dokumentet e importit dhe eksportit një herë, online",
+      "title_en": "National Customs Single Window: import and export papers once, online",
+      "summary_sq": "Projektligji i qeverisë (depozituar më 24 nëntor 2026) krijon Dritaren e Vetme Kombëtare për Doganat, që lidh doganat me autoritetet që lëshojnë leje dhe certifikata (bujqësi, shëndetësi, mjedis etj.). Përafron plotësisht Rregulloren (BE) 2022/2399. Lidhja me sistemet e BE-së (EU CSW-CERTEX) zbatohet nga anëtarësimi.",
+      "summary_en": "The government bill (filed 24 November 2026) creates the National Customs Single Window, linking customs with the authorities that issue permits and certificates (agriculture, health, environment, etc.). It fully aligns with Regulation (EU) 2022/2399. Links to EU systems (EU CSW-CERTEX) apply from accession.",
+      "enables_sq": [
+        "Importuesit, eksportuesit dhe transportuesit dorëzojnë elektronikisht, vetëm një herë dhe në një pikë të vetme, të dhënat për doganën dhe për lejet e tjera.",
+        "Më pak kontakte me zyrtarët dhe zhdoganim më i shpejtë i mallrave.",
+        "Nga anëtarësimi, sistemi lidhet me Dritaren e Vetme të BE-së për Doganat."
+      ],
+      "enables_en": [
+        "Importers, exporters and carriers submit customs and other permit data electronically, once, at a single entry point.",
+        "Fewer contacts with officials and faster customs clearance.",
+        "From accession, the system connects to the EU Single Window Environment for Customs."
+      ],
+      "law": {
+        "name_sq": "Projektligji \"Për krijimin dhe funksionimin e Dritares së Vetme Kombëtare për Doganat në Republikën e Shqipërisë\"",
+        "number": null,
+        "adopted": null,
+        "in_force": null,
+        "gazette": null,
+        "eu_act": "Regulation (EU) 2022/2399 (EU Single Window Environment for Customs) – full"
+      },
+      "status": "in_parliament",
+      "status_note": "Government bill filed 2026-11-24; committee report dated 2026-12-14. Non-customs formalities are integrated progressively by Council of Ministers decision.",
+      "sources": [
+        {
+          "title": "Kuvendi – Relacion, projektligji për Dritaren e Vetme Kombëtare për Doganat",
+          "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202611260904154583RELACION%20-%20DRITARJA%20-%20DOGANAT.pdf",
+          "kind": "official"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "state-aid-control-competition-authority-draft",
+      "cluster": 2,
+      "chapters": [
+        8
+      ],
+      "areas": [
+        "competition",
+        "business"
+      ],
+      "who": [
+        "businesses",
+        "investors",
+        "public-sector"
+      ],
+      "title_sq": "Kontrolli i ndihmës shtetërore kalon te Autoriteti i Konkurrencës",
+      "title_en": "State-aid control moves to the Competition Authority",
+      "summary_sq": "Projektligji i qeverisë (depozituar më 13 nëntor 2026) ndryshon ligjin 9374/2005: kontrolli i ndihmës shtetërore kalon te Autoriteti i Konkurrencës, me Komisionin e Konkurrencës si organ vendimmarrës, dhe ligji shtrihet edhe në bujqësi, peshkim e akuakulturë. Përafrim i pjesshëm me Rregulloren (BE) 2015/1589.",
+      "summary_en": "The government bill (filed 13 November 2026) amends state-aid law 9374/2005: state-aid control moves to the Competition Authority, with the Competition Commission deciding, and the law now also covers agriculture, fisheries and aquaculture. Partial alignment with Regulation (EU) 2015/1589.",
+      "enables_sq": [
+        "Ndihmën që shteti u jep kompanive e kontrollon një institucion i pavarur, i ndarë nga ata që e japin ndihmën.",
+        "Edhe ndihma në bujqësi, peshkim dhe akuakulturë kalon nën rregullat e ndihmës shtetërore.",
+        "Komisioni i Konkurrencës mund të kërkojë informacion dhe të vendosë sanksione procedurale."
+      ],
+      "enables_en": [
+        "State aid to companies is checked by an independent body, separate from those who grant it.",
+        "Aid in agriculture, fisheries and aquaculture also falls under state-aid rules.",
+        "The Competition Commission can demand information and impose procedural sanctions."
+      ],
+      "law": {
+        "name_sq": "Projektligji \"Për disa ndryshime dhe shtesa në ligjin nr. 9374, datë 21.4.2005, 'Për ndihmën shtetërore', të ndryshuar\"",
+        "number": null,
+        "adopted": null,
+        "in_force": null,
+        "gazette": null,
+        "eu_act": "Council Regulation (EU) 2015/1589 (state-aid procedure) – partial; principles of Directive (EU) 2019/1 (ECN+)"
+      },
+      "status": "in_parliament",
+      "status_note": "Government bill filed 2026-11-13; committee reports 2026-12-07 to 2026-12-10, joined with a related government initiative.",
+      "sources": [
+        {
+          "title": "Kuvendi – Relacion, ndryshimet në ligjin 9374/2005 \"Për ndihmën shtetërore\"",
+          "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202611171048161794RELACION%20-%20SHTESA%209374.pdf",
+          "kind": "official"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "dd2-700mhz-release-5g-draft",
+      "cluster": 3,
+      "chapters": [
+        10
+      ],
+      "areas": [
+        "digital",
+        "media"
+      ],
+      "who": [
+        "citizens",
+        "consumers",
+        "businesses"
+      ],
+      "title_sq": "Brezi 700 MHz lirohet nga televizioni për rrjetet 5G",
+      "title_en": "The 700 MHz band is freed from TV for 5G networks",
+      "summary_sq": "Projektligji i qeverisë (depozituar më 13 nëntor 2026) liron brezin 700 MHz (Digital Dividend 2) nga transmetimet televizive tokësore për rrjetet celulare, në zbatim të Vendimit (BE) 2017/899, dhe kompenson pjesërisht operatorët kombëtarë numerikë dhe RTSH-në për kostot e zhvendosjes. Plotëson një kërkesë të kapitullit 10 në pozicionin e përbashkët negociues.",
+      "summary_en": "The government bill (filed 13 November 2026) frees the 700 MHz band (Digital Dividend 2) from terrestrial TV for mobile networks, implementing Decision (EU) 2017/899, and partly compensates national digital TV operators and RTSH for migration costs. It meets a Chapter 10 requirement in the common negotiating position.",
+      "enables_sq": [
+        "Kanalet televizive tokësore vazhdojnë të shihen edhe pas zhvendosjes së frekuencave.",
+        "Operatorët celularë mund të përdorin brezin 700 MHz për rrjetet 5G.",
+        "Zgjidhen interferencat me vendet fqinje, si Italia."
+      ],
+      "enables_en": [
+        "Terrestrial TV channels stay on air after the frequency move.",
+        "Mobile operators can use the 700 MHz band for 5G networks.",
+        "Interference with neighbouring countries such as Italy is resolved."
+      ],
+      "law": {
+        "name_sq": "Projektligji \"Për lirimin e frekuencave të Digital Divident-it Dy (DD2)\"",
+        "number": null,
+        "adopted": null,
+        "in_force": null,
+        "gazette": null,
+        "eu_act": "Decision (EU) 2017/899 (use of the 470–790 MHz band) – implementation, not transposition"
+      },
+      "status": "in_parliament",
+      "status_note": "Government bill filed 2026-11-13; committee reports and amendments 2026-12-04 to 2026-12-10. The EU deadline for releasing the band was 2022-06-30.",
+      "sources": [
+        {
+          "title": "Kuvendi – Relacion, projektligji për lirimin e frekuencave DD2",
+          "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202611171041563735RELACION%20-%20FREKUENCA%20-%20DD2.pdf",
+          "kind": "official"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "defence-security-procurement-law-draft",
+      "cluster": 1,
+      "chapters": [
+        5
+      ],
+      "areas": [
+        "procurement",
+        "security"
+      ],
+      "who": [
+        "businesses",
+        "public-sector"
+      ],
+      "title_sq": "Ligj i ri për prokurimet e mbrojtjes dhe sigurisë sipas BE-së",
+      "title_en": "New defence and security procurement law on the EU model",
+      "summary_sq": "Projektligji i qeverisë (depozituar më 11 dhjetor 2026) zëvendëson ligjin 36/2020, pas komenteve të Komisionit Evropian dhe SIGMA-s. Përafron pjesërisht Direktivën 2009/81/KE, përfshirë ndryshimet e Direktivës (BE) 2026/2383: procedurë e hapur, partneritet për inovacion, sistem dinamik blerjeje, prokurim i përbashkët, rregulla për nënkontraktimin dhe ankim më i fortë.",
+      "summary_en": "The government bill (filed 11 December 2026) replaces Law 36/2020, following European Commission and SIGMA comments. It partly aligns with Directive 2009/81/EC, including the changes of Directive (EU) 2026/2383: open procedure, innovation partnership, dynamic purchasing systems, joint procurement, subcontracting rules and stronger remedies.",
+      "enables_sq": [
+        "Kompanitë mund të konkurrojnë për kontrata mbrojtjeje dhe sigurie edhe me procedurë të hapur, ankand elektronik dhe sistem dinamik blerjeje.",
+        "Ofertuesit kanë një sistem ankimi më të fortë dhe kontratat e lidhura në shkelje mund të shpallen të pavlefshme.",
+        "Rregulla më të qarta për nënkontraktimin dhe sigurinë e furnizimit."
+      ],
+      "enables_en": [
+        "Companies can compete for defence and security contracts through open procedures, e-auctions and dynamic purchasing systems.",
+        "Bidders get a stronger complaints system, and contracts signed in breach can be declared void.",
+        "Clearer rules on subcontracting and security of supply."
+      ],
+      "law": {
+        "name_sq": "Projektligji \"Për prokurimet në fushën e mbrojtjes dhe të sigurisë\"",
+        "number": null,
+        "adopted": null,
+        "in_force": null,
+        "gazette": null,
+        "eu_act": "Directive 2009/81/EC (defence and security procurement), as amended incl. Directive (EU) 2026/2383 – partial"
+      },
+      "status": "in_parliament",
+      "status_note": "Government bill filed 2026-12-11; replaces Law 36/2020.",
+      "sources": [
+        {
+          "title": "Kuvendi – Relacion, projektligji \"Për prokurimet në fushën e mbrojtjes dhe të sigurisë\"",
+          "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202612141004164918RELACION%20-%20PROKURIMET%20-%20MBROJTJA.pdf",
+          "kind": "official"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "juvenile-criminal-justice-eu-safeguards-draft",
+      "cluster": 1,
+      "chapters": [
+        23
+      ],
+      "areas": [
+        "justice",
+        "rights"
+      ],
+      "who": [
+        "citizens"
+      ],
+      "title_sq": "Fëmijët në procesin penal: avokat që në fillim, vlerësim individual, pyetje të regjistruara",
+      "title_en": "Children in criminal proceedings: a lawyer from the start, individual assessment, recorded questioning",
+      "summary_sq": "Projektligji i qeverisë (depozituar më 11 dhjetor 2026) ndryshon Kodin e Drejtësisë Penale për të Mitur (ligji 37/2017) për të transpozuar Direktivën (BE) 2016/800 dhe pjesë të direktivave të tjera të BE-së për të drejtat procedurale (përkthimi, informimi, avokati, prezumimi i pafajësisë, ndihma juridike, viktimat).",
+      "summary_en": "The government bill (filed 11 December 2026) amends the Juvenile Criminal Justice Code (Law 37/2017) to transpose Directive (EU) 2016/800 and parts of other EU procedural-rights directives (interpretation, information, access to a lawyer, presumption of innocence, legal aid, victims).",
+      "enables_sq": [
+        "Një i mitur i dyshuar ka avokat që në momentin e parë kur njoftohet, dhe prindi ose një person i besuar mund të jetë i pranishëm në çdo fazë.",
+        "Pyetjet e policisë dhe prokurorisë ndaj të miturit regjistrohen me audio-video kur ka pajisje.",
+        "Autoritetet nuk mund ta paraqesin publikisht të miturin si fajtor para vendimit të formës së prerë.",
+        "Heqja e lirisë së fëmijës përdoret vetëm si mjet i fundit dhe për kohën më të shkurtër."
+      ],
+      "enables_en": [
+        "A child suspect has a lawyer from the first moment they are informed, and a parent or trusted person can be present at every stage.",
+        "Police and prosecutor questioning of a child is audio-video recorded where equipment exists.",
+        "Authorities may not present the child as guilty in public before a final judgment.",
+        "Depriving a child of liberty is a last resort and for the shortest possible time."
+      ],
+      "law": {
+        "name_sq": "Projektligji \"Për disa ndryshime dhe shtesa në ligjin nr. 37/2017, 'Kodi i Drejtësisë Penale për të Mitur'\"",
+        "number": null,
+        "adopted": null,
+        "in_force": null,
+        "gazette": null,
+        "eu_act": "Directive (EU) 2016/800 (procedural safeguards for children); also Directives 2010/64/EU, 2012/13/EU, 2013/48/EU, (EU) 2016/343, (EU) 2016/1919, 2012/29/EU – as far as relevant to the Code"
+      },
+      "status": "in_parliament",
+      "status_note": "Government bill filed 2026-12-11 with concordance tables for each directive.",
+      "sources": [
+        {
+          "title": "Kuvendi – Relacion, ndryshimet në Kodin e Drejtësisë Penale për të Mitur",
+          "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202612141106440981RELACION%20-%20NDRYSHIME%2037%20-%20DREJTESIA%20PENALE%20PER%20TE%20MITUR.pdf",
+          "kind": "official"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "refugee-visa-waiver-ets31-ratification",
+      "cluster": 1,
+      "chapters": [
+        24
+      ],
+      "areas": [
+        "migration-travel",
+        "rights"
+      ],
+      "who": [
+        "travellers"
+      ],
+      "title_sq": "Refugjatët udhëtojnë pa vizë drejt shteteve palë (marrëveshja ETS 31 e Këshillit të Evropës)",
+      "title_en": "Refugees travel visa-free to other parties (Council of Europe agreement ETS 31)",
+      "summary_sq": "Projektligji i qeverisë (depozituar më 6 nëntor 2026) ratifikon Marrëveshjen Evropiane për Heqjen e Vizave për Refugjatët (Strasburg, 1959), të nënshkruar nga Shqipëria më 3.12.2025. Refugjatët që banojnë ligjërisht në një shtet palë mund të udhëtojnë pa vizë deri në tre muaj në shtetet e tjera palë. Nuk është transpozim i acquis, por është në përputhje me standardet e BE-së.",
+      "summary_en": "The government bill (filed 6 November 2026) ratifies the European Agreement on the Abolition of Visas for Refugees (Strasbourg, 1959), signed by Albania on 3 December 2025. Refugees lawfully resident in one party can travel visa-free for up to three months to the other parties. It is not an acquis transposition but is in line with EU standards.",
+      "enables_sq": [
+        "Refugjatët që jetojnë ligjërisht në Shqipëri, me dokument udhëtimi shqiptar, mund të udhëtojnë pa vizë deri në 3 muaj në shtetet e tjera palë.",
+        "Refugjatët e njohur nga shtetet e tjera palë mund të vijnë në Shqipëri pa vizë për qëndrime të shkurtra."
+      ],
+      "enables_en": [
+        "Refugees lawfully living in Albania, with an Albanian travel document, can travel visa-free for up to 3 months to the other parties.",
+        "Refugees recognised by other parties can visit Albania without a visa for short stays."
+      ],
+      "law": {
+        "name_sq": "Projektligji \"Për ratifikimin e Marrëveshjes Evropiane për heqjen e vizave për refugjatët, bërë në Strasburg, më 20.4.1959 (ETS 31)\"",
+        "number": null,
+        "adopted": null,
+        "in_force": null,
+        "gazette": null,
+        "eu_act": "Council of Europe ETS No. 31 – not EU acquis; consistent with EU standards"
+      },
+      "status": "in_parliament",
+      "status_note": "Government bill filed 2026-11-06; committee reports 2026-12-11 and 2026-12-14, so a plenary vote is likely soon.",
+      "sources": [
+        {
+          "title": "Kuvendi – Relacion, ratifikimi i marrëveshjes ETS 31",
+          "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202611091330538734RELACION%20-%20RATIFIKIM%20-%20ETS%2031.pdf",
+          "kind": "official"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "beneficial-owners-and-accounts-registers-aml-draft",
+      "cluster": 2,
+      "chapters": [
+        4
+      ],
+      "areas": [
+        "finance",
+        "anti-corruption",
+        "business"
+      ],
+      "who": [
+        "businesses",
+        "citizens",
+        "public-sector"
+      ],
+      "title_sq": "Regjistër i ri i pronarëve përfitues dhe regjistër më i gjerë i llogarive, sipas paketës AML të BE-së",
+      "title_en": "New beneficial-ownership register and a wider accounts register, per the EU AML package",
+      "summary_sq": "Dy projektligje të depozituara nga deputetë socialistë: një ligj i ri \"Për regjistrin e pronarëve përfitues\" (11 nëntor 2026), që shfuqizon ligjin 112/2020 dhe deklarohet i përafruar plotësisht me Direktivën (BE) 2024/1640 dhe Rregulloren (BE) 2024/1624; dhe ndryshime në ligjin 154/2020 për Regjistrin Qendror të Llogarive Bankare (18 nëntor 2026), të përafruara pjesërisht me Direktivën (BE) 2024/1640.",
+      "summary_en": "Two bills filed by Socialist MPs: a new law on the beneficial ownership register (11 November 2026), repealing Law 112/2020 and declared fully aligned with Directive (EU) 2024/1640 and Regulation (EU) 2024/1624; and amendments to Law 154/2020 on the Central Register of Bank Accounts (18 November 2026), partly aligned with Directive (EU) 2024/1640.",
+      "enables_sq": [
+        "Kushdo që tregon interes legjitim për luftën kundër pastrimit të parave mund të shohë emrin, muajin dhe vitin e lindjes, shtetësinë dhe natyrën e interesit të pronarit përfitues të një shoqërie.",
+        "Shoqëritë, OJF-të, degët e shoqërive të huaja dhe kujdestarët e trusteve deklarojnë dhe përditësojnë pronarët përfitues (pragu 25%) në QKB.",
+        "Regjistri qendror i llogarive përfshin edhe llogaritë e parasë elektronike, të titujve, të kripto-aseteve dhe IBAN-et virtuale."
+      ],
+      "enables_en": [
+        "Anyone who shows a legitimate interest in fighting money laundering can see a company's beneficial owner's name, month and year of birth, nationality and the nature of their interest.",
+        "Companies, NGOs, branches of foreign companies and trustees declare and update their beneficial owners (25% threshold) at the National Business Centre.",
+        "The central accounts register also covers e-money, securities and crypto-asset accounts and virtual IBANs."
+      ],
+      "law": {
+        "name_sq": "Projektligji \"Për regjistrin e pronarëve përfitues\" dhe projektligji për ndryshimet në ligjin nr. 154/2020 \"Për Regjistrin Qendror të Llogarive Bankare\"",
+        "number": null,
+        "adopted": null,
+        "in_force": null,
+        "gazette": null,
+        "eu_act": "Directive (EU) 2024/1640 (AMLD6) – full for the BO register, partial for the accounts register; Regulation (EU) 2024/1624 (AMLR)"
+      },
+      "status": "in_parliament",
+      "status_note": "MP bills filed by the Socialist parliamentary group 2026-11-11 (prot. 6391) and 2026-11-18 (prot. 6572); committee reports 2026-12-10 to 2026-12-14. Follows the new AML law 109/2026.",
+      "sources": [
+        {
+          "title": "Kuvendi – Projektligj, relacion dhe tabelat e përputhshmërisë (prot. 6391), regjistri i pronarëve përfitues",
+          "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202611251550554236Projektligj%2C%20relacion%20dhe%20tabelat%20e%20p%C3%ABrputhshm%C3%ABris%C3%AB%20%28prot%206391%29.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "Kuvendi – Projektligj dhe relacion (prot. 6572), Regjistri Qendror i Llogarive Bankare",
+          "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202611251610077945Projektligj%20dhe%20relacion%20%28prot%206572%29.pdf",
+          "kind": "official"
+        }
+      ],
+      "confidence": "high",
+      "notes": "Scanned documents read by OCR. Related entries: aml-amendments-2026-beneficial-owners, new-aml-cft-law-2026-eu-package."
+    },
+    {
+      "id": "eu-citizens-notaries-mediators-insolvency-draft",
+      "cluster": 2,
+      "chapters": [
+        3
+      ],
+      "areas": [
+        "justice",
+        "business",
+        "labour-social"
+      ],
+      "who": [
+        "workers",
+        "businesses"
+      ],
+      "title_sq": "Shtetasit e BE-së mund të bëhen noterë, ndërmjetës dhe administratorë falimentimi (nga anëtarësimi)",
+      "title_en": "EU citizens can become notaries, mediators and insolvency administrators (from accession)",
+      "summary_sq": "Tre projektligje të deputetëve (depozituar më 2 dhe 7 dhjetor 2026) heqin kushtin e shtetësisë shqiptare në ligjet për falimentimin (110/2016), ndërmjetësimin (10 385/2011) dhe noterinë (110/2018), duke i hapur këto profesione për shtetasit e BE-së dhe HEE-së (për falimentimin edhe të Zvicrës), sipas nenit 14 të Direktivës 2006/123/KE dhe një mase në pozicionin e përbashkët për kapitullin 3. Dispozitat kryesore zbatohen nga anëtarësimi.",
+      "summary_en": "Three MP bills (filed 2 and 7 December 2026) remove the Albanian-nationality condition in the laws on bankruptcy (110/2016), mediation (10 385/2011) and notaries (110/2018), opening these professions to EU and EEA citizens (and Swiss, for bankruptcy), under Article 14 of Directive 2006/123/EC and a measure in the Chapter 3 common position. The main provisions apply from accession.",
+      "enables_sq": [
+        "Nga dita e anëtarësimit, një shtetas i BE-së ose HEE-së mund të licencohet si noter, ndërmjetës ose administrator falimentimi në Shqipëri, me të njëjtat kushte profesionale.",
+        "Ndërmjetësit e BE-së mund të ofrojnë shërbim të përkohshëm me regjistrim automatik dhe falas.",
+        "Gjuha shqipe kërkohet vetëm në nivelin e nevojshëm për punën, me të njëjtin standard për të gjithë."
+      ],
+      "enables_en": [
+        "From accession day, an EU or EEA citizen can be licensed as a notary, mediator or insolvency administrator in Albania on the same professional terms.",
+        "EU mediators can provide temporary services with automatic, free registration.",
+        "Albanian is required only at the level the job needs, with the same standard for everyone."
+      ],
+      "law": {
+        "name_sq": "Projektligjet për ndryshimet në ligjin nr. 110/2016 \"Për falimentimin\", ligjin nr. 10 385/2011 \"Për ndërmjetësimin në zgjidhjen e mosmarrëveshjeve\" dhe ligjin nr. 110/2018 \"Për noterinë\"",
+        "number": null,
+        "adopted": null,
+        "in_force": null,
+        "gazette": null,
+        "eu_act": "Directive 2006/123/EC (Services) Art. 14(1); Directive 2005/36/EC as reference; for notaries, TFEU Art. 49 (notaries are excluded from both directives)"
+      },
+      "status": "in_parliament",
+      "status_note": "MP bills filed 2026-12-02 (bankruptcy, mediation) and 2026-12-07 (notaries). Substantive articles apply from the date of EU accession; implementing rules are due earlier.",
+      "sources": [
+        {
+          "title": "Kuvendi – Projektligj dhe relacion, ndryshimet në ligjin \"Për falimentimin\"",
+          "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202612111426176732Projektligj%20dfhe%20relacion%20%28nism%C3%AB%20e%20deputetit%20E.%20Mile%29.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "Kuvendi – Projektligj dhe relacion, ndryshimet në ligjin \"Për ndërmjetësimin\"",
+          "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202612111410530848Projektligj%20dhe%20relacion%20%28nism%C3%AB%20e%20deputetes%20A.%20Bylykbashi%29.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "Kuvendi – Projektligj dhe relacion, ndryshimet në ligjin \"Për noterinë\"",
+          "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202612111422142089Projektligj%20dhe%20relacion%20%28nisme%20e%20deputetit%20E.%20Pacaj%29.pdf",
+          "kind": "official"
+        }
+      ],
+      "confidence": "high",
+      "notes": "Scanned documents read by OCR."
+    },
+    {
+      "id": "mining-metrology-permits-services-directive-draft",
+      "cluster": 2,
+      "chapters": [
+        3
+      ],
+      "areas": [
+        "business"
+      ],
+      "who": [
+        "businesses",
+        "investors"
+      ],
+      "title_sq": "Leje minerare edhe për persona fizikë; autorizime më të qarta në metrologji",
+      "title_en": "Mining permits for individuals too; clearer authorisations in metrology",
+      "summary_sq": "Dy projektligje të deputetëve (depozituar më 25 nëntor 2026) përshtatin rregullat e lejeve me Direktivën 2006/123/KE për shërbimet: ligji minerar (10304/2010) lejon që edhe personat fizikë të zotërojnë leje minerare dhe pranon garanci nga institucione vendase ose të huaja; ligji për metrologjinë (126/2020) përcakton paraprakisht kriteret, dokumentet dhe afatet e autorizimit dhe një përzgjedhje të drejtë kur numri i autorizimeve është i kufizuar.",
+      "summary_en": "Two MP bills (filed 25 November 2026) bring permit rules in line with Services Directive 2006/123/EC: the mining law (10304/2010) lets natural persons hold mining permits and accepts guarantees from domestic or foreign institutions; the metrology law (126/2020) sets authorisation criteria, documents and deadlines in advance and a fair selection when authorisations are limited.",
+      "enables_sq": [
+        "Edhe një person fizik, jo vetëm një shoqëri, mund të jetë zotërues i lejes minerare.",
+        "Garancitë për lejet minerare mund të lëshohen edhe nga institucione të huaja, jo vetëm nga bankat në Shqipëri.",
+        "Kush kërkon autorizim në metrologjinë ligjore i di paraprakisht kriteret, dokumentet dhe afatet."
+      ],
+      "enables_en": [
+        "An individual, not only a company, can hold a mining permit.",
+        "Guarantees for mining permits can also come from foreign institutions, not only banks in Albania.",
+        "Applicants for a legal-metrology authorisation know the criteria, documents and deadlines in advance."
+      ],
+      "law": {
+        "name_sq": "Projektligjet për ndryshimet në ligjin nr. 10304/2010 \"Për sektorin minerar në Republikën e Shqipërisë\" dhe ligjin nr. 126/2020 \"Për metrologjinë\"",
+        "number": null,
+        "adopted": null,
+        "in_force": null,
+        "gazette": null,
+        "eu_act": "Directive 2006/123/EC (Services) Arts 10–12, 15 and 23 – partial"
+      },
+      "status": "in_parliament",
+      "status_note": "MP bills filed 2026-11-25; both enter into force 15 days after publication.",
+      "sources": [
+        {
+          "title": "Kuvendi – Projektligj dhe relacion (prot. 6786), ndryshimet në ligjin për sektorin minerar",
+          "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202612111403367004Projektligj%20dhe%20relacion%20%28prot%206786%29.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "Kuvendi – Projektligj dhe relacion, ndryshimet në ligjin \"Për metrologjinë\"",
+          "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202612111431143276Projektligj%20dhe%20relacion%20%28nisma%20e%20deputeti%20F.%20Nasufi%29.pdf",
+          "kind": "official"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Scanned documents read by OCR; only the purpose and acquis sections were read in full."
+    },
+    {
+      "id": "national-road-vignette-draft",
+      "cluster": 4,
+      "chapters": [
+        14
+      ],
+      "areas": [
+        "transport",
+        "tax-customs"
+      ],
+      "who": [
+        "travellers",
+        "citizens",
+        "businesses"
+      ],
+      "title_sq": "Vinjetë për rrugët kombëtare, edhe për makinat e huaja",
+      "title_en": "A vignette for national roads, foreign cars included",
+      "summary_sq": "Projektligji i një deputeti (depozituar më 2 nëntor 2026) për ndryshimet në ligjin 8308/1998 \"Për transportet rrugore\" vendos vinjetën si tarifë përdorimi të rrjetit rrugor kombëtar për mjetet e lehta dhe autobusët, dhe deri më 31 dhjetor 2029 për mjetet e rënda të mallrave, me të njëjtën tarifë pavarësisht shtetit të regjistrimit. Përafron pjesërisht Direktivën 1999/62/KE (Eurovinjeta), të ndryshuar me Direktivën (BE) 2022/362. Vjen pasi taksa e qarkullimit mbi karburantin hiqet nga 1 janari 2027.",
+      "summary_en": "An MP bill (filed 2 November 2026) amending road transport law 8308/1998 introduces a vignette as a user charge for the national road network for cars and buses, and until 31 December 2029 for heavy goods vehicles, at the same rate whatever the country of registration. It partly aligns with Directive 1999/62/EC (Eurovignette) as amended by Directive (EU) 2022/362. It follows the removal of the fuel circulation tax from 1 January 2027.",
+      "enables_sq": [
+        "Nëse makina jote është e regjistruar në Shqipëri, vinjeta vjetore përfshihet në taksën vjetore të mjetit, pa procedurë të re pagese.",
+        "Nëse vjen me makinë të regjistruar jashtë vendit, e blen vinjetën te EKORR në pikat kufitare dhe paguan të njëjtën tarifë si të tjerët.",
+        "Kamionët paguajnë vinjetë për rrjetin kombëtar deri më 31 dhjetor 2029."
+      ],
+      "enables_en": [
+        "If your car is registered in Albania, the annual vignette is included in the annual vehicle tax, with no new payment procedure.",
+        "If you drive a foreign-registered car, you buy the vignette from EKORR at border crossings and pay the same rate as everyone else.",
+        "Lorries pay a vignette for the national network until 31 December 2029."
+      ],
+      "law": {
+        "name_sq": "Projektligji \"Për disa ndryshime dhe shtesa në ligjin nr. 8308, datë 18.3.1998, 'Për transportet rrugore', të ndryshuar\"",
+        "number": null,
+        "adopted": null,
+        "in_force": null,
+        "gazette": null,
+        "eu_act": "Directive 1999/62/EC (Eurovignette), as amended by Directive (EU) 2022/362 – partial"
+      },
+      "status": "in_parliament",
+      "status_note": "MP bill filed 2026-11-02 (prot. 6187); committee reports 2026-11-20 to 2026-12-11. Vignette prices are not in the explanatory report.",
+      "sources": [
+        {
+          "title": "Kuvendi – Projektligj dhe relacion (prot. 6187), ndryshimet në ligjin \"Për transportet rrugore\"",
+          "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202611091240112292Projektligj%20dhe%20relacion%20%28prot%206187%29.pdf",
+          "kind": "official"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Scanned document read by OCR. The fuel-tax removal is cited in the report as a separate national-taxes bill; Law 128/2026 on national taxes was voted 2026-11-27 but its link was not checked."
+    },
+    {
+      "id": "cultural-goods-export-import-licences-draft",
+      "cluster": 2,
+      "chapters": [
+        1
+      ],
+      "areas": [
+        "tax-customs",
+        "business"
+      ],
+      "who": [
+        "citizens",
+        "businesses"
+      ],
+      "title_sq": "Licenca eksporti dhe importi për objektet kulturore sipas rregullave të BE-së",
+      "title_en": "Export and import licences for cultural objects under EU rules",
+      "summary_sq": "Projektligji i një deputeti socialist (depozituar më 20 nëntor 2026) ndryshon ligjin 27/2018 \"Për trashëgiminë kulturore dhe muzetë\". Përafron pjesërisht Rregulloren (KE) 116/2009 për eksportin e mallrave kulturore, Rregulloren (BE) 2019/880 për importin e tyre, aktet zbatuese dhe Direktivën 2014/60/BE për kthimin e objekteve kulturore të larguara në mënyrë të paligjshme.",
+      "summary_en": "An MP bill from the Socialist group (filed 20 November 2026) amends Law 27/2018 on cultural heritage and museums. It partly aligns with Regulation (EC) 116/2009 on the export of cultural goods, Regulation (EU) 2019/880 on their import, the implementing acts, and Directive 2014/60/EU on the return of unlawfully removed cultural objects.",
+      "enables_sq": [
+        "Për të nxjerrë jashtë vendit një objekt kulturor duhet një licencë eksporti nga zyra e import-eksportit pranë IKRTK-së.",
+        "Edhe importi i objekteve kulturore bëhet me licencë importi.",
+        "Krijohet baza për kthimin e objekteve kulturore të larguara në mënyrë të paligjshme, sipas direktivës së BE-së."
+      ],
+      "enables_en": [
+        "Taking a cultural object out of the country needs an export licence from the import-export office at IKRTK.",
+        "Importing cultural objects also needs an import licence.",
+        "It sets the basis for returning unlawfully removed cultural objects under the EU directive."
+      ],
+      "law": {
+        "name_sq": "Projektligji \"Për disa shtesa dhe ndryshime në ligjin nr. 27/2018 'Për trashëgiminë kulturore dhe muzetë', i ndryshuar\"",
+        "number": null,
+        "adopted": null,
+        "in_force": null,
+        "gazette": null,
+        "eu_act": "Regulation (EC) 116/2009 and Implementing Regulation (EU) 1081/2012 (export of cultural goods); Regulation (EU) 2019/880 and Implementing Regulation (EU) 2021/1079 (import); Directive 2014/60/EU (return) – partial"
+      },
+      "status": "in_parliament",
+      "status_note": "MP bill filed 2026-11-20 (prot. 6673).",
+      "sources": [
+        {
+          "title": "Kuvendi – Projektligj dhe relacion (prot. 6673), ndryshimet në ligjin për trashëgiminë kulturore",
+          "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202612031525407252Projektligj%20dhe%20relacion%20%28prot%206673%29.pdf",
+          "kind": "official"
+        }
+      ],
+      "confidence": "medium",
+      "notes": "Scanned document read by OCR; only the definitions and alignment footnote were read. Chapter mapping is uncertain: Directive 2014/60/EU sits in Chapter 1; the export and import regulations may be screened under Chapters 29 or 30."
+    }
+  ],
+  "timeline": [],
+  "progress": {},
+  "rejected": [
+    {
+      "title": "Ligji 130/2026 \"Për buxhetin e vitit 2027\"",
+      "why": "Ligj buxheti."
+    },
+    {
+      "title": "Ligji 129/2026, ndryshime në ligjin për akcizat",
+      "why": "Përafrohet pjesërisht me Direktivën 2011/64/BE (duhani), por ndryshon vetëm strukturën dhe normat e akcizës; nuk hap mundësi të reja. Mund të shtohet si shënim te excise-tobacco-eu-minimum-path."
+    },
+    {
+      "title": "Ligji 127/2026, ndryshime në procedurat tatimore",
+      "why": "Pa shënim përafrimi me BE-në; gjoba dhe kontrolle të brendshme."
+    },
+    {
+      "title": "Ligji 128/2026, ndryshime në taksat kombëtare (taksa vjetore e mjeteve)",
+      "why": "Pa shënim përafrimi me BE-në; ligj fiskal i brendshëm."
+    },
+    {
+      "title": "Ligji 131/2026, ndryshimet e vitit 2025 në Memorandumin e Parisit për kontrollin shtetëror portual",
+      "why": "Pranim teknik i ndryshimeve të një memorandumi ekzistues; pa shënim përafrimi dhe pa ndryshim për njerëzit."
+    },
+    {
+      "title": "Ligji 124/2026, ndryshime në ligjin për strehimin social",
+      "why": "Pa shënim përafrimi me BE-në as në Fletoren Zyrtare."
+    },
+    {
+      "title": "Ligji 132/2026 (akti normativ nr. 5, tubimet)",
+      "why": "Ligj i brendshëm, pa lidhje me acquis."
+    },
+    {
+      "title": "Ligji 133/2026 (akti normativ nr. 6, dëmet nga dhuna gjatë tubimeve)",
+      "why": "Ligj i brendshëm, pa lidhje me acquis."
+    },
+    {
+      "title": "Ligji 134/2026, Liceu Francez i Korçës",
+      "why": "Ligj për një institucion të vetëm."
+    },
+    {
+      "title": "Ligji 139/2026, ndryshim në ligjin për kontrollin e punimeve të ndërtimit",
+      "why": "Pa shënim përafrimi me BE-në."
+    },
+    {
+      "title": "Projektligji për llogarinë e pagesave me shërbime bazike (ndryshime në ligjin 100/2023)",
+      "why": "Përafrim i plotë me Direktivën 2014/92/BE, por shton kryesisht dispozita që zbatohen me anëtarësimin (qasja e rezidentëve të BE-së, bashkëpunimi me EBA-n); pak ndryshim praktik tani. Të rishikohet kur të votohet."
+    },
+    {
+      "title": "Projektligji për armët dhe teknologjitë ushtarake (ndryshime në ligjin 87/2024)",
+      "why": "Lidhet me Direktivën 2009/81/KE vetëm për nënkontraktimin; kryesisht kundërvajtje dhe çështje institucionale."
+    },
+    {
+      "title": "Projektligji për ndryshimet klimatike (shtesë në ligjin 155/2020)",
+      "why": "Vetëm bazë ligjore për taksonominë e BE-së (Rregullorja 2020/852); relacioni thotë qartë se nuk e përafron."
+    },
+    {
+      "title": "Projektligji për qeverisjen elektronike (shtesë në ligjin 43/2023)",
+      "why": "Relacioni: nuk synon përafrim me acquis."
+    },
+    {
+      "title": "Projektligji për startup-et (ndryshime në ligjin 25/2022)",
+      "why": "Relacioni: nuk synon përafrim me acquis; lidhet me programet e NATO-s."
+    },
+    {
+      "title": "Projektligji për të drejtat e të dënuarve dhe të paraburgosurve",
+      "why": "Relacioni: nuk synon përafrim me aktet e BE-së."
+    },
+    {
+      "title": "Projektligji për shërbimin spitalor (ndryshime në ligjin 55/2022)",
+      "why": "Relacioni: nuk synon përafrim me acquis; autonomi financiare e spitaleve."
+    },
+    {
+      "title": "Projektligji për ndryshimet në Kodin e Procedurës Penale (nismë e deputetit T. Blushi)",
+      "why": "Vetëm \"në përputhje me standardet\" e BE-së; nuk transpozon asnjë direktivë."
+    },
+    {
+      "title": "Projektligji për ndryshimet në Kodin Zgjedhor",
+      "why": "Pa seksion ose referencë përafrimi me acquis."
+    },
+    {
+      "title": "Projektligji për vetëqeverisjen vendore (ndryshime në ligjin 139/2015)",
+      "why": "Relacioni: organizimi i njësive vendore nuk rregullohet nga acquis."
+    },
+    {
+      "title": "Projektligjet për lëndët plasëse (74/2021) dhe artikujt piroteknikë (73/2021)",
+      "why": "Vetëm tarifa aplikimi; relacionet: nuk synojnë përafrim me acquis."
+    },
+    {
+      "title": "Projektligji për financimin e bashkësive fetare (ligji 10 140/2009)",
+      "why": "Ligj i brendshëm."
+    },
+    {
+      "title": "Ratifikimi i marrëveshjes me UNDP për fondin e OZHQ-ve, faza II",
+      "why": "Marrëveshje financimi; relacioni: pa përafrim me BE-në."
+    },
+    {
+      "title": "Ratifikimi i marrëveshjes kuadër me NATO-n për listën PURL të Ukrainës",
+      "why": "Mbrojtje/NATO, jo acquis; nuk ndryshon asgjë për njerëzit."
+    },
+    {
+      "title": "Projektligji për rivlerësimin e pasurisë së paluajtshme (shtesë në ligjin 85/2025)",
+      "why": "Nismë deputeti për çështje fiskale të brendshme."
+    },
+    {
+      "title": "Aktet normative nr. 7 (dëmet nga tubimet), nr. 8 (aeroporti i Vlorës) dhe nr. 9 (monitorimi i çmimeve pas uljes së TVSH-së)",
+      "why": "Masa të përkohshme kombëtare, pa lidhje me acquis."
+    }
+  ],
+  "applied": "2026-12-17",
+  "applied_ids": "all"
+}

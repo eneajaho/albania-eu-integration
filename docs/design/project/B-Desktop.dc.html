@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<title>B · Fletorja · desktop</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+.t{--bg:#f6f3ec;--card:#fffdf8;--ink:#1c1a17;--mute:#5c564c;--line:#ddd6c8;--acc:#a61b1b;--accSoft:#f6e4e0;--okDot:#2f7a46;--adDot:#2b59c3;--paDot:#b86e00;--drDot:#77706a}
+.t.dark{--bg:#15130f;--card:#1d1a15;--ink:#f1ece2;--mute:#b3aa9b;--line:#3a352c;--acc:#f0857a;--accSoft:#3a1f1b;--okDot:#6fcf8f;--adDot:#8fb0ff;--paDot:#f0b85a;--drDot:#a8a196}
+.t svg{flex:none}
+.t .serif{font-family:'Source Serif 4',Georgia,serif}
+.t .kick{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.t .meta{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--mute)}
+.t .dot{width:8px;height:8px;border-radius:999px}
+a{color:var(--acc)}a:hover{color:var(--ink)}
+</style>
+</helmet>
+<div class="t {{mode}}" style="min-height: 1160px; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif">
+  <div style="max-width: 1240px; margin: 0 auto; padding: 20px 40px 48px">
+    <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; font-size: 13px; color: var(--mute)">
+      <span>E martë, 15 dhjetor 2026 · 200 ndryshime · përditësuar çdo të hënë</span>
+      <div style="display: flex; align-items: center; gap: 8px">
+        <div style="display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); width: 280px; max-width: 100%">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <label for="qBd" style="position: absolute; left: -9999px">Kërko</label>
+          <input id="qBd" placeholder="Kërko një ligj ose temë" style="flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--ink); font: 14px Inter, sans-serif">
+        </div>
+        <button style="height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--ink); font: 600 13px Inter, sans-serif">SQ · EN</button>
+        <button aria-label="Ndrysho temën" style="width: 40px; height: 40px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--ink); display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></button>
+      </div>
+    </div>
+    <div style="text-align: center; padding: 18px 0 14px">
+      <div class="serif" style="font-size: 72px; font-weight: 700; letter-spacing: -0.03em; line-height: 1">Albania EU Integration</div>
+      <div class="serif" style="font-size: 18px; font-style: italic; color: var(--mute); margin-top: 6px">Ligjet e reja të BE-së dhe çfarë hapin për ty</div>
+    </div>
+    <div style="border-top: 3px solid var(--ink); border-bottom: 1px solid var(--ink); height: 2px"></div>
+    <nav aria-label="Rubrikat" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 28px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 14px">
+      <a href="#" style="color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px">Të gjitha</a>
+      <a href="#" style="color: var(--mute); text-decoration: none">Qytetarë</a>
+      <a href="#" style="color: var(--mute); text-decoration: none">Biznes</a>
+      <a href="#" style="color: var(--mute); text-decoration: none">Punë dhe studime</a>
+      <a href="#" style="color: var(--mute); text-decoration: none">Bujqësi</a>
+      <a href="#" style="color: var(--mute); text-decoration: none">Udhëtim</a>
+      <a href="#" style="color: var(--mute); text-decoration: none">Afatet</a>
+      <a href="#" style="color: var(--mute); text-decoration: none">Kapitujt</a>
+    </nav>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 40px; padding-top: 28px">
+      <main style="flex: 999 1 560px; min-width: 0">
+        <article style="padding-bottom: 24px; border-bottom: 1px solid var(--line)">
+          <div class="kick">Kryesorja e javës · Miratuar</div>
+          <h1 class="serif" style="margin: 10px 0 12px; font-size: 44px; font-weight: 700; line-height: 1.08; letter-spacing: -0.02em">Nga 1 janari, ushqimet bazë me TVSH 6%</h1>
+          <p class="serif" style="margin: 0 0 14px; font-size: 19px; line-height: 1.55; max-width: 720px">Blen ushqime bazë me TVSH 6% në vend të 20%. Norma standarde bëhet 21% dhe pragu i regjistrimit 5 milionë lekë. Lista e ushqimeve del me vendim qeverie deri më 15 janar 2027.</p>
+          <div class="meta">Ligji 126/2026 · miratuar 27.11.2026 · në fuqi 1.1.2027 · Kapitulli 16, Tatimet</div>
+        </article>
+
+        <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; padding: 24px 0; border-bottom: 1px solid var(--line)">
+          <article>
+            <div class="meta"><span class="dot" style="background: var(--adDot)"></span>Miratuar · 27 nëntor</div>
+            <h2 class="serif" style="margin: 6px 0; font-size: 21px; font-weight: 600; line-height: 1.25">13% tatim për pagat bruto deri në 300 mijë lekë</h2>
+            <p style="margin: 0; font-size: 14px; line-height: 1.55; color: var(--mute)">Nga 1 janari 2027. Dividendët tatohen me 15%. Ligji 125/2026.</p>
+          </article>
+          <article>
+            <div class="meta"><span class="dot" style="background: var(--adDot)"></span>Miratuar · 10 dhjetor</div>
+            <h2 class="serif" style="margin: 6px 0; font-size: 21px; font-weight: 600; line-height: 1.25">Fondi i Energjisë: ndihmë për izolimin e shtëpisë</h2>
+            <p style="margin: 0; font-size: 14px; line-height: 1.55; color: var(--mute)">Familjet me të ardhura të ulëta marrin mbështetje për izolim dhe pajisje me konsum të ulët.</p>
+          </article>
+          <article>
+            <div class="meta"><span class="dot" style="background: var(--adDot)"></span>Miratuar · 27 nëntor</div>
+            <h2 class="serif" style="margin: 6px 0; font-size: 21px; font-weight: 600; line-height: 1.25">Kripto-asetet me licencë, si MiCA e BE-së</h2>
+            <p style="margin: 0; font-size: 14px; line-height: 1.55; color: var(--mute)">Bursat dhe portofolat licencohen nga AMF. Ligji 136/2026.</p>
+          </article>
+        </div>
+
+        <div style="padding-top: 20px">
+          <div class="kick" style="color: var(--ink)">Në fuqi që tani</div>
+          <article style="display: flex; gap: 18px; padding: 16px 0; border-bottom: 1px solid var(--line)">
+            <div class="serif" style="width: 110px; flex: none; font-size: 15px; font-weight: 600">SEPA</div>
+            <div style="flex: 1; min-width: 0"><h3 class="serif" style="margin: 0 0 4px; font-size: 19px; font-weight: 600">Dërgo ose merr euro nga BE-ja me rreth 2 € tarifë</h3><p style="margin: 0; font-size: 14px; color: var(--mute); line-height: 1.5">Paratë mbërrijnë deri ditën tjetër të punës, jo pas 3–4 ditësh.</p></div>
+          </article>
+          <article style="display: flex; gap: 18px; padding: 16px 0; border-bottom: 1px solid var(--line)">
+            <div class="serif" style="width: 110px; flex: none; font-size: 15px; font-weight: 600">Ligji 120/2026</div>
+            <div style="flex: 1; min-width: 0"><h3 class="serif" style="margin: 0 0 4px; font-size: 19px; font-weight: 600">Zhvendos selinë e shoqërisë në BE pa e mbyllur</h3><p style="margin: 0; font-size: 14px; color: var(--mute); line-height: 1.5">Kontratat dhe asetet ruhen. Në fuqi që nga 3 dhjetori.</p></div>
+          </article>
+          <article style="display: flex; gap: 18px; padding: 16px 0">
+            <div class="serif" style="width: 110px; flex: none; font-size: 15px; font-weight: 600">IPSA</div>
+            <div style="flex: 1; min-width: 0"><h3 class="serif" style="margin: 0 0 4px; font-size: 19px; font-weight: 600">Pagesa brenda sekondave, edhe natën e në fundjavë</h3><p style="margin: 0; font-size: 14px; color: var(--mute); line-height: 1.5">Në lekë dhe euro, te çdo bankë në Shqipëri.</p></div>
+          </article>
+        </div>
+      </main>
+
+      <aside aria-label="Afatet" style="flex: 1 1 280px; max-width: 340px; border-left: 0">
+        <div style="background: var(--card); border: 1px solid var(--line); padding: 20px">
+          <div class="kick" style="color: var(--ink)">Kalendari</div>
+          <div style="display: flex; flex-direction: column">
+            <div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line)"><div class="serif" style="width: 64px; flex: none; font-size: 15px; font-weight: 700">Sot</div><div style="font-size: 14px; line-height: 1.45">Konferenca e 11-të: pritet mbyllja e kapitujve 7 dhe 13</div></div>
+            <div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line)"><div class="serif" style="width: 64px; flex: none; font-size: 15px; font-weight: 700">1 jan</div><div style="font-size: 14px; line-height: 1.45">Paketa fiskale 2027 dhe TVSH 6%</div></div>
+            <div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line)"><div class="serif" style="width: 64px; flex: none; font-size: 15px; font-weight: 700">20 shk</div><div style="font-size: 14px; line-height: 1.45">Shteti paguan faturat brenda 30 ditëve</div></div>
+            <div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line)"><div class="serif" style="width: 64px; flex: none; font-size: 15px; font-weight: 700">11 maj</div><div style="font-size: 14px; line-height: 1.45">Ligji i ri i konsumatorit hyn në zbatim</div></div>
+            <div style="display: flex; gap: 14px; padding: 14px 0"><div class="serif" style="width: 64px; flex: none; font-size: 15px; font-weight: 700">1 qer</div><div style="font-size: 14px; line-height: 1.45">Mbikëqyrje e përbashkët për grupet bankë + sigurime</div></div>
+          </div>
+        </div>
+        <div style="margin-top: 20px; padding: 20px; background: var(--accSoft)">
+          <div class="kick">Në Kuvend</div>
+          <p class="serif" style="margin: 8px 0 6px; font-size: 18px; font-weight: 600; line-height: 1.3">7 projektligje presin votën</p>
+          <p style="margin: 0; font-size: 14px; line-height: 1.5">Tranzit i përbashkët, financimi i partive, kualifikimet profesionale, rezervat e naftës dhe 3 të tjera.</p>
+        </div>
+        <div style="margin-top: 20px; padding-top: 16px; border-top: 3px solid var(--ink)">
+          <div class="kick" style="color: var(--ink)">Ku jemi</div>
+          <p class="serif" style="margin: 8px 0 0; font-size: 34px; font-weight: 700; line-height: 1">4 <span style="font-size: 18px; font-weight: 500; color: var(--mute)">nga 33 kapituj të mbyllur</span></p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":1160}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { mode: this.props.dark ? 'dark' : '' };
+  }
+}
+</script>
+</body>
+</html>

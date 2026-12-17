@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<title>C · Harta e kapitujve · telefon</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+.t{--bg:#f5f7fb;--card:#ffffff;--ink:#0f172a;--mute:#475569;--line:#dbe2ee;--acc:#0f766e;--accSoft:#e0f2ef;--accInk:#ffffff;--tile:#eef2f8;--okBg:#e0f2ef;--ok:#0f5f58;--adBg:#e6eeff;--ad:#1e40af;--paBg:#fdf1dc;--pa:#8a4b06}
+.t.dark{--bg:#0b1220;--card:#121b2f;--ink:#e6edf7;--mute:#9aa8bd;--line:#22304d;--acc:#2dd4bf;--accSoft:#0f2e34;--accInk:#04201c;--tile:#16213a;--okBg:#0f2e34;--ok:#5eead4;--adBg:#18264a;--ad:#a8c1ff;--paBg:#3a2a0e;--pa:#fcd38a}
+.t svg{flex:none}
+.t .num{font-family:'Space Grotesk',Inter,sans-serif}
+a{color:var(--acc)}a:hover{color:var(--ink)}
+</style>
+</helmet>
+<div class="t {{mode}}" style="width: 390px; height: 1180px; box-sizing: border-box; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; overflow: hidden">
+  <header style="padding: 20px 20px 8px; display: flex; align-items: center; gap: 10px">
+    <div style="flex: 1; min-width: 0">
+      <h1 class="num" style="margin: 0; font-size: 22px; font-weight: 700">Albania EU Integration</h1>
+      <p style="margin: 0; font-size: 13px; color: var(--mute)">Harta e anëtarësimit në BE</p>
+    </div>
+    <button aria-label="Kërko" style="width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+    <button aria-label="Ndrysho temën" style="width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
+  </header>
+
+  <section style="padding: 12px 20px 16px">
+    <div style="display: flex; align-items: baseline; gap: 8px">
+      <span class="num" style="font-size: 60px; font-weight: 700; line-height: 1; color: var(--acc)">4</span>
+      <span class="num" style="font-size: 28px; font-weight: 600; color: var(--mute)">/ 33</span>
+      <span style="font-size: 14px; color: var(--mute); margin-left: 4px">kapituj të mbyllur</span>
+    </div>
+    <p style="margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: var(--mute)">Sot, 15 dhjetor: konferenca e 11-të. Priten të mbyllen kapitujt 7 dhe 13.</p>
+  </section>
+
+  <section aria-label="33 kapitujt" style="padding: 0 20px">
+    <div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px">
+      <sc-for list="{{chapters}}" as="c" hint-placeholder-count="33">
+        <sc-if value="{{c.closed}}" hint-placeholder-val="{{false}}">
+          <button aria-label="Kapitulli {{c.n}}, i mbyllur" style="height: 48px; border-radius: 10px; border: 0; background: var(--acc); color: var(--accInk); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; padding: 0">
+            <span class="num" style="font-size: 15px; font-weight: 700; line-height: 1">{{c.n}}</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          </button>
+        </sc-if>
+        <sc-if value="{{c.open}}" hint-placeholder-val="{{true}}">
+          <button aria-label="Kapitulli {{c.n}}, {{c.count}} ndryshime" style="height: 48px; border-radius: 10px; border: {{c.border}}; background: var(--tile); color: var(--ink); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 0">
+            <span class="num" style="font-size: 15px; font-weight: 600; line-height: 1">{{c.n}}</span>
+            <span style="font-size: 10px; color: var(--mute); line-height: 1">{{c.count}}</span>
+          </button>
+        </sc-if>
+      </sc-for>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; padding: 10px 0 0; font-size: 12px; color: var(--mute)">
+      <span style="display: flex; align-items: center; gap: 6px"><span style="width: 12px; height: 12px; border-radius: 3px; background: var(--acc)"></span>Mbyllur</span>
+      <span style="display: flex; align-items: center; gap: 6px"><span style="width: 12px; height: 12px; border-radius: 3px; background: var(--tile); border: 1px solid var(--line)"></span>I hapur · numri = ndryshime</span>
+    </div>
+  </section>
+
+  <section style="margin: 18px 20px 0; padding: 16px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); display: flex; flex-direction: column; gap: 12px">
+    <div>
+      <div style="font-size: 12px; color: var(--mute)">Kapitulli 9 · Grupi 2, Tregu i brendshëm</div>
+      <h2 class="num" style="margin: 2px 0 0; font-size: 20px; font-weight: 600">Shërbimet financiare</h2>
+      <div style="font-size: 13px; color: var(--mute); margin-top: 2px">15 ndryshime · 10 në fuqi</div>
+    </div>
+    <a href="#" style="text-decoration: none; color: var(--ink); display: flex; gap: 10px; align-items: flex-start; padding-top: 12px; border-top: 1px solid var(--line)">
+      <div style="flex: 1; min-width: 0"><div style="font-size: 15px; font-weight: 600; line-height: 1.35">Euro nga BE-ja me rreth 2 € tarifë (SEPA)</div><div style="font-size: 13px; color: var(--mute); margin-top: 2px">Qytetarë · Biznese</div></div>
+      <span style="flex: none; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--okBg); color: var(--ok)">Në fuqi</span>
+    </a>
+    <a href="#" style="text-decoration: none; color: var(--ink); display: flex; gap: 10px; align-items: flex-start; padding-top: 12px; border-top: 1px solid var(--line)">
+      <div style="flex: 1; min-width: 0"><div style="font-size: 15px; font-weight: 600; line-height: 1.35">Pagesa brenda sekondave, 24/7 (IPSA)</div><div style="font-size: 13px; color: var(--mute); margin-top: 2px">Qytetarë · Biznese</div></div>
+      <span style="flex: none; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--okBg); color: var(--ok)">Në fuqi</span>
+    </a>
+    <a href="#" style="text-decoration: none; color: var(--ink); display: flex; gap: 10px; align-items: flex-start; padding-top: 12px; border-top: 1px solid var(--line)">
+      <div style="flex: 1; min-width: 0"><div style="font-size: 15px; font-weight: 600; line-height: 1.35">Kripto-asetet me licencë nga AMF</div><div style="font-size: 13px; color: var(--mute); margin-top: 2px">Investitorë · Ligji 136/2026</div></div>
+      <span style="flex: none; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--adBg); color: var(--ad)">Miratuar</span>
+    </a>
+    <a href="#" style="font-size: 14px; font-weight: 600; text-decoration: none; padding-top: 4px">Shiko të 15 →</a>
+  </section>
+
+  <div style="flex: 1"></div>
+  <nav aria-label="Navigimi kryesor" style="height: 72px; flex: none; border-top: 1px solid var(--line); background: var(--card); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); font-size: 12px">
+    <a href="#" style="text-decoration: none; color: var(--acc); font-weight: 600; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>Harta</a>
+    <a href="#" style="text-decoration: none; color: var(--mute); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>Lista</a>
+    <a href="#" style="text-decoration: none; color: var(--mute); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>Afatet</a>
+    <a href="#" style="text-decoration: none; color: var(--mute); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>Ruajtur</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":true},"$preview":{"width":390,"height":1180}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const counts = {1:1,2:4,3:5,4:8,5:3,6:7,7:8,8:1,9:15,10:14,11:14,12:10,13:3,14:12,15:14,16:10,17:2,18:1,19:7,20:8,21:4,22:5,23:22,24:13,25:4,26:5,27:10,28:4,29:7,30:14,31:4,32:2,33:1};
+    const closed = [20, 25, 26, 30];
+    const chapters = [];
+    for (let n = 1; n <= 33; n++) {
+      const isClosed = closed.indexOf(n) >= 0;
+      chapters.push({ n: n, count: counts[n] || 0, closed: isClosed, open: !isClosed, border: n === 9 ? '2px solid var(--acc)' : '1px solid var(--line)' });
+    }
+    return { mode: (this.props.dark ?? true) ? 'dark' : '', chapters: chapters };
+  }
+}
+</script>
+</body>
+</html>

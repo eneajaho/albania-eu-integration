@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<title>A · Dritare · desktop</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.t{--bg:#fafafa;--card:#ffffff;--ink:#18181b;--mute:#52525b;--line:#e4e4e7;--acc:#1d4ed8;--accSoft:#eef3ff;--accInk:#ffffff;--okBg:#e8f5ec;--ok:#166534;--adBg:#e9f0ff;--ad:#1e40af;--paBg:#fdf1dc;--pa:#8a4b06;--drBg:#f0f0f2;--dr:#3f3f46}
+.t.dark{--bg:#0c0c0f;--card:#17171b;--ink:#f4f4f5;--mute:#a1a1aa;--line:#2a2a30;--acc:#7aa2ff;--accSoft:#1a2340;--accInk:#0c0c0f;--okBg:#12301d;--ok:#86efac;--adBg:#172447;--ad:#a8c1ff;--paBg:#3a2a0e;--pa:#fcd38a;--drBg:#26262b;--dr:#d4d4d8}
+.t svg{flex:none}
+.t .chk{display:flex;align-items:center;gap:10px;min-height:36px;font-size:14px;color:var(--ink)}
+.t .chk input{width:18px;height:18px;accent-color:var(--acc);margin:0}
+.t .chk span.n{margin-left:auto;font-size:12px;color:var(--mute)}
+a{color:var(--acc)}a:hover{color:var(--ink)}
+</style>
+</helmet>
+<div class="t {{mode}}" style="min-height: 1100px; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif">
+  <header style="border-bottom: 1px solid var(--line); background: var(--card)">
+    <div style="max-width: 1360px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px">
+      <div style="display: flex; align-items: center; gap: 12px; margin-right: 16px">
+        <div style="width: 36px; height: 36px; border-radius: 10px; background: var(--acc); color: var(--accInk); display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16"/><path d="M14 12h.01"/></svg></div>
+        <div><div style="font-size: 18px; font-weight: 700">Albania EU Integration</div><div style="font-size: 12px; color: var(--mute)">Çfarë hapet për ty me BE-në</div></div>
+      </div>
+      <nav aria-label="Navigimi kryesor" style="display: flex; gap: 4px">
+        <a href="#" style="text-decoration: none; padding: 10px 14px; border-radius: 10px; background: var(--accSoft); color: var(--acc); font-size: 14px; font-weight: 600">Zbulo</a>
+        <a href="#" style="text-decoration: none; padding: 10px 14px; border-radius: 10px; color: var(--mute); font-size: 14px; font-weight: 500">Afatet</a>
+        <a href="#" style="text-decoration: none; padding: 10px 14px; border-radius: 10px; color: var(--mute); font-size: 14px; font-weight: 500">Ruajtur</a>
+        <a href="#" style="text-decoration: none; padding: 10px 14px; border-radius: 10px; color: var(--mute); font-size: 14px; font-weight: 500">Rreth</a>
+      </nav>
+      <div style="flex: 1 1 280px; display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--mute)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <label for="qAd" style="position: absolute; left: -9999px">Kërko</label>
+        <input id="qAd" placeholder="Kërko në 200 ndryshime: roaming, startup, pagesa, ligji 81/2026…" style="flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--ink); font: 14px Inter, sans-serif">
+      </div>
+      <button style="height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: 600 13px Inter, sans-serif">SQ · EN</button>
+      <button aria-label="Ndrysho temën" style="width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></button>
+    </div>
+  </header>
+
+  <div style="max-width: 1360px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+    <aside aria-label="Filtrat" style="flex: 1 1 220px; max-width: 240px; display: flex; flex-direction: column; gap: 22px">
+      <section>
+        <h2 style="margin: 0 0 6px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--mute)">Për kë</h2>
+        <label class="chk"><input type="checkbox" checked>Qytetarë<span class="n">79</span></label>
+        <label class="chk"><input type="checkbox">Biznese<span class="n">150</span></label>
+        <label class="chk"><input type="checkbox">Investitorë<span class="n">52</span></label>
+        <label class="chk"><input type="checkbox">Punëtorë<span class="n">25</span></label>
+        <label class="chk"><input type="checkbox">Studentë<span class="n">11</span></label>
+        <label class="chk"><input type="checkbox">Fermerë<span class="n">24</span></label>
+        <label class="chk"><input type="checkbox">Udhëtarë<span class="n">20</span></label>
+      </section>
+      <section>
+        <h2 style="margin: 0 0 6px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--mute)">Statusi</h2>
+        <label class="chk"><input type="checkbox" checked>Në fuqi<span class="n">157</span></label>
+        <label class="chk"><input type="checkbox" checked>Miratuar, vjen së shpejti<span class="n">21</span></label>
+        <label class="chk"><input type="checkbox">Në Kuvend<span class="n">7</span></label>
+        <label class="chk"><input type="checkbox">Projektligj<span class="n">15</span></label>
+      </section>
+      <section>
+        <h2 style="margin: 0 0 6px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--mute)">Fusha</h2>
+        <label class="chk"><input type="checkbox">Biznes<span class="n">77</span></label>
+        <label class="chk"><input type="checkbox">Financa<span class="n">30</span></label>
+        <label class="chk"><input type="checkbox">Digjitale<span class="n">32</span></label>
+        <label class="chk"><input type="checkbox">Drejtësi<span class="n">12</span></label>
+        <a href="#" style="font-size: 14px; font-weight: 500; text-decoration: none">+ 20 fusha të tjera</a>
+      </section>
+    </aside>
+
+    <main style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px">
+        <h1 style="margin: 0; font-size: 26px; font-weight: 700; letter-spacing: -0.01em">Tani mund të…</h1>
+        <span style="font-size: 14px; color: var(--mute)">70 ndryshime për qytetarët, në fuqi ose të miratuara</span>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+        <a href="#" style="text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 10px">
+          <div style="display: flex; align-items: center; gap: 10px">
+            <div style="width: 36px; height: 36px; border-radius: 10px; background: var(--accSoft); color: var(--acc); display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg></div>
+            <span style="font-size: 13px; color: var(--mute); flex: 1">Financa · Kap. 4, 9</span>
+            <span style="font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--okBg); color: var(--ok)">Në fuqi</span>
+          </div>
+          <div style="font-size: 17px; font-weight: 600; line-height: 1.35">Dërgo ose merr euro nga BE-ja me rreth 2 € tarifë</div>
+          <div style="font-size: 14px; line-height: 1.55; color: var(--mute)">Me SEPA, 1.000 € kushtojnë rreth 2 € për dërgim dhe 3 € për marrje, jo 10–50 € si më parë. Paratë mbërrijnë deri ditën tjetër të punës.</div>
+        </a>
+        <a href="#" style="text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 10px">
+          <div style="display: flex; align-items: center; gap: 10px">
+            <div style="width: 36px; height: 36px; border-radius: 10px; background: var(--accSoft); color: var(--acc); display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></svg></div>
+            <span style="font-size: 13px; color: var(--mute); flex: 1">Digjitale · Udhëtim</span>
+            <span style="font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--okBg); color: var(--ok)">Në fuqi</span>
+          </div>
+          <div style="font-size: 17px; font-weight: 600; line-height: 1.35">Përdor telefonin në gjithë Ballkanin me çmimet e Shqipërisë</div>
+          <div style="font-size: 14px; line-height: 1.55; color: var(--mute)">Telefonata, SMS dhe internet në Kosovë, Maqedoni të Veriut, Mal të Zi, Serbi dhe Bosnjë. Për BE-në, bisedimet nisën më 6.11.2026.</div>
+        </a>
+        <a href="#" style="text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 10px">
+          <div style="display: flex; align-items: center; gap: 10px">
+            <div style="width: 36px; height: 36px; border-radius: 10px; background: var(--accSoft); color: var(--acc); display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></div>
+            <span style="font-size: 13px; color: var(--mute); flex: 1">Drejtësi · Ligji 122/2024</span>
+            <span style="font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--okBg); color: var(--ok)">Në fuqi</span>
+          </div>
+          <div style="font-size: 17px; font-weight: 600; line-height: 1.35">Një vendim gjyqësor i fituar këtu njihet edhe në BE</div>
+          <div style="font-size: 14px; line-height: 1.55; color: var(--mute)">Konventa e Hagës 2019: vendimet civile dhe tregtare ekzekutohen në vendet e BE-së me procedurë më të thjeshtë.</div>
+        </a>
+        <a href="#" style="text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 10px">
+          <div style="display: flex; align-items: center; gap: 10px">
+            <div style="width: 36px; height: 36px; border-radius: 10px; background: var(--accSoft); color: var(--acc); display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg></div>
+            <span style="font-size: 13px; color: var(--mute); flex: 1">Punë · Ligji 43/2025</span>
+            <span style="font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--okBg); color: var(--ok)">Në fuqi</span>
+          </div>
+          <div style="font-size: 17px; font-weight: 600; line-height: 1.35">Punëso një të huaj me një leje të vetme, brenda rreth 4 javësh</div>
+          <div style="font-size: 14px; line-height: 1.55; color: var(--mute)">Punëdhënësi aplikon vetë për lejen unike. Qytetarët e BE-së jetojnë dhe punojnë këtu pa leje unike.</div>
+        </a>
+      </div>
+
+      <h2 style="margin: 12px 0 0; font-size: 19px; font-weight: 700">Në proces</h2>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+        <a href="#" style="text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 8px">
+          <div style="display: flex; align-items: center; gap: 10px"><span style="font-size: 13px; color: var(--mute); flex: 1">Arsim · Punë</span><span style="font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--paBg); color: var(--pa)">Në Kuvend</span></div>
+          <div style="font-size: 16px; font-weight: 600; line-height: 1.35">Diplomat e mjekëve, infermierëve dhe inxhinierëve nga BE-ja njihen më lehtë</div>
+          <div style="font-size: 13px; color: var(--mute)">Depozituar më 25.11.2026</div>
+        </a>
+        <a href="#" style="text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 8px">
+          <div style="display: flex; align-items: center; gap: 10px"><span style="font-size: 13px; color: var(--mute); flex: 1">Dogana · Transport</span><span style="font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--paBg); color: var(--pa)">Në Kuvend</span></div>
+          <div style="font-size: 16px; font-weight: 600; line-height: 1.35">Një deklaratë tranziti dhe një garanci për kamionët deri në BE</div>
+          <div style="font-size: 13px; color: var(--mute)">Depozituar më 11.12.2026</div>
+        </a>
+      </div>
+    </main>
+
+    <aside aria-label="Afatet dhe progresi" style="flex: 1 1 280px; max-width: 320px; display: flex; flex-direction: column; gap: 16px">
+      <section style="background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px">
+        <h2 style="margin: 0 0 4px; font-size: 15px; font-weight: 700">Ku jemi</h2>
+        <p style="margin: 0 0 12px; font-size: 13px; color: var(--mute)">4 nga 33 kapituj të mbyllur përkohësisht</p>
+        <div style="height: 10px; border-radius: 999px; background: var(--drBg); overflow: hidden"><div style="width: 12%; height: 100%; background: var(--acc)"></div></div>
+        <p style="margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: var(--mute)">Sot, 15 dhjetor: konferenca e 11-të; pritet mbyllja e kapitujve 7 dhe 13.</p>
+      </section>
+      <section style="background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 14px">
+        <h2 style="margin: 0; font-size: 15px; font-weight: 700">Së shpejti</h2>
+        <div style="display: flex; gap: 12px; align-items: center">
+          <div style="width: 48px; flex: none; text-align: center; padding: 6px 0; border-radius: 10px; background: var(--adBg); color: var(--ad)"><div style="font-size: 17px; font-weight: 700; line-height: 1">20</div><div style="font-size: 11px; font-weight: 600">SHK 27</div></div>
+          <div style="font-size: 14px; line-height: 1.4">Shteti paguan faturat brenda 30 ditëve</div>
+        </div>
+        <div style="display: flex; gap: 12px; align-items: center">
+          <div style="width: 48px; flex: none; text-align: center; padding: 6px 0; border-radius: 10px; background: var(--adBg); color: var(--ad)"><div style="font-size: 17px; font-weight: 700; line-height: 1">11</div><div style="font-size: 11px; font-weight: 600">MAJ 27</div></div>
+          <div style="font-size: 14px; line-height: 1.4">Ligji i ri i konsumatorit: riparim, garanci, blerje online</div>
+        </div>
+        <a href="#" style="font-size: 14px; font-weight: 600; text-decoration: none">Të gjitha afatet →</a>
+      </section>
+      <section style="background: var(--accSoft); border-radius: 16px; padding: 18px">
+        <h2 style="margin: 0 0 6px; font-size: 15px; font-weight: 700; color: var(--acc)">E re këtë javë</h2>
+        <p style="margin: 0; font-size: 13px; line-height: 1.5; color: var(--ink)">Agjenti javor gjeti 6 projektligje në Kuvend. Shiko dhe mirato para se të shtohen.</p>
+      </section>
+    </aside>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":1100}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { mode: this.props.dark ? 'dark' : '' };
+  }
+}
+</script>
+</body>
+</html>

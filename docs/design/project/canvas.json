@@ -1,0 +1,25 @@
+{
+  "v": 3,
+  "createdOnFiles": {"v": 1, "at": "2026-12-14T23:31:03Z"},
+  "title": "Albania EU Integration mockups",
+  "launch": {"view": "canvas"},
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {"x": 0, "y": 0, "w": 390, "h": 1180, "title": "A · Dritare · telefon"},
+    "A-Desktop.dc.html": {"x": 470, "y": 0, "w": 1440, "h": 1100, "title": "A · Dritare · desktop", "expand": "fill"},
+    "B-Phone.dc.html": {"x": 0, "y": 1560, "w": 390, "h": 1180, "title": "B · Fletorja · telefon"},
+    "B-Desktop.dc.html": {"x": 470, "y": 1560, "w": 1440, "h": 1160, "title": "B · Fletorja · desktop", "expand": "fill"},
+    "C-Phone.dc.html": {"x": 0, "y": 3120, "w": 390, "h": 1180, "title": "C · Harta e kapitujve · telefon"},
+    "C-Desktop.dc.html": {"x": 470, "y": 3120, "w": 1440, "h": 1100, "title": "C · Harta e kapitujve · desktop", "expand": "fill"}
+  },
+  "order": ["Main.dc.html", "A-Desktop.dc.html", "B-Phone.dc.html", "B-Desktop.dc.html", "C-Phone.dc.html", "C-Desktop.dc.html"],
+  "notes": {
+    "titleA": {"x": 0, "y": -260, "text": "A · Dritare (e rekomanduar)", "kind": "title1", "maxW": 1910},
+    "capA": {"x": 1990, "y": 0, "w": 460, "fill": "blue", "text": "A · Dritare: e qetë, karta të qarta, një ngjyrë blu.\nZinc neutral + blu BE; jeshile/qelibar/gri vetëm për statusin. Inter.\n\nPro: përgjigjet menjëherë 'çfarë mund të bëj tani'; filtri 'Për kë' në krye; afër Spartan, ndërtohet shpejt.\n\nKundër: më pak karakter; rrezik të duket si çdo app tjetër.\n\nE rekomanduar: qëllimi i app-it është 'çfarë hapet për mua', dhe kjo e bën atë pyetjen e parë në çdo ekran."},
+    "titleB": {"x": 0, "y": 1300, "text": "B · Fletorja", "kind": "title1", "maxW": 1910},
+    "capB": {"x": 1990, "y": 1560, "w": 460, "fill": "orange", "text": "B · Fletorja: si gazetë, renditur sipas datës.\nLetër e ngrohtë + bojë e zezë + një e kuqe; tituj serif (Source Serif), tekst Inter.\n\nPro: duket autoritare; numri i ligjit dhe data janë në plan të parë; e mirë për leximin javor të ndryshimeve të reja.\n\nKundër: më pak e skanueshme në telefon; filtrat janë më të fshehur."},
+    "titleC": {"x": 0, "y": 2860, "text": "C · Harta e kapitujve", "kind": "title1", "maxW": 1910},
+    "capC": {"x": 1990, "y": 3120, "w": 460, "fill": "teal", "text": "C · Harta e kapitujve: pamje e progresit, e errët si parazgjedhje.\nBlu nate + një jeshile-kaltër; Space Grotesk për numrat.\n\nPro: tregon menjëherë ku jemi (4 nga 33 kapituj të mbyllur) dhe çfarë sjell çdo kapitull.\n\nKundër: 'çfarë mund të bëj' kërkon një klik më shumë; kapitujt janë gjuhë burokratike për shumicën."}
+  },
+  "designSystems": []
+}

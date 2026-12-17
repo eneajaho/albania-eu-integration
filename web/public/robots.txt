@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://albania-eu-integration.netlify.app/sitemap.xml

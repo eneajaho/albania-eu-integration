@@ -1,0 +1,24 @@
+{
+  "$schema": "./node_modules/@angular/service-worker/config/schema.json",
+  "index": "/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "resources": { "files": ["/index.html", "/manifest.webmanifest", "/theme.js", "/*.css", "/*.js"] }
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "resources": { "files": ["/**/*.(svg|png|ico|webp|woff2)"] }
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "data",
+      "urls": ["/data/*.json"],
+      "cacheConfig": { "strategy": "freshness", "timeout": "8s", "maxAge": "30d", "maxSize": 10 }
+    }
+  ]
+}

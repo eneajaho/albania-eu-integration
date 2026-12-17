@@ -1,0 +1,1825 @@
+[
+  {
+    "id": "sepa-euro-transfers",
+    "cluster": 2,
+    "chapters": [
+      4,
+      9
+    ],
+    "areas": [
+      "finance",
+      "consumer",
+      "business"
+    ],
+    "who": [
+      "citizens",
+      "businesses",
+      "consumers",
+      "workers"
+    ],
+    "title_sq": "Shqipëria në SEPA: transferta në euro më të lira dhe më të shpejta",
+    "title_en": "Albania in SEPA: cheaper, faster euro transfers",
+    "summary_sq": "Shqipëria hyri në zonën gjeografike të SEPA më 21 nëntor 2024 dhe bankat nisën transfertat SEPA më 7 tetor 2025. Transfertat në euro me 41 vendet e SEPA (BE, Mbretëria e Bashkuar, Zvicra etj.) tani kryhen me rregullat e BE-së, me tarifa të kufizuara nga Banka e Shqipërisë.",
+    "summary_en": "Albania entered the SEPA geographical scope on 21 November 2024 and banks started SEPA credit transfers on 7 October 2025. Euro transfers with the 41 SEPA countries (EU, UK, Switzerland and others) now run on EU rules, with fees capped by the Bank of Albania.",
+    "enables_sq": [
+      "Dërgon ose merr 1.000 euro nga/në një vend të BE-së me jo më shumë se rreth 2 euro tarifë për dërgimin dhe 3 euro për marrjen, në vend të 10–50 eurove më parë.",
+      "Paratë mbërrijnë më së voni ditën e nesërme të punës, shpesh po atë ditë, jo pas 3–4 ditësh.",
+      "Familjet që marrin para nga emigrantët në Itali, Greqi, Gjermani etj. mbajnë më shumë nga shuma e dërguar.",
+      "Bizneset paguajnë furnitorët ose arkëtojnë nga klientët në BE më lirë dhe më shpejt, me IBAN-in shqiptar."
+    ],
+    "enables_en": [
+      "Send or receive €1,000 to/from an EU country for at most about €2 (outgoing) or €3 (incoming), instead of €10–50 before.",
+      "Money arrives by the next business day at the latest, often the same day, instead of 3–4 days.",
+      "Families receiving remittances from Italy, Greece, Germany etc. keep more of the money sent.",
+      "Businesses pay EU suppliers or collect from EU clients faster and cheaper with their Albanian IBAN."
+    ],
+    "law": {
+      "name_sq": "Anëtarësimi në zonën gjeografike të skemave SEPA (vendim i Këshillit Europian të Pagesave), mbështetur në ligjin nr. 55/2020 \"Për shërbimet e pagesave\" dhe rregulloret e Bankës së Shqipërisë",
+      "number": null,
+      "adopted": "2024-11-21",
+      "in_force": "2025-10-07",
+      "gazette": null,
+      "eu_act": "Regulation (EU) No 260/2012 (SEPA); EPC SEPA Credit Transfer and Direct Debit rulebooks"
+    },
+    "status": "in_force",
+    "status_note": "SEPA credit transfer live since 2025-10-07. SEPA Instant is not yet available; domestic instant payments run on IPSA (see separate entry).",
+    "sources": [
+      {
+        "title": "Bank of Albania – Albania officially part of SEPA geographical scope (21 Nov 2024)",
+        "url": "https://bankofalbania.org/Press/Press_Releases/Albania_officially_part_of_SEPA_geographical_scope.html",
+        "kind": "official"
+      },
+      {
+        "title": "Bank of Albania – Launching ceremony of the first SEPA transaction (Oct 2025)",
+        "url": "https://www.bankofalbania.org/Press/Press_Releases/The_Launching_Ceremony_of_the_First_SEPA_Transaction_Albania.html",
+        "kind": "official"
+      },
+      {
+        "title": "EU Delegation to Albania – Albania joins SEPA: sending money just got cheaper and faster (20 Oct 2025)",
+        "url": "https://www.eeas.europa.eu/delegations/albania/albania-joins-sepa-sending-money-and-albania-just-got-cheaper-and-faster_en",
+        "kind": "eu"
+      },
+      {
+        "title": "Bank of Albania – First Deputy Governor keynote, Balkan Payment Forum 2026 (14 May 2026)",
+        "url": "https://www.bankofalbania.org/Press/Press_Releases/First_Deputy_Governor_Za_c_aj_delivers_keynote_speech_at_the_Balkan_Payment_Forum_2026.html",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4 Nov 2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "Participant count differs by source: Bank of Albania (May 2026) says 11 banks offer SEPA transfers; the EC 2026 report says 27 payment service providers started processing SEPA credit transfers in October 2025. One BoA speech says Albania 'joined SEPA in November 2025'; the EPC scope decision was 21 Nov 2024. Fee figures are from the EU Delegation article (Oct 2025)."
+  },
+  {
+    "id": "instant-payments-ipsa",
+    "cluster": 2,
+    "chapters": [
+      4,
+      9
+    ],
+    "areas": [
+      "finance",
+      "consumer",
+      "digital"
+    ],
+    "who": [
+      "citizens",
+      "businesses",
+      "consumers"
+    ],
+    "title_sq": "Pagesa të menjëhershme 24/7 në lekë dhe euro (IPSA)",
+    "title_en": "24/7 instant payments in lek and euro (IPSA)",
+    "summary_sq": "Banka e Shqipërisë miratoi kuadrin rregullativ dhe nisi sistemin e pagesave të menjëhershme IPSA, kopje e sistemit TIPS të Eurosistemit. Transfertat brenda vendit në lekë dhe në euro kryhen në pak sekonda, çdo ditë dhe çdo orë.",
+    "summary_en": "The Bank of Albania adopted the rules for and launched IPSA, an instant payment system cloned from the Eurosystem's TIPS. Domestic transfers in lek and euro settle within seconds, any day, any hour.",
+    "enables_sq": [
+      "Dërgon para te një llogari në një bankë tjetër në Shqipëri dhe ato mbërrijnë brenda sekondave, edhe natën, në fundjavë apo në festa.",
+      "Bizneset marrin pagesën menjëherë dhe mund ta dorëzojnë mallin pa pritur ditën tjetër të punës.",
+      "Hap rrugën për pagesa të menjëhershme me telefon dhe për lidhjen e mëvonshme me pagesat e menjëhershme në euro të BE-së."
+    ],
+    "enables_en": [
+      "Send money to an account at another bank in Albania and it arrives within seconds, including nights, weekends and holidays.",
+      "Businesses get paid instantly and can release goods without waiting for the next business day.",
+      "Opens the way for instant mobile payments and a later link-up with EU euro instant payments."
+    ],
+    "law": {
+      "name_sq": "Rregullorja e Bankës së Shqipërisë \"Për funksionimin e sistemit të pagesave të menjëhershme\" (IPSA)",
+      "number": null,
+      "adopted": "2026-11",
+      "in_force": "2026-12",
+      "gazette": null,
+      "eu_act": "Modelled on Eurosystem TIPS; direction of travel: Regulation (EU) 2024/886 (instant payments in euro)"
+    },
+    "status": "in_force",
+    "status_note": "Go-live reported in early December 2026 (about 22,000 transactions on day one). Non-bank payment firms are expected to get direct access once the payment-system law amendments and BoA regulation changes are adopted.",
+    "sources": [
+      {
+        "title": "Bank of Albania – Instant payment system IPSA (system page and regulation)",
+        "url": "https://www.bankofalbania.org/Pagesat/Sistemi_i_pagesave_t_e_menj_e_hershme_IPSA_48175/",
+        "kind": "official"
+      },
+      {
+        "title": "EconoTimes – Albania launches instant payments system with 22,000 transactions (11 Dec 2026)",
+        "url": "https://econotimes.com/Albania-launches-instant-payments-system-with-22-000-transactions-1785702",
+        "kind": "media"
+      },
+      {
+        "title": "Bank of Albania – First Deputy Governor keynote, Balkan Payment Forum 2026 (14 May 2026)",
+        "url": "https://www.bankofalbania.org/Press/Press_Releases/First_Deputy_Governor_Za_c_aj_delivers_keynote_speech_at_the_Balkan_Payment_Forum_2026.html",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Exact regulation number and go-live date not reached in an official source; BoA system page confirms 24/7/365 settlement within seconds. Some sources call it 'TIPS Clone Albania'. Fees for end users not confirmed."
+  },
+  {
+    "id": "payment-services-amendments-2026",
+    "cluster": 2,
+    "chapters": [
+      4,
+      9
+    ],
+    "areas": [
+      "finance",
+      "consumer",
+      "digital"
+    ],
+    "who": [
+      "consumers",
+      "citizens",
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Ligji i ri i pagesave: para elektronike më e sigurt, ankesa falas te Banka e Shqipërisë",
+    "title_en": "New payments rules: safer e-money, free complaints route at the Bank of Albania",
+    "summary_sq": "Më 22 tetor 2026 Kuvendi miratoi ndryshimet në ligjin \"Për shërbimet e pagesave\", që e përafrojnë atë me PSD2, Direktivën e Parasë Elektronike, rregullat e BE-së për tarifat e kartave dhe DORA. Ndryshimet zbatohen nga 1 janari 2027; disa pjesë hyjnë në fuqi vetëm me anëtarësimin në BE. Paketa përfshin edhe ndryshime në ligjet për bankat dhe për sistemin e pagesave.",
+    "summary_en": "On 22 October 2026 Parliament adopted amendments to the payment services law, aligning it with PSD2, the E-Money Directive, EU card interchange-fee rules and DORA. They apply from 1 January 2027; some parts only on EU accession. The package also amends the banks law and the payment-system law.",
+    "enables_sq": [
+      "Paratë që mban në një portofol digjital (para elektronike) duhet të mbahen të ndara nga paratë e kompanisë; nëse ajo falimenton, i merr i pari ti.",
+      "Ankohesh falas te një njësi e Bankës së Shqipërisë për zgjidhjen alternative të mosmarrëveshjeve (p.sh. transfertë e vonuar, tarifë e fshehur), pa gjykatë.",
+      "Kompanitë fintech mund të licencohen si institucione të parasë elektronike sipas rregullave të BE-së (kapital minimal 350.000 euro).",
+      "Tarifat duhet të shpallen më qartë; projektligji ndalon që tregtarët të vendosin tarifë shtesë për pagesat me kartë.",
+      "Me ndryshimet në ligjin për sistemin e pagesave, institucionet e pagesave dhe të parasë elektronike mund të lidhen drejtpërdrejt me sistemet e Bankës së Shqipërisë (AIPS, AECH, IPSA)."
+    ],
+    "enables_en": [
+      "Money held in a digital wallet (e-money) must be kept separate from the company's own funds; if it goes bust, you are paid back first.",
+      "Complain free of charge to a Bank of Albania alternative dispute resolution unit (e.g. delayed transfer, hidden fee) without going to court.",
+      "Fintechs can be licensed as e-money institutions under EU-style rules (minimum capital €350,000).",
+      "Fees must be disclosed more clearly; the draft bans merchants from surcharging card payments.",
+      "With the payment-system law change, payment and e-money institutions can connect directly to Bank of Albania systems (AIPS, AECH, IPSA)."
+    ],
+    "law": {
+      "name_sq": "Ligji \"Për disa shtesa dhe ndryshime në ligjin nr. 55/2020 'Për shërbimet e pagesave'\" (bashkë me ndryshimet në ligjin nr. 133/2013 \"Për sistemin e pagesave\" dhe ligjin nr. 9662/2006 \"Për bankat\")",
+      "number": null,
+      "adopted": "2026-10-22",
+      "in_force": "2027-01-01",
+      "gazette": null,
+      "eu_act": "Directive (EU) 2015/2366 (PSD2); Directive 2009/110/EC (e-money); Regulation (EU) 2015/751 (interchange fees); Regulation (EU) 2022/2554 (DORA)"
+    },
+    "status": "adopted",
+    "status_note": "Applies from 2027-01-01 (RTSH). Passporting and some EU-only provisions apply on accession. The banks-law and payment-system-law amendments were government-approved on 2026-07-15; the EC 2026 report says 'laws on payment services' were adopted, but their exact vote dates were not confirmed. BoA regulation changes for non-bank direct access were still in draft in Oct 2026.",
+    "sources": [
+      {
+        "title": "Javanews – Parliament passes payment-security and anti-money-laundering laws (22 Oct 2026)",
+        "url": "https://javanews.al/integrimi-kuvendi-kalon-ligjet-per-sigurine-e-pagesave-dhe-luften-kunder-pastrimit-te-parave-malaj-reformat-ekonomike-nuk-ndalen/",
+        "kind": "media"
+      },
+      {
+        "title": "RTSH – Parliament passes laws on payment security and anti-money laundering",
+        "url": "https://rtsh.al/integrimin-ne-be-kuvendi-kalon-ligjet-per-sigurine-e-pagesave-dhe-luften-kunder-pastrimit-te-parave-malaj-reformat-ekonomike-nuk-ndalen/",
+        "kind": "media"
+      },
+      {
+        "title": "RTSH – What citizens should know about the new payments law",
+        "url": "https://rtsh.al/nga-siguria-e-fondeve-te-mbrojtja-nga-hakerat-ja-cfare-duhet-te-dine-qytetaret-per-ligjin-e-ri-te-pagesave/",
+        "kind": "media"
+      },
+      {
+        "title": "Monitor.al – Government approves changes to three financial-sector laws (15 Jul 2026)",
+        "url": "https://monitor.al/qeveria-miraton-ndryshime-ne-tre-ligje-te-rendesishme-per-sektorin-financiar/",
+        "kind": "media"
+      },
+      {
+        "title": "Monitor.al – Payment institutions headed for direct participation in Bank of Albania systems (2 Oct 2026)",
+        "url": "https://monitor.al/gati-ndryshimet-ne-rregullore-institucionet-e-pagesave-drejt-pjesemarrjes-direkte-ne-sistemet-e-bsh-se/",
+        "kind": "media"
+      },
+      {
+        "title": "Bank of Albania – Draft law amending Law 55/2020 on payment services (PDF)",
+        "url": "https://www.bankofalbania.org/rc/doc/Projektligj_per_disa_ndryshime_ne_ligjin_Per_sherbimet_e_pagesave_33222.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Law number and Official Gazette reference not reached. The surcharging ban and EU-act list are taken from the Bank of Albania draft text; the final adopted text may differ. ADR unit, €350,000 capital and safeguarding are from RTSH's explainer of the adopted law."
+  },
+  {
+    "id": "open-banking-payment-services-2020",
+    "cluster": 2,
+    "chapters": [
+      9,
+      4
+    ],
+    "areas": [
+      "finance",
+      "digital",
+      "consumer"
+    ],
+    "who": [
+      "consumers",
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Open banking: aplikacione që paguajnë dhe shohin llogaritë e tua bankare",
+    "title_en": "Open banking: apps that pay from and read your bank accounts",
+    "summary_sq": "Ligji 55/2020 \"Për shërbimet e pagesave\" transpozoi PSD2. Bankat duhet t'u japin akses ofruesve të licencuar, me pëlqimin e klientit, për të nisur pagesa dhe për të parë të dhënat e llogarive. Pagesat e para përmes ofruesve të nisjes së pagesave u kryen në tremujorin e parë 2025.",
+    "summary_en": "Law 55/2020 on payment services transposed PSD2. Banks must give licensed providers access, with the customer's consent, to start payments and read account data. The first payments through payment-initiation providers took place in Q1 2025.",
+    "enables_sq": [
+      "Sheh në një aplikacion të vetëm llogaritë që ke në disa banka (shërbim i informacionit të llogarisë).",
+      "Paguan në internet direkt nga llogaria bankare përmes një aplikacioni të licencuar, pa kartë (shërbim i nisjes së pagesës).",
+      "Kompanitë fintech mund të licencohen nga Banka e Shqipërisë si institucione pagesash ose të parasë elektronike; deri në 2026 ishin licencuar 10 institucione të parasë elektronike.",
+      "Bankat mund të shërbejnë përmes agjentëve, jo vetëm degëve."
+    ],
+    "enables_en": [
+      "See accounts held at several banks in one app (account information service).",
+      "Pay online straight from your bank account through a licensed app, without a card (payment initiation service).",
+      "Fintechs can be licensed by the Bank of Albania as payment or e-money institutions; 10 e-money institutions were licensed by 2026.",
+      "Banks can serve customers through agents, not only branches."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 55/2020 \"Për shërbimet e pagesave\"",
+      "number": "55/2020",
+      "adopted": "2020-04-30",
+      "in_force": null,
+      "gazette": "Fletorja Zyrtare nr. 123/2020",
+      "eu_act": "Directive (EU) 2015/2366 (PSD2)"
+    },
+    "status": "in_force",
+    "status_note": "Amended in October 2026 (see payment-services-amendments-2026). Open banking became operational in practice in Q1 2025.",
+    "sources": [
+      {
+        "title": "Law no. 55/2020 'Për shërbimet e pagesave' – text (copy)",
+        "url": "http://gosnishti.com/wp-content/uploads/2020/09/Ligj-Nr.-55-2020-date-30.04.2020-Per-Sherbimin-e-Pagesave.pdf",
+        "kind": "other"
+      },
+      {
+        "title": "Sfida Biznesi – Parliament adopts the law expected to change the payments market (30 Apr 2020)",
+        "url": "https://sfidabiznesi.net/miratohet-ligji-qe-pritet-te-ndryshoje-tregun-e-pagesave-ne-shqiperi/",
+        "kind": "media"
+      },
+      {
+        "title": "Bank of Albania – First Deputy Governor keynote, Balkan Payment Forum 2026 (14 May 2026)",
+        "url": "https://www.bankofalbania.org/Press/Press_Releases/First_Deputy_Governor_Za_c_aj_delivers_keynote_speech_at_the_Balkan_Payment_Forum_2026.html",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4 Nov 2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "The President returned the law in 2020; Parliament overrode the decree. Exact entry-into-force date not confirmed; gazette number from a published copy of the official text."
+  },
+  {
+    "id": "aml-law-2026",
+    "cluster": 2,
+    "chapters": [
+      4
+    ],
+    "areas": [
+      "finance",
+      "anti-corruption",
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "investors",
+      "citizens"
+    ],
+    "title_sq": "Ligj i ri kundër pastrimit të parave: kufi 10.000 euro për pagesat në cash",
+    "title_en": "New anti-money-laundering law: €10,000 cap on cash payments",
+    "summary_sq": "Më 22 tetor 2026 Kuvendi miratoi ligjin e ri \"Për parandalimin e pastrimit të parave dhe financimit të terrorizmit\", i përafruar me paketën e re të BE-së kundër pastrimit të parave. Ligji hyn në fuqi më 1 janar 2028.",
+    "summary_en": "On 22 October 2026 Parliament adopted a new law on preventing money laundering and terrorist financing, aligned with the EU's new AML package. It enters into force on 1 January 2028.",
+    "enables_sq": [
+      "Nga 2028, pagesat në cash mbi 10.000 euro në transaksione tregtare (p.sh. blerje makine ose prone) nuk lejohen; ato bëhen me bankë.",
+      "Ofruesit e shërbimeve të kripto-aseteve bëhen subjekte raportuese me detyrime të qarta, gjë që i bën më të pranueshëm për bankat.",
+      "Pronarët realë të kompanive bëhen më transparentë, duke e bërë më të lehtë kontrollin e partnerëve të biznesit.",
+      "Shqipëria synon të jetë vendi i parë në Ballkanin Perëndimor i harmonizuar me paketën AML të BE-së, gjë që ndihmon marrëdhëniet me bankat korrespondente."
+    ],
+    "enables_en": [
+      "From 2028, cash payments above €10,000 in commercial deals (e.g. buying a car or property) are not allowed; they go through a bank.",
+      "Crypto-asset service providers become obliged entities with clear duties, making them easier for banks to work with.",
+      "Beneficial ownership of companies becomes more transparent, making it easier to vet business partners.",
+      "Albania aims to be the first Western Balkan country aligned with the EU AML package, helping correspondent-banking relations."
+    ],
+    "law": {
+      "name_sq": "Ligji \"Për parandalimin e pastrimit të parave dhe financimit të terrorizmit\" (2026)",
+      "number": null,
+      "adopted": "2026-10-22",
+      "in_force": "2028-01-01",
+      "gazette": null,
+      "eu_act": "EU AML package (four acts per the FIU, likely Regulation (EU) 2024/1624, Directive (EU) 2024/1640, Regulation (EU) 2023/1113 and Directive (EU) 2015/849 as amended – exact list not confirmed)"
+    },
+    "status": "adopted",
+    "status_note": "Enters into force 2028-01-01; replaces Law 9917/2008.",
+    "sources": [
+      {
+        "title": "Financial Intelligence Agency – Parliament adopts the new law on the prevention of money laundering and terrorist financing (22 Oct 2026)",
+        "url": "https://fiu.gov.al/en/albanian-parliament-adopts-the-new-law-on-the-prevention-of-money-laundering-and-terrorist-financing/",
+        "kind": "official"
+      },
+      {
+        "title": "Javanews – Parliament passes payment-security and anti-money-laundering laws (22 Oct 2026)",
+        "url": "https://javanews.al/integrimi-kuvendi-kalon-ligjet-per-sigurine-e-pagesave-dhe-luften-kunder-pastrimit-te-parave-malaj-reformat-ekonomike-nuk-ndalen/",
+        "kind": "media"
+      },
+      {
+        "title": "RTSH – Parliament passes laws on payment security and anti-money laundering",
+        "url": "https://rtsh.al/integrimin-ne-be-kuvendi-kalon-ligjet-per-sigurine-e-pagesave-dhe-luften-kunder-pastrimit-te-parave-malaj-reformat-ekonomike-nuk-ndalen/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Adoption date and entry-into-force date confirmed by the Financial Intelligence Agency; law number and gazette not reached. The €10,000 cash cap comes from the Finance Minister as quoted by the media."
+  },
+  {
+    "id": "payment-system-financial-collateral-draft",
+    "cluster": 2,
+    "chapters": [
+      9,
+      4
+    ],
+    "areas": [
+      "finance"
+    ],
+    "who": [
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Projektligj për sistemin e pagesave dhe kolateralin financiar",
+    "title_en": "Draft law on the payment system and financial collateral",
+    "summary_sq": "Banka e Shqipërisë ka hedhur në konsultim një ligj të ri që transpozon plotësisht Direktivën për finalitetin e shlyerjes dhe Direktivën për kolateralin financiar, si pikë referimi (benchmark) e Kapitullit 9.",
+    "summary_en": "The Bank of Albania has put out for consultation a new law fully transposing the Settlement Finality and Financial Collateral Directives, a Chapter 9 benchmark.",
+    "enables_sq": [
+      "Pagesat e shlyera në sistemet e njohura nuk mund të kthehen mbrapsht edhe nëse një bankë falimenton.",
+      "Bankat dhe institucionet financiare mund të përdorin kreditë që u kanë dhënë klientëve (pretendime kreditore) si kolateral, duke liruar likuiditet për më shumë huadhënie.",
+      "Hap rrugën për opinionin ligjor të ISDA-s për Shqipërinë, që u lejon investitorëve të huaj të tregtojnë derivate dhe marrëveshje riblerjeje me palë shqiptare me më pak rrezik."
+    ],
+    "enables_en": [
+      "Payments settled in designated systems cannot be unwound even if a bank fails.",
+      "Banks and financial institutions can pledge loans they have made (credit claims) as collateral, freeing liquidity for more lending.",
+      "Paves the way for an ISDA legal opinion on Albania, letting foreign investors trade derivatives and repos with Albanian counterparties at lower risk."
+    ],
+    "law": {
+      "name_sq": "Projektligji \"Për sistemin e pagesave dhe kolateralin financiar\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 98/26/EC (settlement finality) and Directive 2002/47/EC (financial collateral), as amended; reflects Regulation (EU) 2024/886"
+    },
+    "status": "draft",
+    "status_note": "Published on the Bank of Albania's 'acts in consultation' page (late 2026); would replace the 2013 payment-system law.",
+    "sources": [
+      {
+        "title": "Bank of Albania – Draft law 'Për sistemin e pagesave dhe kolateralin financiar' (acts in consultation)",
+        "url": "https://www.bankofalbania.org/Pagesat/Aktet_Ligjore/Akte_nenligjore/Akte_ne_proces_konsultimi_pagesat/",
+        "kind": "official"
+      },
+      {
+        "title": "Bank of Albania – Explanatory memo of the draft law on the payment system and financial collateral (PDF)",
+        "url": "https://www.bankofalbania.org/rc/doc/Relacion_34400.pdf",
+        "kind": "official"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Consultation dates not shown on the page. Not yet approved by the Council of Ministers as far as could be verified."
+  },
+  {
+    "id": "first-digital-bank",
+    "cluster": 2,
+    "chapters": [
+      9
+    ],
+    "areas": [
+      "finance",
+      "digital",
+      "consumer"
+    ],
+    "who": [
+      "consumers",
+      "citizens",
+      "businesses"
+    ],
+    "title_sq": "Banka e parë plotësisht digjitale në Shqipëri",
+    "title_en": "Albania's first fully digital bank",
+    "summary_sq": "Më 25 mars 2026 Banka e Shqipërisë i dha licencë të plotë JET Bank, e cila synon të jetë banka e parë që punon plotësisht në mënyrë digjitale. Numri i bankave tregtare u rrit në 12.",
+    "summary_en": "On 25 March 2026 the Bank of Albania granted a full licence to JET Bank, which aims to be the first bank operating fully digitally. The number of commercial banks rose to 12.",
+    "enables_sq": [
+      "Klientët kanë një bankë të licencuar e të mbikëqyrur pa degë, që shërben përmes aplikacionit.",
+      "Më shumë konkurrencë në tregun bankar, me presion për tarifa më të ulëta dhe shërbime online më të mira."
+    ],
+    "enables_en": [
+      "Customers get a licensed, supervised bank without branches, serving them through an app.",
+      "More competition in banking, pushing for lower fees and better online services."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 9662, datë 18.12.2006 \"Për bankat në Republikën e Shqipërisë\", i ndryshuar; Rregullorja nr. 14/2009 e Këshillit Mbikëqyrës",
+      "number": "9662/2006",
+      "adopted": "2006-12-18",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 2013/36/EU (CRD) and Regulation (EU) No 575/2013 (CRR) – partial alignment"
+    },
+    "status": "in_force",
+    "status_note": "Licence granted 2026-03-25 (preliminary approval Dec 2025, Decision 66/2025).",
+    "sources": [
+      {
+        "title": "Bank of Albania – Decisions of the Supervisory Council, 25 March 2026 (JET Bank licence)",
+        "url": "https://www.bankofalbania.org/Press/Supervisory_Council_decisions/Other_decisions/Decisions_taken_by_the_Supervisory_Council_of_the_BoA_25_March_2026.html",
+        "kind": "official"
+      },
+      {
+        "title": "Euronews Albania – Albania to have its first digital bank (3 Dec 2025)",
+        "url": "https://euronews.al/en/albania-to-have-its-first-digital-bank-decision-approved-by-the-council-of-ministers/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "The licence is an application of the existing banks law, not a new law. The EC 2026 report also says Albania 'adopted the Law on banks to align with the EU acquis' (2026 amendments); details not verified."
+  },
+  {
+    "id": "financial-conglomerates-draft",
+    "cluster": 2,
+    "chapters": [
+      9
+    ],
+    "areas": [
+      "finance"
+    ],
+    "who": [
+      "consumers",
+      "investors"
+    ],
+    "title_sq": "Mbikëqyrje e përbashkët për grupet që kanë bankë dhe kompani sigurimesh",
+    "title_en": "Joint supervision of groups owning banks and insurers",
+    "summary_sq": "Ligji \"Për mbikëqyrjen plotësuese të institucioneve të kreditit, shoqërive të sigurimit dhe firmave të investimit në një konglomerat financiar\" është hartuar dhe sipas Komisionit Europian është në fazën përfundimtare të miratimit.",
+    "summary_en": "A law on supplementary supervision of credit institutions, insurers and investment firms in a financial conglomerate has been drafted and, per the European Commission, is at the final stage of adoption.",
+    "enables_sq": [
+      "Banka e Shqipërisë dhe AMF mbikëqyrin së bashku grupet që përfshijnë bankë, sigurime dhe investime, që rreziku në një pjesë të mos godasë depozituesit ose të siguruarit.",
+      "Grupet financiare shqiptare ndjekin të njëjtat rregulla si në BE, gjë që i bën më të besueshme për partnerët europianë."
+    ],
+    "enables_en": [
+      "The Bank of Albania and the AMF supervise groups combining banking, insurance and investments together, so trouble in one part does not hit depositors or policyholders.",
+      "Albanian financial groups follow the same rules as in the EU, making them more credible to European partners."
+    ],
+    "law": {
+      "name_sq": "Projektligji \"Për mbikëqyrjen plotësuese të institucioneve të kreditit, shoqërive të sigurimit dhe firmave të investimit në një konglomerat financiar\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 2002/87/EC (financial conglomerates)"
+    },
+    "status": "draft",
+    "status_note": "EC 2026: technical work completed, 'final stage of adoption'. Listed among 41 EU-integration draft laws in Sept 2026.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4 Nov 2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Top Channel – list of 41 draft laws needed for EU integration (9 Sep 2026)",
+        "url": "https://top-channel.tv/2026/09/09/ps-dhurate-opozites-listen-me-41-projektligje-qe-duhen-miratuar-per-integrimin-europian-top-channel-publikon-permbajtjen/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Whether the Council of Ministers has formally approved it was not confirmed."
+  },
+  {
+    "id": "crypto-assets-mica-draft",
+    "cluster": 2,
+    "chapters": [
+      9
+    ],
+    "areas": [
+      "finance",
+      "digital",
+      "consumer"
+    ],
+    "who": [
+      "investors",
+      "businesses",
+      "consumers"
+    ],
+    "title_sq": "Ligji për tregjet e kripto-aseteve (si MiCA e BE-së)",
+    "title_en": "Crypto-asset markets law (EU MiCA-style)",
+    "summary_sq": "Projektligji \"Për tregjet e kripto-aseteve\" u paraqit në Kuvend në nëntor 2026. Ai zëvendëson ligjin e vitit 2020 për tregjet me teknologji DLT dhe përafrohet me Rregulloren MiCA të BE-së.",
+    "summary_en": "The draft law on crypto-asset markets was presented to Parliament in November 2026. It replaces the 2020 DLT markets law and aligns with the EU's MiCA Regulation.",
+    "enables_sq": [
+      "Bursat, portofolat e kujdestarisë dhe këshilltarët e kripto-aseteve licencohen nga AMF me kapital minimal 50.000–150.000 euro sipas shërbimit.",
+      "Investitorët marrin dokument informues, rregulla për reklamat, regjistra publikë të operatorëve të licencuar dhe procedurë ankimi.",
+      "Asetet e klientëve mbahen të ndara nga ato të kompanisë.",
+      "Stablecoin-et duhet të kenë rezerva dhe të drejtë shlyerjeje; lëshuesit e tyre mbikëqyren nga Banka e Shqipërisë.",
+      "Pas anëtarësimit, një firmë e licencuar në Shqipëri mund të punojë në gjithë tregun e BE-së."
+    ],
+    "enables_en": [
+      "Crypto exchanges, custodial wallets and advisers are licensed by the AMF with minimum capital of €50,000–150,000 depending on the service.",
+      "Investors get an information document, rules on advertising, public registers of licensed operators and a complaints procedure.",
+      "Client assets are kept separate from the firm's own.",
+      "Stablecoins must hold reserves and give redemption rights; their issuers are supervised by the Bank of Albania.",
+      "After accession, a firm licensed in Albania could operate across the EU single market."
+    ],
+    "law": {
+      "name_sq": "Projektligji \"Për tregjet e kripto-aseteve\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2023/1114 (MiCA)"
+    },
+    "status": "in_parliament",
+    "status_note": "Presented to Parliament by the Minister of Economy and Innovation (27 Nov 2026). Includes a regulatory sandbox.",
+    "sources": [
+      {
+        "title": "Ministry of Economy and Innovation – Draft law on crypto-asset markets presented to Parliament (27 Nov 2026)",
+        "url": "https://ekonomia.gov.al/newsroom/projektligji-per-tregjet-e-kriptoaseteve-ibrahimaj-mbrojtje-per-qytetaret-dhe-mundesi-te-reja-per-ekonomine-dhe-inovacionin/",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4 Nov 2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Top Channel – list of 41 draft laws needed for EU integration (9 Sep 2026)",
+        "url": "https://top-channel.tv/2026/09/09/ps-dhurate-opozites-listen-me-41-projektligje-qe-duhen-miratuar-per-integrimin-europian-top-channel-publikon-permbajtjen/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Government approval date and bill number not confirmed. The ministry page says it replaces 'the 2020 law' (presumably Law 66/2020)."
+  },
+  {
+    "id": "capital-markets-law-2020",
+    "cluster": 2,
+    "chapters": [
+      9
+    ],
+    "areas": [
+      "finance",
+      "business"
+    ],
+    "who": [
+      "investors",
+      "businesses"
+    ],
+    "title_sq": "Ligji për tregjet e kapitalit: bursë, firma investimi dhe prospekt sipas BE-së",
+    "title_en": "Capital markets law: exchanges, investment firms and prospectuses on EU lines",
+    "summary_sq": "Ligji nr. 62/2020 \"Për tregjet e kapitalit\" zëvendësoi ligjin e vjetër për titujt dhe e përafroi tregun me rregullat e BE-së për firmat e investimit, vendet e tregtimit dhe abuzimin në treg. Komisioni Europian thotë se nevojitet përafrim i mëtejshëm me MiFID, MAR dhe infrastrukturën e tregjeve.",
+    "summary_en": "Law 62/2020 on capital markets replaced the old securities law and moved the market towards EU rules on investment firms, trading venues and market abuse. The European Commission says further alignment with MiFID, MAR and market-infrastructure rules is still needed.",
+    "enables_sq": [
+      "Kompanitë mund të mbledhin kapital duke nxjerrë aksione ose obligacione për publikun me prospekt të miratuar nga AMF.",
+      "Investitorët blejnë tituj përmes firmave të licencuara dhe bursës, me mbrojtje kundër abuzimit me informacionin e brendshëm.",
+      "Firmat e investimit licencohen nga AMF sipas kategorive të shërbimeve si në BE."
+    ],
+    "enables_en": [
+      "Companies can raise capital by offering shares or bonds to the public with an AMF-approved prospectus.",
+      "Investors buy securities through licensed firms and the exchange, with protection against insider dealing.",
+      "Investment firms are licensed by the AMF by service type, as in the EU."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 62/2020, datë 14.05.2020 \"Për tregjet e kapitalit\"",
+      "number": "62/2020",
+      "adopted": "2020-05-14",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 2014/65/EU (MiFID II), Regulation (EU) No 596/2014 (MAR) – partial alignment"
+    },
+    "status": "in_force",
+    "status_note": "EC 2026: Albania is preparing further draft legislation on markets in financial instruments, market abuse, UCITS and AIFs.",
+    "sources": [
+      {
+        "title": "AMF (Financial Supervisory Authority) – capital markets and DLT legislation",
+        "url": "https://amf.gov.al/ligje.asp?id=3",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "Degree of alignment per EU act not verified in this pass; EC rates the area as still partly aligned."
+  },
+  {
+    "id": "investment-funds-law-2020",
+    "cluster": 2,
+    "chapters": [
+      9
+    ],
+    "areas": [
+      "finance"
+    ],
+    "who": [
+      "investors",
+      "citizens"
+    ],
+    "title_sq": "Fondet e investimit: fonde publike dhe fonde alternative",
+    "title_en": "Investment funds: public funds and alternative funds",
+    "summary_sq": "Ligji nr. 56/2020 \"Për sipërmarrjet e investimeve kolektive\" rregullon fondet e investimit sipas modelit të BE-së, duke përfshirë fondet me ofertë publike dhe fondet alternative të investimeve.",
+    "summary_en": "Law 56/2020 on collective investment undertakings regulates investment funds on the EU model, covering public-offer funds and alternative investment funds.",
+    "enables_sq": [
+      "Kursimtarët mund të investojnë në fonde të mbikëqyrura nga AMF, me rregulla për diversifikimin dhe kujdestarinë e aseteve.",
+      "Menaxherët mund të krijojnë fonde alternative (p.sh. për pasuri të paluajtshme ose kapital privat) për investitorë profesionistë."
+    ],
+    "enables_en": [
+      "Savers can invest in AMF-supervised funds with rules on diversification and asset custody.",
+      "Managers can set up alternative funds (e.g. real estate or private capital) for professional investors."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 56/2020, datë 30.04.2020 \"Për sipërmarrjet e investimeve kolektive\"",
+      "number": "56/2020",
+      "adopted": "2020-04-30",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 2009/65/EC (UCITS) and Directive 2011/61/EU (AIFMD) – partial alignment"
+    },
+    "status": "in_force",
+    "status_note": "Further UCITS/AIFMD alignment and an investor compensation scheme regulation are in preparation (EC 2025, 2026).",
+    "sources": [
+      {
+        "title": "AMF – collective investment undertakings legislation",
+        "url": "https://amf.gov.al/ligje.asp?id=5",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4 Nov 2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "The EC notes Albania still lacks a framework for private equity and venture capital; crowdfunding legislation was expected in 2026 but was not found in consultation."
+  },
+  {
+    "id": "private-pension-funds-law-2023",
+    "cluster": 2,
+    "chapters": [
+      9
+    ],
+    "areas": [
+      "finance",
+      "labour-social"
+    ],
+    "who": [
+      "workers",
+      "citizens",
+      "businesses"
+    ],
+    "title_sq": "Fondet e pensionit privat: kursim shtesë për pension",
+    "title_en": "Private pension funds: extra saving for retirement",
+    "summary_sq": "Ligji nr. 76/2023 \"Për fondet e pensionit privat\" zëvendësoi ligjin e vitit 2009 për fondet vullnetare të pensionit dhe e afroi sektorin me rregullat e BE-së.",
+    "summary_en": "Law 76/2023 on private pension funds replaced the 2009 voluntary pension law and moved the sector closer to EU rules.",
+    "enables_sq": [
+      "Punonjësit mund të kursejnë për pension në fonde private të mbikëqyrura nga AMF, përveç pensionit shtetëror.",
+      "Punëdhënësit mund të ofrojnë skema pensioni për punonjësit e tyre."
+    ],
+    "enables_en": [
+      "Workers can save for retirement in AMF-supervised private funds on top of the state pension.",
+      "Employers can offer pension schemes to their staff."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 76/2023 \"Për fondet e pensionit privat\"",
+      "number": "76/2023",
+      "adopted": "2023",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive (EU) 2016/2341 (IORP II) – partial alignment"
+    },
+    "status": "in_force",
+    "status_note": "EC 2026: further alignment on occupational pensions in preparation.",
+    "sources": [
+      {
+        "title": "AMF – private pension funds legislation",
+        "url": "https://amf.gov.al/ligje.asp?id=4",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4 Nov 2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Exact adoption date not shown on the AMF page; EU act and degree of alignment not verified. Employer scheme option assumed from the occupational-pension scope and should be checked against the text."
+  },
+  {
+    "id": "insurance-solvency-ii-draft",
+    "cluster": 2,
+    "chapters": [
+      9
+    ],
+    "areas": [
+      "finance",
+      "consumer"
+    ],
+    "who": [
+      "consumers",
+      "businesses"
+    ],
+    "title_sq": "Sigurimet sipas Solvency II: kompani më të qëndrueshme, informim më i mirë për klientin",
+    "title_en": "Insurance on Solvency II lines: sounder insurers, better customer information",
+    "summary_sq": "Qeveria miratoi në dhjetor 2024 ndryshime në ligjin për veprimtarinë e sigurimit dhe risigurimit, drejt Solvency II dhe Direktivës për Shpërndarjen e Sigurimeve. Në 2026 po përgatitet një ligj i ri, me miratim të parashikuar në 2027.",
+    "summary_en": "In December 2024 the government approved amendments to the insurance and reinsurance law towards Solvency II and the Insurance Distribution Directive. In 2026 a new law is being prepared, with adoption foreseen in 2027.",
+    "enables_sq": [
+      "Kompanitë e sigurimit duhet të mbajnë kapital sipas rrezikut real, që i mbron më mirë të siguruarit.",
+      "Kur blen një policë, merr informacion standard dhe këshillë më të qartë nga agjentët dhe brokerët."
+    ],
+    "enables_en": [
+      "Insurers must hold capital matched to their real risks, protecting policyholders better.",
+      "When buying a policy you get standard information and clearer advice from agents and brokers."
+    ],
+    "law": {
+      "name_sq": "Ndryshime në ligjin nr. 52/2014 \"Për veprimtarinë e sigurimit dhe risigurimit\" / ligj i ri për sigurimet (në hartim)",
+      "number": null,
+      "adopted": "2024-12",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 2009/138/EC (Solvency II); Directive (EU) 2016/97 (IDD)"
+    },
+    "status": "draft",
+    "status_note": "Amendments approved by government Dec 2024 and sent to Parliament (EC 2025); EC 2026 refers instead to a new insurance law foreseen for 2027. IFRS 17 postponed to 2028-01-01.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4 Nov 2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      },
+      {
+        "title": "AMF – insurance legislation",
+        "url": "https://amf.gov.al/ligje.asp?id=2",
+        "kind": "official"
+      }
+    ],
+    "confidence": "low",
+    "notes": "Whether the 2024 amendments were adopted or withdrawn in favour of a new law is unclear."
+  },
+  {
+    "id": "trademarks-law-2025",
+    "cluster": 2,
+    "chapters": [
+      7
+    ],
+    "areas": [
+      "business",
+      "consumer"
+    ],
+    "who": [
+      "businesses",
+      "investors",
+      "consumers"
+    ],
+    "title_sq": "Ligji i ri për markat tregtare: marka me tinguj, kundërshtim te DPPI, luftë ndaj falsifikimeve",
+    "title_en": "New trademarks law: sound marks, opposition at the IP office, action on fakes",
+    "summary_sq": "Ligji nr. 52/2025 \"Për markat tregtare\" hyri në fuqi më 16 gusht 2025 dhe përafrohet plotësisht me Rregulloren e BE-së për markën tregtare, Direktivën për markat dhe Direktivën për zbatimin e të drejtave të pronësisë intelektuale. U ndryshua me ligjin nr. 104/2026.",
+    "summary_en": "Law 52/2025 on trademarks entered into force on 16 August 2025, fully aligned with the EU Trade Mark Regulation, the Trade Marks Directive and the IP Enforcement Directive. It was amended by Law 104/2026.",
+    "enables_sq": [
+      "Regjistron si markë jo vetëm emra e logo, por edhe ngjyra, forma paketimi dhe tinguj, pa qenë nevoja për vizatim, mjafton që të paraqiten qartë në regjistër.",
+      "Kundërshton një markë të re që ngjason me tënden pranë Dhomës së Kundërshtimeve në DPPI, pa shkuar në gjykatë.",
+      "Dogana mund të ndalojë dhe sekuestrojë mallra që shkelin markën tënde në import ose eksport.",
+      "Marka regjistrohet dhe mbrohet me të njëjtat rregulla si në BE, gjë që i lehtëson bizneset e huaja dhe vendase."
+    ],
+    "enables_en": [
+      "Register not only names and logos but also colours, packaging shapes and sounds, without a drawing, as long as they are clearly represented in the register.",
+      "Oppose a new mark that resembles yours at the IP office's Opposition Chamber, without going to court.",
+      "Customs can detain and seize goods infringing your mark at import or export.",
+      "Marks are registered and protected under the same rules as in the EU, easing life for foreign and local brands."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 52/2025 \"Për markat tregtare\" (ndryshuar me ligjin nr. 104/2026, datë 9.10.2026)",
+      "number": "52/2025",
+      "adopted": "2025-07-03",
+      "in_force": "2025-08-16",
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2017/1001 (EU trade mark); Directive (EU) 2015/2436 (trade marks); Directive 2004/48/EC (IPR enforcement)"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "DPPI – Law 52/2025 on trademarks, consolidated with Law 104/2026 (PDF)",
+        "url": "https://dppi.gov.al/wp-content/uploads/2026/11/LIGJI-PER-MARKAT-TREGTARE-I-NDRYSHUAR.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "DPPI (General Directorate of Industrial Property) – national legislation",
+        "url": "https://dppi.gov.al/legjislacioni-kombetar/",
+        "kind": "official"
+      },
+      {
+        "title": "Albanian Customs – Two new laws on trademarks and patents (20 Aug 2025)",
+        "url": "https://www.dogana.gov.al/d/171/219/0/1380/dy-ligje-te-reja-per-markat-tregtare-dhe-patentat-roli-i-doganes-shqiptare-ne-mbrojtjen-e-te-drejtave-te-pronesise-intelektuale-publikuar-dt-20-08-2025",
+        "kind": "official"
+      },
+      {
+        "title": "Ministry of Economy – three key draft laws presented in Parliament (3 Jul 2025)",
+        "url": "https://ekonomia.gov.al/newsroom/prezantimi-ne-kuvend-i-tre-projektligje-kyce-per-integrimin-europian/",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4 Nov 2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "Replaces the trademark part of Law 9947/2008. In 2025, 1,705 trademarks were registered vs 1,020 in 2024 (EC 2026)."
+  },
+  {
+    "id": "patents-spc-law-2025",
+    "cluster": 2,
+    "chapters": [
+      7,
+      28
+    ],
+    "areas": [
+      "business",
+      "health"
+    ],
+    "who": [
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Ligji i ri për patentat dhe certifikatat e mbrojtjes shtesë për ilaçet",
+    "title_en": "New patents law with supplementary protection for medicines",
+    "summary_sq": "Ligji nr. 53/2025 \"Për patentat, modelet e përdorimit dhe certifikatat e mbrojtjes shtesë\" hyri në fuqi më 16 gusht 2025. Ai përafron rregullat e BE-së për shpikjet bioteknologjike, certifikatat e mbrojtjes shtesë (SPC) për ilaçet dhe produktet e mbrojtjes së bimëve, dhe licencat e detyrueshme për eksport. U ndryshua me ligjin nr. 105/2026.",
+    "summary_en": "Law 53/2025 on patents, utility models and supplementary protection certificates entered into force on 16 August 2025. It aligns EU rules on biotech inventions, SPCs for medicines and plant-protection products, and compulsory licences for export. It was amended by Law 105/2026.",
+    "enables_sq": [
+      "Kompanitë farmaceutike marrin deri në 5 vjet mbrojtje shtesë (SPC) për një ilaç pas skadimit të patentës, plus zgjatje për ilaçet e testuara te fëmijët.",
+      "Prodhuesit e gjenerikëve mund të prodhojnë gjatë periudhës SPC për eksport në vende ku nuk ka mbrojtje, sipas rregullave të BE-së.",
+      "Shpikjet bioteknologjike mbrohen me të njëjtat kritere si në BE.",
+      "Shpikësit e vegjël mund të përdorin modelin e përdorimit, një mbrojtje më e shpejtë dhe më e lirë se patenta."
+    ],
+    "enables_en": [
+      "Pharma companies get up to 5 years of extra protection (SPC) for a medicine after the patent expires, plus an extension for medicines tested in children.",
+      "Generic makers may manufacture during the SPC period for export to markets without protection, under the EU waiver rules.",
+      "Biotech inventions are protected on the same criteria as in the EU.",
+      "Small inventors can use the utility model, a quicker and cheaper protection than a patent."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 53/2025 \"Për patentat, modelet e përdorimit dhe certifikatat e mbrojtjes shtesë\" (ndryshuar me ligjin nr. 105/2026, datë 9.10.2026)",
+      "number": "53/2025",
+      "adopted": "2025-07-03",
+      "in_force": "2025-08-16",
+      "gazette": null,
+      "eu_act": "Directive 98/44/EC (biotech inventions); Regulation (EC) 469/2009 and (EU) 2019/933 (SPC for medicines, incl. export waiver); Regulation (EC) 1610/96 (SPC plant protection); Regulation (EC) 1901/2006 (paediatric); Regulation (EC) 816/2006 (compulsory licensing for export); Directive 2004/48/EC"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "DPPI – Law 53/2025 on patents, utility models and SPCs, consolidated with Law 105/2026 (PDF)",
+        "url": "https://dppi.gov.al/wp-content/uploads/2026/11/LIGJI-PER-PATENTAT-MODELET-E-PERDORIMIT-DHE-CERTIFIKATAT-I-NDRYSHUAR.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "DPPI (General Directorate of Industrial Property) – national legislation",
+        "url": "https://dppi.gov.al/legjislacioni-kombetar/",
+        "kind": "official"
+      },
+      {
+        "title": "Albanian Customs – Two new laws on trademarks and patents (20 Aug 2025)",
+        "url": "https://www.dogana.gov.al/d/171/219/0/1380/dy-ligje-te-reja-per-markat-tregtare-dhe-patentat-roli-i-doganes-shqiptare-ne-mbrojtjen-e-te-drejtave-te-pronesise-intelektuale-publikuar-dt-20-08-2025",
+        "kind": "official"
+      },
+      {
+        "title": "Ministry of Economy – three key draft laws presented in Parliament (3 Jul 2025)",
+        "url": "https://ekonomia.gov.al/newsroom/prezantimi-ne-kuvend-i-tre-projektligje-kyce-per-integrimin-europian/",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4 Nov 2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "SPC duration and paediatric extension follow the cited EU regulations; specific Albanian article numbers not quoted. In 2025, 648 of 661 patent applications came via the European Patent Office."
+  },
+  {
+    "id": "geographical-indications-crafts-2026",
+    "cluster": 2,
+    "chapters": [
+      7
+    ],
+    "areas": [
+      "business",
+      "tourism"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Emra gjeografikë të mbrojtur për produktet artizanale dhe industriale",
+    "title_en": "Protected geographical names for craft and industrial products",
+    "summary_sq": "Ligji nr. 111/2026 krijon regjistrimin e treguesve gjeografikë për produkte jo-ushqimore, si artizanati dhe produktet industriale, sipas Rregullores së re të BE-së 2023/2411.",
+    "summary_en": "Law 111/2026 creates registration of geographical indications for non-food products such as crafts and industrial goods, following the new EU Regulation 2023/2411.",
+    "enables_sq": [
+      "Artizanët e një zone (p.sh. qilima, filigran, qeramikë, gur) mund të regjistrojnë së bashku emrin e vendit të tyre si tregues gjeografik.",
+      "Askush jashtë zonës ose pa respektuar specifikimin nuk mund ta përdorë emrin e mbrojtur; shkeljet kontrollohen nga autoritetet.",
+      "Pas anëtarësimit, këta emra mund të mbrohen në gjithë BE-në me të njëjtin sistem."
+    ],
+    "enables_en": [
+      "Craftspeople from one area (e.g. carpets, filigree, ceramics, stone) can jointly register their place name as a geographical indication.",
+      "Nobody outside the area, or not following the specification, may use the protected name; infringements are policed.",
+      "After accession, these names can be protected EU-wide under the same system."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 111/2026 \"Për treguesit gjeografikë për produktet artizanale dhe industriale\"",
+      "number": "111/2026",
+      "adopted": "2026-10-22",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2023/2411 (craft and industrial GIs); Directive 2004/48/EC"
+    },
+    "status": "adopted",
+    "status_note": "Enters into force 15 days after publication in the Official Gazette; publication date not confirmed.",
+    "sources": [
+      {
+        "title": "DPPI – Law 111/2026 on geographical indications for craft and industrial products (PDF)",
+        "url": "https://dppi.gov.al/wp-content/uploads/2026/12/Ligj-nr.-111-date-22.10.2026-Per-treguesit-gjeografike-per-produktet-artizanale-dhe-industriale.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "DPPI (General Directorate of Industrial Property) – national legislation",
+        "url": "https://dppi.gov.al/legjislacioni-kombetar/",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "Product examples are illustrative, not registered GIs."
+  },
+  {
+    "id": "industrial-designs-law-2026",
+    "cluster": 2,
+    "chapters": [
+      7
+    ],
+    "areas": [
+      "business"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Ligj i ri për disenjot (dizajnin industrial)",
+    "title_en": "New law on industrial designs",
+    "summary_sq": "Shqipëria miratoi në 2026 një ligj të veçantë \"Për disenjot\", që përafron mbrojtjen e pamjes së produkteve me acquis-in e BE-së.",
+    "summary_en": "In 2026 Albania adopted a stand-alone law on designs, aligning protection of product appearance with the EU acquis.",
+    "enables_sq": [
+      "Projektuesit dhe prodhuesit regjistrojnë pamjen e një produkti (formë, linja, ngjyra, paketim) dhe ndalojnë kopjet.",
+      "Rregullat e mbrojtjes janë të njëjta me ato të BE-së, gjë që e bën më të lehtë mbrojtjen e të njëjtit dizajn në Shqipëri dhe në BE."
+    ],
+    "enables_en": [
+      "Designers and manufacturers register a product's appearance (shape, lines, colours, packaging) and stop copies.",
+      "Protection rules match the EU's, making it easier to protect the same design in Albania and the EU."
+    ],
+    "law": {
+      "name_sq": "Ligji \"Për disenjot\" (2026)",
+      "number": null,
+      "adopted": "2026",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "EU design acquis (Directive 98/71/EC as recast by Directive (EU) 2024/2823) – exact acts not verified"
+    },
+    "status": "adopted",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      },
+      {
+        "title": "Top Channel – list of 41 draft laws needed for EU integration (9 Sep 2026)",
+        "url": "https://top-channel.tv/2026/09/09/ps-dhurate-opozites-listen-me-41-projektligje-qe-duhen-miratuar-per-integrimin-europian-top-channel-publikon-permbajtjen/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "EC 2026 says Albania 'adopted laws on industrial design and on geographical indications'. Law number, date and text not reached (not yet listed on the DPPI legislation page in Dec 2026)."
+  },
+  {
+    "id": "trade-secrets-amendments-2026",
+    "cluster": 2,
+    "chapters": [
+      7
+    ],
+    "areas": [
+      "business",
+      "justice"
+    ],
+    "who": [
+      "businesses",
+      "workers"
+    ],
+    "title_sq": "Mbrojtje më e fortë e sekreteve tregtare në gjykatë",
+    "title_en": "Stronger court protection for trade secrets",
+    "summary_sq": "Ligji nr. 88/2026 ndryshoi ligjin për pronësinë industriale dhe forcoi rregullat për sekretet tregtare: masa të përkohshme, gjykatë e specializuar dhe mbrojtje kundër padive abuzive.",
+    "summary_en": "Law 88/2026 amended the industrial property law to strengthen trade-secret rules: interim measures, a designated court and protection against abusive lawsuits.",
+    "enables_sq": [
+      "Nëse dikush vjedh ose përdor recetën, listën e klientëve apo know-how-n tënd, kërkon nga gjykata ndalimin e menjëhershëm të përdorimit dhe sekuestrimin e mallrave që e përdorin atë.",
+      "Mund të kërkohet ndalimi i importit dhe eksportit të mallrave të prodhuara me sekretin e vjedhur.",
+      "Gazetarët, sinjalizuesit dhe përfaqësuesit e punonjësve mbrohen kur e zbulojnë sekretin për interes publik.",
+      "Paditësi që ngre padi haptazi të pabazuar për të frikësuar dikë mund të dënohet nga gjykata."
+    ],
+    "enables_en": [
+      "If someone steals or uses your recipe, client list or know-how, ask the court to stop the use immediately and seize goods made with it.",
+      "Imports and exports of goods made with the stolen secret can be blocked.",
+      "Journalists, whistleblowers and worker representatives are protected when disclosing a secret in the public interest.",
+      "A claimant who files a manifestly unfounded suit to intimidate can be sanctioned by the court."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 88/2026, datë 23.7.2026, për ndryshime në ligjin nr. 9947/2008 \"Për pronësinë industriale\"",
+      "number": "88/2026",
+      "adopted": "2026-07-23",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive (EU) 2016/943 (trade secrets) – inferred from content"
+    },
+    "status": "in_force",
+    "status_note": "Integrated into the DPPI consolidated text of Law 9947/2008; publication/entry-into-force date not confirmed. Trade-secret cases go to the Tirana District Court.",
+    "sources": [
+      {
+        "title": "DPPI – Law 9947/2008 on industrial property, consolidated incl. Law 88/2026 (PDF)",
+        "url": "https://dppi.gov.al/wp-content/uploads/2026/12/Ligj-nr.-9947-date-07.07.2008-PER-PRONESINE-INDUSTRIALE.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "DPPI (General Directorate of Industrial Property) – national legislation",
+        "url": "https://dppi.gov.al/legjislacioni-kombetar/",
+        "kind": "official"
+      }
+    ],
+    "confidence": "high",
+    "notes": "The EU act is inferred from the provisions (Articles 111/dh–111/g); the consolidated excerpt read did not name the directive."
+  },
+  {
+    "id": "copyright-amendments-2026",
+    "cluster": 2,
+    "chapters": [
+      7,
+      10
+    ],
+    "areas": [
+      "digital",
+      "media",
+      "business"
+    ],
+    "who": [
+      "citizens",
+      "businesses"
+    ],
+    "title_sq": "E drejta e autorit: platformat duhet të marrin leje, autorët marrin më shumë informacion",
+    "title_en": "Copyright: platforms need licences, authors get more transparency",
+    "summary_sq": "Më 22 tetor 2026 Kuvendi miratoi me 77 vota ndryshimet në ligjin e vitit 2016 për të drejtën e autorit, për t'u përafruar me rregullat e BE-së për tregun digjital.",
+    "summary_en": "On 22 October 2026 Parliament adopted, with 77 votes, amendments to the 2016 copyright law to align with EU digital single market rules.",
+    "enables_sq": [
+      "Muzikantët, shkrimtarët dhe krijuesit e tjerë kanë të drejtë të dinë si përdoren veprat e tyre dhe sa fitojnë prej tyre.",
+      "Autori mund të kërkojë rishikimin e kontratës kur shpërblimi është i padrejtë krahasuar me fitimet.",
+      "YouTube, Facebook, TikTok e platformat e tjera duhet të marrin autorizim për veprat e mbrojtura dhe të reagojnë ndaj shkeljeve; platformat e huaja duhet të kenë përfaqësues ligjor në Shqipëri.",
+      "Krijuesit kanë më shumë zgjedhje mes organizatave të administrimit kolektiv."
+    ],
+    "enables_en": [
+      "Musicians, writers and other creators have the right to know how their works are used and what they earn.",
+      "An author can ask for a contract to be revised when the pay is unfair compared to the profits.",
+      "YouTube, Facebook, TikTok and other platforms must obtain authorisation for protected works and act on infringements; foreign platforms need a legal representative in Albania.",
+      "Creators get more choice among collective management organisations."
+    ],
+    "law": {
+      "name_sq": "Ligji për ndryshime në ligjin nr. 35/2016 \"Për të drejtat e autorit dhe të drejtat e tjera të lidhura me to\"",
+      "number": null,
+      "adopted": "2026-10-22",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive (EU) 2019/790 (copyright in the digital single market) – likely; not named in sources"
+    },
+    "status": "adopted",
+    "status_note": "Publication and entry into force not confirmed. The ministry is setting up a digital-rights unit (11 extra staff).",
+    "sources": [
+      {
+        "title": "Javanews – Details of the copyright law voted by Parliament (22 Oct 2026)",
+        "url": "https://javanews.al/zbulohen-detaje-nga-ligji-per-te-drejtat-e-autorit-votoi-kuvendi-platformat-e-huaja-qe-operojne-ne-shqiperi-duhet-te-kene-perfaqesues-ligjor/",
+        "kind": "media"
+      },
+      {
+        "title": "Koha Jonë – Parliament adopts the copyright law; foreign platforms need authorisation",
+        "url": "https://kohajone.com/aktualitet/kuvendi-miraton-ligjin-per-te-drejten-e-autorit-gonxhja-platformat-e-huaja-te-marrin-autorizim-per-veprat-e-mbrojtura/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      },
+      {
+        "title": "Top Channel – list of 41 draft laws needed for EU integration (9 Sep 2026)",
+        "url": "https://top-channel.tv/2026/09/09/ps-dhurate-opozites-listen-me-41-projektligje-qe-duhen-miratuar-per-integrimin-europian-top-channel-publikon-permbajtjen/",
+        "kind": "media"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "EC 2026 calls it 'the new law on copyright' in one place and 'the amended law on copyrights' in another; media describe amendments to the 2016 law. Law number not reached."
+  },
+  {
+    "id": "services-law-42-2026",
+    "cluster": 2,
+    "chapters": [
+      3
+    ],
+    "areas": [
+      "business",
+      "public-admin"
+    ],
+    "who": [
+      "businesses",
+      "investors",
+      "workers"
+    ],
+    "title_sq": "Ligji për lirinë e vendosjes dhe ofrimit të shërbimeve: miratim në heshtje dhe leje pa afat",
+    "title_en": "Freedom of establishment and services law: tacit approval and open-ended permits",
+    "summary_sq": "Ligji nr. 42/2026, i miratuar më 23 prill 2026, transpozon Direktivën e Shërbimeve të BE-së dhe zëvendëson ligjin nr. 66/2016. Ai thjeshton autorizimet për ofruesit e shërbimeve dhe e bën e-Albania pikën e vetme të kontaktit.",
+    "summary_en": "Law 42/2026, adopted on 23 April 2026, transposes the EU Services Directive and replaces Law 66/2016. It simplifies authorisations for service providers and makes e-Albania the single point of contact.",
+    "enables_sq": [
+      "Nëse administrata nuk të përgjigjet brenda afatit për një autorizim shërbimi, ai konsiderohet i miratuar (miratim në heshtje), me disa përjashtime për interes publik.",
+      "Autorizimet jepen zakonisht pa afat kohor, pa pasur nevojë t'i rinovosh periodikisht.",
+      "Aplikon, deklaron dhe regjistrohesh online përmes e-Albania si pikë e vetme kontakti; tarifat duhet të jenë proporcionale me koston.",
+      "Një i huaj mund të hapë biznes shërbimesh pa kushte kombësie apo rezidence për pronarët, stafin ose administratorët.",
+      "Ofruesit nga BE-ja do të mund të japin shërbime në Shqipëri pa u vendosur këtu (dhe anasjelltas) me anëtarësimin ose me marrëveshje reciprociteti."
+    ],
+    "enables_en": [
+      "If the administration does not answer a service authorisation request in time, it counts as approved (tacit approval), with public-interest exceptions.",
+      "Authorisations are normally granted without a time limit, so no periodic renewals.",
+      "Apply, declare and register online via e-Albania as the single point of contact; fees must be proportionate to cost.",
+      "A foreigner can open a services business with no nationality or residence conditions for owners, staff or managers.",
+      "EU providers will be able to serve Albanian clients without setting up here (and vice versa) on accession or under reciprocity agreements."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 42/2026 \"Për lirinë e vendosjes dhe ofrimit të shërbimeve në Republikën e Shqipërisë\"",
+      "number": "42/2026",
+      "adopted": "2026-04-23",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 2006/123/EC (Services Directive)"
+    },
+    "status": "in_force",
+    "status_note": "President signed 2026-05-13; in force 15 days after publication (publication date not confirmed). Implementing acts due within 6 months. Excludes financial services, transport, health, gambling, private security, notaries and bailiffs.",
+    "sources": [
+      {
+        "title": "AlProfit Consult – Law 42/2026 on freedom of establishment and provision of services: what it brings",
+        "url": "https://alprofitconsult.al/ligji-42-2026-per-lirine-e-vendosjes-dhe-ofrimit-te-sherbimeve-cfare-sjell-per-bizneset-ne-shqiperi/",
+        "kind": "other"
+      },
+      {
+        "title": "Tirana Diplomat – Government approves draft law on freedom to provide services (11 Mar 2026)",
+        "url": "https://www.tiranadiplomat.com/2026/03/11/pr-ligji-per-lirine-e-ofrimit-te-sherbimeve-ibrahimaj-rrisim-mundesite-per-bizneset-shqiptare-ne-tregun-e-be-se/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Law number and article content from a consultancy summary (AlProfit Consult); adoption month confirmed by the EC 2026 report. Official gazette text not reached."
+  },
+  {
+    "id": "professional-qualifications-draft",
+    "cluster": 2,
+    "chapters": [
+      3,
+      2
+    ],
+    "areas": [
+      "labour-social",
+      "education",
+      "business"
+    ],
+    "who": [
+      "workers",
+      "students",
+      "businesses"
+    ],
+    "title_sq": "Projektligj për njohjen e kualifikimeve profesionale sipas BE-së",
+    "title_en": "Draft law on recognising professional qualifications EU-style",
+    "summary_sq": "Një projektligj i rishikuar për njohjen reciproke të kualifikimeve profesionale dhe një plan kombëtar për profesionet e rregulluara, të përafruar me Direktivën 2005/36/KE, u hodhën në konsultim publik.",
+    "summary_en": "A revised draft law on mutual recognition of professional qualifications and a national action plan for regulated professions, aligned with Directive 2005/36/EC, were put to public consultation.",
+    "enables_sq": [
+      "Mjekët, infermierët, arkitektët, inxhinierët e të tjerë me diplomë nga BE-ja do ta kenë më të lehtë njohjen në Shqipëri.",
+      "Programet shqiptare të formimit për profesionet e rregulluara përshtaten me minimumet e BE-së, që diploma shqiptare të njihet automatikisht në BE pas anëtarësimit."
+    ],
+    "enables_en": [
+      "Doctors, nurses, architects, engineers and others with EU diplomas will find recognition in Albania easier.",
+      "Albanian training for regulated professions is adapted to EU minimums so Albanian diplomas can be recognised automatically in the EU after accession."
+    ],
+    "law": {
+      "name_sq": "Projektligji i rishikuar \"Për njohjen reciproke të kualifikimeve profesionale\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 2005/36/EC (professional qualifications), as amended"
+    },
+    "status": "draft",
+    "status_note": "In public consultation per the EC 2026 report; consultation dates not confirmed.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4 Nov 2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Automatic EU recognition applies only after accession and only for sectoral professions meeting EU minimum training."
+  },
+  {
+    "id": "cefta-recognition-qualifications",
+    "cluster": 2,
+    "chapters": [
+      3,
+      2
+    ],
+    "areas": [
+      "labour-social",
+      "migration-travel"
+    ],
+    "who": [
+      "workers",
+      "students"
+    ],
+    "title_sq": "Njohja e kualifikimeve profesionale në rajonin CEFTA",
+    "title_en": "Recognition of professional qualifications across CEFTA",
+    "summary_sq": "Në shkurt 2025 Shqipëria miratoi vendimin e CEFTA-s për krijimin e një sistemi të përgjithshëm për njohjen e kualifikimeve profesionale, i ndërtuar sipas modelit të BE-së.",
+    "summary_en": "In February 2025 Albania adopted the CEFTA decision establishing a general system for recognising professional qualifications, built on the EU model.",
+    "enables_sq": [
+      "Profesionistët me kualifikim nga Shqipëria mund të kërkojnë njohjen e tij në vendet e tjera të CEFTA-s (p.sh. Kosovë, Maqedoni e Veriut, Mal i Zi, Serbi) me procedurë të përbashkët.",
+      "Profesionistët nga rajoni e kanë më të lehtë të punojnë në Shqipëri."
+    ],
+    "enables_en": [
+      "Professionals qualified in Albania can seek recognition in other CEFTA parties (e.g. Kosovo, North Macedonia, Montenegro, Serbia) through a common procedure.",
+      "Professionals from the region find it easier to work in Albania."
+    ],
+    "law": {
+      "name_sq": "Vendimi i CEFTA-s për sistemin e përgjithshëm të njohjes së kualifikimeve profesionale (miratuar nga Shqipëria)",
+      "number": null,
+      "adopted": "2025-02",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Modelled on Directive 2005/36/EC (general system)"
+    },
+    "status": "in_force",
+    "status_note": "Regional (CEFTA/Common Regional Market) instrument, a stepping stone to the EU directive.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4 Nov 2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Which professions are covered, and whether the decision is already applied by all CEFTA parties, was not verified."
+  },
+  {
+    "id": "social-security-agreements",
+    "cluster": 2,
+    "chapters": [
+      2
+    ],
+    "areas": [
+      "labour-social",
+      "migration-travel"
+    ],
+    "who": [
+      "workers",
+      "citizens"
+    ],
+    "title_sq": "Marrëveshje për sigurimet shoqërore me Italinë, Poloninë dhe vende të tjera",
+    "title_en": "Social security agreements with Italy, Poland and others",
+    "summary_sq": "Shqipëria ka tani marrëveshje për koordinimin e sigurimeve shoqërore me 11 shtete të BE-së (Belgjikë, Luksemburg, Hungari, Çeki, Gjermani, Austri, Bullgari, Kroaci, Rumani, Itali, Poloni) dhe me 6 vende jashtë BE-së. Marrëveshja me Italinë është në fuqi që nga qershori 2025.",
+    "summary_en": "Albania now has social security coordination agreements with 11 EU states (Belgium, Luxembourg, Hungary, Czechia, Germany, Austria, Bulgaria, Croatia, Romania, Italy, Poland) and 6 non-EU countries. The agreement with Italy has been in force since June 2025.",
+    "enables_sq": [
+      "Vitet e punës në Itali (ose në një vend tjetër me marrëveshje) mund të llogariten për pensionin shqiptar dhe anasjelltas, që të mos humbasësh kontributet.",
+      "Pensionin e fituar në njërin vend mund ta marrësh edhe kur jeton në vendin tjetër.",
+      "Emigrantët e kthyer dhe punëtorët sezonalë kanë më pak rrezik të mbeten pa pension."
+    ],
+    "enables_en": [
+      "Years worked in Italy (or another partner country) can count towards an Albanian pension and vice versa, so contributions are not lost.",
+      "A pension earned in one country can be received while living in the other.",
+      "Returning emigrants and seasonal workers face less risk of ending up without a pension."
+    ],
+    "law": {
+      "name_sq": "Ligje për ratifikimin e marrëveshjeve dypalëshe për sigurimet shoqërore (Itali, Mal i Zi, Poloni etj.)",
+      "number": null,
+      "adopted": null,
+      "in_force": "2025-06",
+      "gazette": null,
+      "eu_act": "Bilateral agreements; step towards Regulation (EC) No 883/2004 (social security coordination)"
+    },
+    "status": "in_force",
+    "status_note": "Italy effective June 2025, Montenegro July 2025 (EC 2025); Poland concluded 2025–26; agreement with Slovenia negotiated, Latvia and Moldova under negotiation. Some ratified agreements (e.g. Bulgaria, Croatia) were still awaiting entry into force in 2025.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4 Nov 2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Totalisation and pension export are the standard content of such agreements; the specific provisions of each agreement were not checked. Ratification law numbers not reached. No European Health Insurance Card or EESSI link yet."
+  },
+  {
+    "id": "company-law-package-2026",
+    "cluster": 2,
+    "chapters": [
+      6
+    ],
+    "areas": [
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Ligji për tregtarët dhe shoqëritë tregtare i përafruar me të drejtën e shoqërive të BE-së",
+    "title_en": "Company law aligned with EU company law",
+    "summary_sq": "Në 2026 Shqipëria miratoi ndryshimet në ligjin \"Për tregtarët dhe shoqëritë tregtare\" dhe në ligjet për regjistrimin e biznesit dhe Qendrën Kombëtare të Biznesit, për t'u përafruar me Direktivën e kodifikuar të shoqërive, Direktivën për të drejtat e aksionarëve dhe atë për ofertat e marrjes në kontroll.",
+    "summary_en": "In 2026 Albania adopted amendments to the law on entrepreneurs and commercial companies and to the business-registration and National Business Centre laws, aligning with the codified Company Law Directive, the Shareholder Rights Directive and the Takeover Bids Directive.",
+    "enables_sq": [
+      "Themelimi, kapitali, publikimi i të dhënave dhe ndryshimet e shoqërive ndjekin të njëjtat rregulla si në BE, që e bën më të lehtë për investitorët e huaj të kuptojnë dhe të besojnë një shoqëri shqiptare.",
+      "Aksionarët e shoqërive të listuara marrin të drejta më të qarta, sipas modelit të BE-së, p.sh. për votimin dhe informimin.",
+      "Përgatit lidhjen e Regjistrit Tregtar shqiptar me sistemin e regjistrave të biznesit të BE-së deri në anëtarësim."
+    ],
+    "enables_en": [
+      "Formation, capital, disclosure and changes of companies follow the same rules as in the EU, making Albanian companies easier for foreign investors to understand and trust.",
+      "Shareholders of listed companies get clearer rights on the EU model, e.g. on voting and information.",
+      "Prepares the link of Albania's Commercial Register to the EU business-register system by accession."
+    ],
+    "law": {
+      "name_sq": "Ndryshime në ligjin nr. 9901, datë 14.4.2008 \"Për tregtarët dhe shoqëritë tregtare\", ligjin nr. 9723, datë 3.5.2007 (regjistrimi i biznesit), ligjin nr. 131/2015 \"Për Qendrën Kombëtare të Biznesit\" dhe ligjin nr. 10 236/2010 (oferta e marrjes në kontroll)",
+      "number": null,
+      "adopted": "2026",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive (EU) 2017/1132 (codified company law) as amended by Directive (EU) 2019/1151; Directive 2007/36/EC as amended by (EU) 2017/828 (shareholder rights); Directive 2004/25/EC (takeover bids)"
+    },
+    "status": "adopted",
+    "status_note": "EC 2026 summary: the Law on entrepreneurs and commercial companies and related package were adopted. EC still asks for fully online procedures for non-residents (digital-tools directive).",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      },
+      {
+        "title": "Top Channel – list of 41 draft laws needed for EU integration (9 Sep 2026)",
+        "url": "https://top-channel.tv/2026/09/09/ps-dhurate-opozites-listen-me-41-projektligje-qe-duhen-miratuar-per-integrimin-europian-top-channel-publikon-permbajtjen/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4 Nov 2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Inconsistency: the EC 2026 chapter text says 'work has continued … through amendments', while the summary says the law was adopted. Amending-law numbers, dates and exact content not reached. Online formation for non-residents is explicitly NOT yet in place per EC."
+  },
+  {
+    "id": "cross-border-company-mobility",
+    "cluster": 2,
+    "chapters": [
+      6
+    ],
+    "areas": [
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Shndërrimi, bashkimi dhe ndarja ndërkufitare e shoqërive",
+    "title_en": "Cross-border conversions, mergers and divisions of companies",
+    "summary_sq": "Një ligj i ri \"Për shndërrimin, bashkimin dhe ndarjen ndërkufitare të shoqërive tregtare\" përafron Direktivën e BE-së 2019/2121 dhe u rendit në shtator 2026 ndër projektligjet prioritare për integrimin.",
+    "summary_en": "A new law on cross-border conversions, mergers and divisions of companies aligns with EU Directive 2019/2121 and was listed in September 2026 among priority EU-integration bills.",
+    "enables_sq": [
+      "Një shoqëri mund ta zhvendosë selinë nga Shqipëria në një vend tjetër (ose anasjelltas) pa u mbyllur dhe rihapur, duke ruajtur kontratat dhe asetet.",
+      "Shoqëritë shqiptare mund të bashkohen me shoqëri të huaja ose të ndahen ndërkufitarisht me një procedurë të qartë, me mbrojtje për kreditorët, punonjësit dhe aksionarët e pakicës."
+    ],
+    "enables_en": [
+      "A company can move its seat out of or into Albania without winding up and re-forming, keeping its contracts and assets.",
+      "Albanian companies can merge with foreign companies or split across borders through one clear procedure, with safeguards for creditors, employees and minority shareholders."
+    ],
+    "law": {
+      "name_sq": "Projektligji \"Për shndërrimin, bashkimin dhe ndarjen ndërkufitare të shoqërive tregtare\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive (EU) 2019/2121 (cross-border conversions, mergers and divisions)"
+    },
+    "status": "in_parliament",
+    "status_note": "Listed as pending in Sept 2026; may have been adopted with the 2026 company-law package (EC 2026 summary), not confirmed. Full EU-wide effect requires accession or partner-country recognition.",
+    "sources": [
+      {
+        "title": "Top Channel – list of 41 draft laws needed for EU integration (9 Sep 2026)",
+        "url": "https://top-channel.tv/2026/09/09/ps-dhurate-opozites-listen-me-41-projektligje-qe-duhen-miratuar-per-integrimin-europian-top-channel-publikon-permbajtjen/",
+        "kind": "media"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4 Nov 2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "low",
+    "notes": "Status and content unconfirmed; listed as a new law in the Sept 2026 list of 41 EU-integration bills."
+  },
+  {
+    "id": "european-company-forms",
+    "cluster": 2,
+    "chapters": [
+      6
+    ],
+    "areas": [
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Forma europiane të shoqërive: SE, kooperativa europiane dhe GEIE",
+    "title_en": "European company forms: SE, European cooperative and EEIG",
+    "summary_sq": "Në 2026 Shqipëria miratoi paketën për Grupimin Europian të Interesit Ekonomik (GEIE), Shoqërinë Kooperative Europiane (SCE) dhe statutin e Shoqërisë Europiane (SE).",
+    "summary_en": "In 2026 Albania adopted a package on the European Economic Interest Grouping (EEIG), the European Cooperative Society (SCE) and the statute of the European Company (SE).",
+    "enables_sq": [
+      "Bizneset shqiptare mund të krijojnë një GEIE me partnerë nga vende të tjera për projekte të përbashkëta (p.sh. kërkim, marketing, tendera) pa krijuar një shoqëri të re.",
+      "Grupet e mëdha dhe kooperativat do të mund të përdorin formën e Shoqërisë Europiane ose të Kooperativës Europiane, që funksionon njësoj në të gjithë BE-në."
+    ],
+    "enables_en": [
+      "Albanian businesses can form an EEIG with partners from other countries for joint projects (e.g. research, marketing, tenders) without creating a new company.",
+      "Large groups and cooperatives will be able to use the European Company or European Cooperative form, which works the same across the EU."
+    ],
+    "law": {
+      "name_sq": "Paketa ligjore për GEIE, SCE dhe statutin e SE (2026)",
+      "number": null,
+      "adopted": "2026",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EEC) No 2137/85 (EEIG); Regulation (EC) No 1435/2003 and Directive 2003/72/EC (SCE); Regulation (EC) No 2157/2001 and Directive 2001/86/EC (SE)"
+    },
+    "status": "adopted",
+    "status_note": "Using the SE/SCE forms with EU registration in practice depends on EU accession; the laws prepare the framework.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Only source is the EC 2026 report summary; law numbers, dates and whether provisions apply before accession were not verified."
+  },
+  {
+    "id": "accounting-law-amendments-2026",
+    "cluster": 2,
+    "chapters": [
+      6
+    ],
+    "areas": [
+      "business",
+      "finance"
+    ],
+    "who": [
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Ndryshime në ligjin e kontabilitetit sipas Direktivës së BE-së",
+    "title_en": "Accounting law amended along the EU Accounting Directive",
+    "summary_sq": "Ligji nr. 87/2026, datë 23.7.2026, ndryshoi ligjin nr. 25/2018 \"Për kontabilitetin dhe pasqyrat financiare\" për përafrim të mëtejshëm me Direktivën e Kontabilitetit 2013/34/BE.",
+    "summary_en": "Law 87/2026 of 23 July 2026 amended Law 25/2018 on accounting and financial statements for further alignment with Accounting Directive 2013/34/EU.",
+    "enables_sq": [
+      "Bizneset raportojnë sipas kategorive dhe rregullave të BE-së për madhësinë e njësive, gjë që i bën pasqyrat e tyre të krahasueshme me ato të kompanive europiane.",
+      "Investitorët dhe bankat marrin pasqyra financiare më të besueshme dhe më të krahasueshme."
+    ],
+    "enables_en": [
+      "Businesses report under EU size categories and rules, making their accounts comparable to European companies'.",
+      "Investors and banks get more reliable, comparable financial statements."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 87/2026, datë 23.7.2026, për ndryshime në ligjin nr. 25/2018 \"Për kontabilitetin dhe pasqyrat financiare\"",
+      "number": "87/2026",
+      "adopted": "2026-07-23",
+      "in_force": null,
+      "gazette": "Fletorja Zyrtare nr. 176/2026 (2026-08-07)",
+      "eu_act": "Directive 2013/34/EU (Accounting Directive)"
+    },
+    "status": "in_force",
+    "status_note": "Published 2026-08-07; exact entry-into-force date not confirmed.",
+    "sources": [
+      {
+        "title": "Official Gazette (qbz.gov.al) – Law 87/2026 amending Law 25/2018 on accounting and financial statements (FZ 176/2026)",
+        "url": "https://qbz.gov.al/akt/34077",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4 Nov 2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Number, date and gazette confirmed from the Official Gazette listing; the content of the amendments was not read. EC 2025 had flagged gaps on SMEs, public-interest entities and country-by-country reporting; whether all are fixed is not confirmed. CSRD alignment still pending."
+  },
+  {
+    "id": "transparency-listed-issuers-2026",
+    "cluster": 2,
+    "chapters": [
+      6,
+      9
+    ],
+    "areas": [
+      "finance",
+      "business"
+    ],
+    "who": [
+      "investors",
+      "businesses"
+    ],
+    "title_sq": "Ligji për kërkesat e transparencës për emetuesit e titujve",
+    "title_en": "Transparency requirements law for securities issuers",
+    "summary_sq": "Në korrik 2026 Shqipëria miratoi ligjin për kërkesat e transparencës, që përafron Direktivën e BE-së për transparencën e emetuesve të titujve të listuar.",
+    "summary_en": "In July 2026 Albania adopted a law on transparency requirements, aligning with the EU Transparency Directive for issuers of listed securities.",
+    "enables_sq": [
+      "Investitorët marrin raporte vjetore dhe gjashtëmujore të rregullta nga kompanitë që kanë aksione ose obligacione në bursë.",
+      "Kur dikush blen ose shet një paketë të madhe aksionesh, tregu njoftohet, që investitorët e vegjël të dinë kush e kontrollon kompaninë."
+    ],
+    "enables_en": [
+      "Investors get regular annual and half-yearly reports from companies with shares or bonds on the exchange.",
+      "When someone buys or sells a major stake, the market is notified, so small investors know who controls the company."
+    ],
+    "law": {
+      "name_sq": "Ligji \"Për kërkesat e transparencës\" (korrik 2026)",
+      "number": null,
+      "adopted": "2026-07",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 2004/109/EC (Transparency Directive), as amended"
+    },
+    "status": "adopted",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Only source is the EC 2026 report; law number and text not reached. Concrete obligations listed are the standard content of the Transparency Directive."
+  },
+  {
+    "id": "statutory-audit-amendments-2024",
+    "cluster": 2,
+    "chapters": [
+      6
+    ],
+    "areas": [
+      "business",
+      "finance"
+    ],
+    "who": [
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Auditim ligjor më i pavarur dhe më i mbikëqyrur",
+    "title_en": "More independent, better supervised statutory audit",
+    "summary_sq": "Në dhjetor 2024 Shqipëria miratoi ndryshime në ligjin për auditimin ligjor dhe organizimin e profesionit të audituesit dhe kontabilistit të miratuar. Në 2025–2026 Bordi Publik i Mbikëqyrjes miratoi tri rregullore zbatuese.",
+    "summary_en": "In December 2024 Albania adopted amendments to the law on statutory audit and the audit and certified-accountant profession. In 2025–2026 the Public Oversight Board adopted three implementing regulations.",
+    "enables_sq": [
+      "Pavarësi më e madhe e audituesve dhe kontroll cilësie i rregullt, që pasqyrat e audituara të jenë më të besueshme për bankat dhe investitorët.",
+      "Masa disiplinore dhe bashkëpunim me autoritetet e tjera sipas standardeve të BE-së."
+    ],
+    "enables_en": [
+      "Greater auditor independence and regular quality checks, so audited accounts are more reliable for banks and investors.",
+      "Disciplinary measures and cooperation with other authorities on EU standards."
+    ],
+    "law": {
+      "name_sq": "Ndryshime në ligjin \"Për auditimin ligjor, organizimin e profesionit të audituesit ligjor dhe të kontabilistit të miratuar\" (dhjetor 2024)",
+      "number": null,
+      "adopted": "2024-12",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 2006/43/EC as amended by Directive 2014/56/EU; Regulation (EU) No 537/2014"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4 Nov 2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Amending-law number and exact date not reached; EU acts are the standard statutory-audit acquis, not quoted from the law."
+  },
+  {
+    "id": "competition-block-exemptions-2025",
+    "cluster": 2,
+    "chapters": [
+      8
+    ],
+    "areas": [
+      "competition",
+      "business"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Rregulla të qarta për marrëveshjet e shpërndarjes, specializimit dhe kërkimit",
+    "title_en": "Clear safe harbours for distribution, specialisation and R&D agreements",
+    "summary_sq": "Në 2025 Komisioni i Konkurrencës miratoi akte zbatuese për përjashtimin në bllok të marrëveshjeve vertikale, të specializimit dhe të kërkimit e zhvillimit, sipas rregulloreve përkatëse të BE-së.",
+    "summary_en": "In 2025 the Competition Commission adopted implementing acts on block exemptions for vertical, specialisation and R&D agreements, following the corresponding EU regulations.",
+    "enables_sq": [
+      "Furnitorët dhe distributorët e dinë paraprakisht cilat marrëveshje (p.sh. shpërndarje ekskluzive nën një prag tregu) janë të lejuara pa njoftim te Autoriteti i Konkurrencës.",
+      "Konkurrentët mund të bashkëpunojnë në kërkim e zhvillim ose në prodhim të përbashkët brenda kufijve të qartë."
+    ],
+    "enables_en": [
+      "Suppliers and distributors know in advance which agreements (e.g. exclusive distribution below a market-share threshold) are allowed without notifying the Competition Authority.",
+      "Competitors can cooperate on R&D or joint production within clear limits."
+    ],
+    "law": {
+      "name_sq": "Rregullore të Komisionit të Konkurrencës (2025) në zbatim të ligjit nr. 9121, datë 28.7.2003 \"Për mbrojtjen e konkurrencës\", i ndryshuar",
+      "number": "9121/2003",
+      "adopted": "2025",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2022/720 (vertical agreements); Regulation (EU) 2023/1067 (specialisation); Regulation (EU) 2023/1066 (R&D)"
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "EC 2026 confirms adoption in 2025; act numbers, thresholds and the exact EU regulation versions mirrored were not verified."
+  },
+  {
+    "id": "consumer-protection-package-draft",
+    "cluster": 2,
+    "chapters": [
+      28
+    ],
+    "areas": [
+      "consumer"
+    ],
+    "who": [
+      "consumers",
+      "businesses"
+    ],
+    "title_sq": "Paketa e re për mbrojtjen e konsumatorit: e drejta për riparim, garancia dhe blerjet online",
+    "title_en": "New consumer protection package: right to repair, guarantees and online shopping",
+    "summary_sq": "Shqipëria ka përgatitur një paketë ligjore të re për mbrojtjen e konsumatorit që përafron shumë akte të BE-së: të drejtat e konsumatorit, praktikat e padrejta tregtare, treguesit e çmimeve, shitjen e mallrave dhe përmbajtjes digjitale, kontratat në distancë, riparimin e mallrave dhe tranzicionin e gjelbër.",
+    "summary_en": "Albania has prepared a new consumer protection package aligning many EU acts: consumer rights, unfair commercial practices, price indication, sale of goods and digital content, distance contracts, repair of goods and the green transition.",
+    "enables_sq": [
+      "Për blerjet online ose jashtë dyqanit, ke të drejtë të heqësh dorë nga blerja brenda një afati pa dhënë arsye.",
+      "Nëse një mall ose shërbim digjital ka defekt, ke të drejtë për riparim, zëvendësim ose rimbursim sipas rregullave të BE-së për garancinë.",
+      "Prodhuesit duhet të ofrojnë riparim edhe pas garancisë për disa produkte, sipas të drejtës së BE-së për riparim.",
+      "Çmimet dhe uljet duhet të shfaqen qartë; deklaratat e rreme 'eko' dhe praktikat mashtruese ndalohen."
+    ],
+    "enables_en": [
+      "For online or off-premises purchases you can withdraw within a set period without giving a reason.",
+      "If goods or digital content are faulty you are entitled to repair, replacement or refund under EU guarantee rules.",
+      "Manufacturers must offer repair beyond the guarantee for some products, under the EU right to repair.",
+      "Prices and discounts must be shown clearly; false 'green' claims and misleading practices are banned."
+    ],
+    "law": {
+      "name_sq": "Paketa e re ligjore \"Për mbrojtjen e konsumatorëve\" (zëvendëson ligjin nr. 9902/2008)",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Directive 2011/83/EU (consumer rights); Directive 2005/29/EC (unfair practices); Directive 98/6/EC (price indication); Directives (EU) 2019/770 and 2019/771 (digital content, sale of goods); Directive (EU) 2024/825 (green transition); Directive (EU) 2024/1799 (repair)"
+    },
+    "status": "draft",
+    "status_note": "EC 2026 credits 'the adoption of a legal package' (apparently at government level) but still asks Albania to 'finalise and adopt' the new consumer law. Parliamentary adoption not confirmed.",
+    "sources": [
+      {
+        "title": "European Commission – Albania 2026 Report, SWD(2026) 690 (4 Nov 2026)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026SC0690",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania 2025 Report, SWD(2025) 750 (4 Nov 2025)",
+        "url": "https://enlargement.ec.europa.eu/document/download/fe9138b7-90fe-4277-a12c-3a03f6d1957f_en?filename=albania-report-2025.pdf",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "low",
+    "notes": "Contested status: the EC 2026 report is internally inconsistent. Enables list describes the EU acts the package aims to align with; Albanian text not read. The EC notes market surveillance is still inactive in e-commerce and package travel."
+  }
+]

@@ -1,0 +1,1412 @@
+[
+  {
+    "id": "wb-id-card-travel",
+    "cluster": 6,
+    "chapters": [
+      30
+    ],
+    "areas": [
+      "migration-travel"
+    ],
+    "who": [
+      "citizens",
+      "travellers"
+    ],
+    "title_sq": "Udhëtim në Ballkanin Perëndimor vetëm me kartë identiteti",
+    "title_en": "Travel across the Western Balkans with just your ID card",
+    "summary_sq": "Marrëveshja e Procesit të Berlinit (3.11.2022) lejon shtetasit e gjashtë vendeve të Ballkanit Perëndimor të hyjnë, kalojnë dhe qëndrojnë për periudha të shkurtra në vendet e tjera të rajonit me letërnjoftim, pa pasaportë. Shqipëria e miratoi me vendim të Këshillit të Ministrave në shkurt 2023.",
+    "summary_en": "A Berlin Process agreement (3 Nov 2022) lets citizens of the six Western Balkan countries enter, transit and stay briefly in the rest of the region with an ID card instead of a passport. Albania approved it by government decision in February 2023.",
+    "enables_sq": [
+      "Mund të udhëtosh në Kosovë, Maqedoni të Veriut, Mal të Zi, Serbi (dhe Bosnjë e Hercegovinë, kur ajo ta ketë ratifikuar) vetëm me letërnjoftimin biometrik.",
+      "Nuk ke nevojë të paguash për pasaportë vetëm për një udhëtim në rajon."
+    ],
+    "enables_en": [
+      "You can travel to Kosovo, North Macedonia, Montenegro and Serbia (and Bosnia and Herzegovina once it has ratified) with only your biometric ID card.",
+      "You don't need a passport just for a short trip within the region."
+    ],
+    "law": {
+      "name_sq": "VKM nr. 55, datë 1.2.2023 \"Për miratimin e marrëveshjes për lirinë e lëvizjes me kartë identiteti në Ballkanin Perëndimor\"",
+      "number": "VKM 55/2023",
+      "adopted": "2023-02-01",
+      "in_force": null,
+      "gazette": "Fletorja Zyrtare nr. 18/2023 (3.2.2023)",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Applied in practice across the region (RCC counts 35+ million ID-card trips in 2025). The agreement's general entry-into-force date and Bosnia and Herzegovina's ratification were not confirmed.",
+    "sources": [
+      {
+        "title": "qbz.gov.al – VKM 55/2023",
+        "url": "https://qbz.gov.al/eli/vendim/2023/02/01/55",
+        "kind": "official"
+      },
+      {
+        "title": "RCC – Mobility agreements: travel, study, work",
+        "url": "https://www.rcc.int/campaigns/17/mobility-agreements--travel-study-work",
+        "kind": "ngo"
+      },
+      {
+        "title": "RCC – Common Regional Market",
+        "url": "https://www.rcc.int/pages/143/common-regional-market",
+        "kind": "ngo"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Approved by government decision (VKM), not a parliamentary ratification law. Albania already had bilateral ID-card travel with Kosovo, North Macedonia, Montenegro and Serbia (Serbia since 20.1.2021)."
+  },
+  {
+    "id": "wb-higher-education-recognition",
+    "cluster": 6,
+    "chapters": [
+      30,
+      26
+    ],
+    "areas": [
+      "education"
+    ],
+    "who": [
+      "students",
+      "workers"
+    ],
+    "title_sq": "Diploma universitare e njohur shpejt në gjithë rajonin",
+    "title_en": "University degrees recognised quickly across the region",
+    "summary_sq": "Marrëveshja për njohjen e kualifikimeve të arsimit të lartë në Ballkanin Perëndimor (Berlin, 2022) njeh automatikisht diplomat e lëshuara në rajon, pa procedura të gjata nostrifikimi. Shqipëria e miratoi në janar 2023; të gjashtë vendet e kanë ratifikuar.",
+    "summary_en": "The agreement on recognition of higher-education qualifications in the Western Balkans (Berlin, 2022) recognises degrees issued anywhere in the region without long equivalence procedures. Albania approved it in January 2023; all six countries have ratified.",
+    "enables_sq": [
+      "Mund të vazhdosh master/doktoraturë ose të aplikosh për punë në një vend tjetër të rajonit me diplomën shqiptare, me njohje brenda afatesh të shkurtra (RCC: deri në 14 ditë) dhe pa tarifat e mëparshme.",
+      "Universitetet shqiptare mund të pranojnë më lehtë studentë nga rajoni."
+    ],
+    "enables_en": [
+      "You can continue a master's/PhD or apply for a job elsewhere in the region with your Albanian degree, with recognition within short deadlines (RCC: up to 14 days) and without the old fees.",
+      "Albanian universities can admit students from the region more easily."
+    ],
+    "law": {
+      "name_sq": "VKM nr. 18, datë 18.1.2023 \"Për miratimin e marrëveshjes për njohjen e kualifikimeve të arsimit të lartë në Ballkanin Perëndimor\"",
+      "number": "VKM 18/2023",
+      "adopted": "2023-01-18",
+      "in_force": null,
+      "gazette": "Fletorja Zyrtare nr. 10/2023 (20.1.2023)",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "All six Western Balkan parties have ratified (RCC). The general entry-into-force date was not confirmed.",
+    "sources": [
+      {
+        "title": "qbz.gov.al – VKM 18/2023",
+        "url": "https://qbz.gov.al/eli/vendim/2023/01/18/18",
+        "kind": "official"
+      },
+      {
+        "title": "RCC – Mobility agreements: travel, study, work",
+        "url": "https://www.rcc.int/campaigns/17/mobility-agreements--travel-study-work",
+        "kind": "ngo"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The 14-day figure and the fee removal come from RCC summaries, not from the agreement text."
+  },
+  {
+    "id": "wb-recognition-doctors-dentists-architects",
+    "cluster": 6,
+    "chapters": [
+      30,
+      3
+    ],
+    "areas": [
+      "labour-social",
+      "health"
+    ],
+    "who": [
+      "workers"
+    ],
+    "title_sq": "Mjekët, stomatologët dhe arkitektët punojnë në rajon me njohje automatike",
+    "title_en": "Doctors, dentists and architects work across the region with automatic recognition",
+    "summary_sq": "Marrëveshja e CEFTA/Procesit të Berlinit (2022) njeh automatikisht kualifikimet profesionale të mjekëve, stomatologëve dhe arkitektëve, sipas modelit të Direktivës së BE-së për kualifikimet profesionale. Shqipëria e miratoi në janar 2023.",
+    "summary_en": "A CEFTA/Berlin Process agreement (2022) automatically recognises the professional qualifications of doctors, dentists and architects, modelled on the EU professional qualifications directive. Albania approved it in January 2023.",
+    "enables_sq": [
+      "Një mjek, stomatolog ose arkitekt shqiptar mund të regjistrohet dhe të punojë në një vend tjetër të Ballkanit Perëndimor pa provime të reja për njohjen e diplomës.",
+      "Mund të ofrosh shërbime të përkohshme në rajon (RCC: deri në 90 ditë) me procedurë të thjeshtuar."
+    ],
+    "enables_en": [
+      "An Albanian doctor, dentist or architect can register and work in another Western Balkan country without new recognition exams.",
+      "You can provide temporary services in the region (RCC: up to 90 days) through a simplified procedure."
+    ],
+    "law": {
+      "name_sq": "VKM nr. 35, datë 27.1.2023 \"Për miratimin e marrëveshjes për njohjen e kualifikimeve profesionale të mjekëve, stomatologëve dhe arkitektëve në kontekstin e Marrëveshjes së Tregtisë së Lirë të Evropës Qendrore\"",
+      "number": "VKM 35/2023",
+      "adopted": "2023-01-27",
+      "in_force": null,
+      "gazette": "Fletorja Zyrtare nr. 16/2023 (31.1.2023)",
+      "eu_act": "Directive 2005/36/EC (recognition of professional qualifications) – used as the model"
+    },
+    "status": "in_force",
+    "status_note": "Fully ratified by all six (RCC). Albania aligned minimum training standards for these professions in January 2024 (EWB, secondary).",
+    "sources": [
+      {
+        "title": "qbz.gov.al – VKM 35/2023",
+        "url": "https://qbz.gov.al/eli/vendim/2023/01/27/35",
+        "kind": "official"
+      },
+      {
+        "title": "RCC – Mobility agreements: travel, study, work",
+        "url": "https://www.rcc.int/campaigns/17/mobility-agreements--travel-study-work",
+        "kind": "ngo"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "The 90-day service figure comes from RCC, not from the text."
+  },
+  {
+    "id": "wb-recognition-nurses-midwives-pharmacists-vets",
+    "cluster": 6,
+    "chapters": [
+      30,
+      3
+    ],
+    "areas": [
+      "labour-social",
+      "health"
+    ],
+    "who": [
+      "workers"
+    ],
+    "title_sq": "Infermierët, mamitë, farmacistët dhe veterinerët: njohje automatike në rajon",
+    "title_en": "Nurses, midwives, pharmacists and vets: automatic recognition in the region",
+    "summary_sq": "Shqipëria ratifikoi në mars 2024 marrëveshjen e Samitit të Tiranës (16.10.2023) që zgjeron njohjen automatike te infermierët, mamitë, farmacistët dhe veterinerët. Me të, shtatë profesione kanë njohje automatike në rajon.",
+    "summary_en": "In March 2024 Albania ratified the Tirana Summit agreement (16 Oct 2023) extending automatic recognition to nurses, midwives, pharmacists and veterinary surgeons, bringing the total to seven professions recognised automatically in the region.",
+    "enables_sq": [
+      "Një infermiere, mami, farmacist ose veteriner shqiptar do të mund të punojë në vendet e tjera të rajonit pa ri-njohje të diplomës, sapo marrëveshja të hyjë në fuqi për të gjitha palët."
+    ],
+    "enables_en": [
+      "An Albanian nurse, midwife, pharmacist or vet will be able to work elsewhere in the region without re-recognition of their diploma once the agreement is in force for all parties."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 24/2024 \"Për ratifikimin e marrëveshjes për njohjen e kualifikimeve profesionale të infermierëve, veterinerëve, farmacistëve dhe mamive në kontekstin e marrëveshjes së tregtisë së lirë të Evropës Qendrore\"",
+      "number": "24/2024",
+      "adopted": "2024-03-21",
+      "in_force": null,
+      "gazette": "Fletorja Zyrtare nr. 63/2024 (11.4.2024)",
+      "eu_act": "Directive 2005/36/EC – model"
+    },
+    "status": "adopted",
+    "status_note": "Albania has ratified; whether the agreement is in force for all six parties was not confirmed (RCC listed it as not yet fully ratified in 2024).",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 24/2024",
+        "url": "https://qbz.gov.al/eli/ligj/2024/03/21/24",
+        "kind": "official"
+      },
+      {
+        "title": "RCC – agreement signed in Tirana (16.10.2023)",
+        "url": "https://www.rcc.int/news/848/bregu-another-agreement-prepared-by-the-rcc-signed-today-in-tirana",
+        "kind": "ngo"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cefta-ap6-trade-in-services",
+    "cluster": 6,
+    "chapters": [
+      30
+    ],
+    "areas": [
+      "business"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "CEFTA: tregti më e lirë shërbimesh në rajon",
+    "title_en": "CEFTA: freer trade in services across the region",
+    "summary_sq": "Protokolli Shtesë 6 i CEFTA-s liberalizon gradualisht tregtinë e shërbimeve ndërmjet vendeve CEFTA. Shqipëria e ratifikoi në 2020; protokolli është në fuqi që nga 11.1.2021.",
+    "summary_en": "CEFTA Additional Protocol 6 gradually liberalises trade in services between CEFTA parties. Albania ratified it in 2020; it has been in force since 11 Jan 2021.",
+    "enables_sq": [
+      "Firmat shqiptare të shërbimeve (IT, konsulencë, ndërtim etj.) mund të ofrojnë shërbime në tregjet e CEFTA-s me më pak pengesa dhe trajtim jo-diskriminues."
+    ],
+    "enables_en": [
+      "Albanian service firms (IT, consulting, construction, etc.) can sell services in CEFTA markets with fewer barriers and non-discriminatory treatment."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 46/2020 \"Për ratifikimin e protokollit shtesë 6 mbi tregtinë e shërbimeve ...\"",
+      "number": "46/2020",
+      "adopted": "2020-04-23",
+      "in_force": "2021-01-11",
+      "gazette": "Fletorja Zyrtare nr. 82/2020 (7.5.2020)",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 46/2020",
+        "url": "https://qbz.gov.al/eli/ligj/2020/04/23/46",
+        "kind": "official"
+      },
+      {
+        "title": "CEFTA – Trade in services",
+        "url": "https://cefta.int/trade-in-services/",
+        "kind": "other"
+      }
+    ],
+    "confidence": "high",
+    "notes": "Older law kept because it underpins the Common Regional Market. AP5 (trade facilitation) was ratified by Law 18/2018."
+  },
+  {
+    "id": "cefta-ecommerce-decision-2-2024",
+    "cluster": 6,
+    "chapters": [
+      30
+    ],
+    "areas": [
+      "business",
+      "digital",
+      "consumer"
+    ],
+    "who": [
+      "businesses",
+      "consumers"
+    ],
+    "title_sq": "Blerje online më të lehta nga vendet e rajonit",
+    "title_en": "Easier online shopping across the region",
+    "summary_sq": "Shqipëria ratifikoi në korrik 2025 vendimin e CEFTA-s nr. 2/2024 për lehtësimin e tregtisë elektronike, pjesë e Tregut të Përbashkët Rajonal dhe e Planit të Rritjes.",
+    "summary_en": "In July 2025 Albania ratified CEFTA Joint Committee Decision 2/2024 on facilitating e-commerce, part of the Common Regional Market and the Growth Plan.",
+    "enables_sq": [
+      "Dyqanet online shqiptare mund të shesin më lehtë te klientët në vendet e CEFTA-s, me rregulla të përbashkëta për tregtinë elektronike.",
+      "Konsumatorët kanë rregulla më të qarta kur blejnë online nga rajoni."
+    ],
+    "enables_en": [
+      "Albanian online shops can sell more easily to customers in CEFTA countries under common e-commerce rules.",
+      "Consumers get clearer rules when buying online from the region."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 50/2025 \"Për ratifikimin e vendimit nr. 2/2024 të Komitetit të Përbashkët të CEFTA-s 'Për lehtësimin e tregtisë elektronike'\"",
+      "number": "50/2025",
+      "adopted": "2025-07-03",
+      "in_force": null,
+      "gazette": "Fletorja Zyrtare nr. 126/2025 (15.7.2025)",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Domestic ratification done; the date the decision took effect regionally was not confirmed. A companion CEFTA decision 4/2024 against unjustified geo-blocking exists; its Albanian ratification was not found.",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 50/2025",
+        "url": "https://qbz.gov.al/eli/ligj/2025/07/03/50",
+        "kind": "official"
+      },
+      {
+        "title": "CEFTA – legal documents",
+        "url": "https://cefta.int/legal-documents/",
+        "kind": "other"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cefta-travel-agencies-decision-6-2024",
+    "cluster": 6,
+    "chapters": [
+      30
+    ],
+    "areas": [
+      "tourism",
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "travellers"
+    ],
+    "title_sq": "Agjencitë turistike shqiptare punojnë më lehtë në rajon",
+    "title_en": "Albanian travel agencies and tour operators can work across the region more easily",
+    "summary_sq": "Me ligjin nr. 6/2026 Shqipëria ratifikoi vendimin e CEFTA-s nr. 6/2024 që lehtëson ofrimin e shërbimeve nga agjencitë e udhëtimit dhe operatorët turistikë në vendet CEFTA.",
+    "summary_en": "With Law 6/2026 Albania ratified CEFTA Decision 6/2024, which makes it easier for travel agencies and tour operators to provide services across CEFTA countries.",
+    "enables_sq": [
+      "Një agjenci turistike e licencuar në Shqipëri mund të ofrojë paketa dhe shërbime në vendet e tjera CEFTA me më pak licencime të dyfishta."
+    ],
+    "enables_en": [
+      "A travel agency licensed in Albania can offer packages and services in other CEFTA countries with less duplicate licensing."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 6/2026 \"Për ratifikimin e vendimit nr. 6/2024 të Komitetit të Përbashkët të CEFTA-s 'Për lehtësimin e tregtisë së shërbimeve të ofruara nga agjencitë e udhëtimit dhe operatorët turistikë'\"",
+      "number": "6/2026",
+      "adopted": "2026-01-28",
+      "in_force": "2026-02",
+      "gazette": "Fletorja Zyrtare nr. 34/2026 (12.2.2026)",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "In force domestically 15 days after publication (standard clause; text not checked for this law). Exact practical rules depend on the decision text, which was not read.",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 6/2026",
+        "url": "https://qbz.gov.al/eli/ligj/2026/01/28/6",
+        "kind": "official"
+      },
+      {
+        "title": "Kuvendi – regjistri i akteve (API publike)",
+        "url": "https://kuvendiapi.azurewebsites.net/api/aktet",
+        "kind": "official"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cefta-trips-decision-5-2024",
+    "cluster": 6,
+    "chapters": [
+      30,
+      7
+    ],
+    "areas": [
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "Mbrojtje më e njëtrajtshme e markave dhe patentave në rajon",
+    "title_en": "More uniform protection of trademarks and patents across the region",
+    "summary_sq": "Me ligjin nr. 5/2026 Shqipëria ratifikoi vendimin e CEFTA-s nr. 5/2024 për aspektet tregtare të të drejtave të pronësisë intelektuale.",
+    "summary_en": "With Law 5/2026 Albania ratified CEFTA Decision 5/2024 on trade-related aspects of intellectual property rights.",
+    "enables_sq": [
+      "Bizneset që eksportojnë në rajon mbështeten në standarde të përbashkëta për mbrojtjen e markave, patentave dhe të drejtave të autorit."
+    ],
+    "enables_en": [
+      "Businesses exporting in the region can rely on shared standards for protecting trademarks, patents and copyright."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 5/2026 \"Për ratifikimin e vendimit nr. 5/2024 të Komitetit të Përbashkët të CEFTA-s 'Për aspektet tregtare të të drejtave të pronësisë intelektuale'\"",
+      "number": "5/2026",
+      "adopted": "2026-01-28",
+      "in_force": "2026-02",
+      "gazette": "Fletorja Zyrtare nr. 28/2026 (6.2.2026)",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 5/2026",
+        "url": "https://qbz.gov.al/eli/ligj/2026/01/28/5",
+        "kind": "official"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Concrete effect depends on the decision text, not read."
+  },
+  {
+    "id": "cefta-ap7-dispute-settlement",
+    "cluster": 6,
+    "chapters": [
+      30
+    ],
+    "areas": [
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "investors"
+    ],
+    "title_sq": "CEFTA: gjykim i shpejtë i mosmarrëveshjeve tregtare ndërmjet shteteve",
+    "title_en": "CEFTA: a faster way to settle trade disputes between governments",
+    "summary_sq": "Protokolli Shtesë 7 krijon panele për zgjidhjen e mosmarrëveshjeve tregtare ndërmjet palëve CEFTA. Shqipëria e ratifikoi me ligjin nr. 38/2026.",
+    "summary_en": "Additional Protocol 7 sets up panels to settle trade disputes between CEFTA parties. Albania ratified it with Law 38/2026.",
+    "enables_sq": [
+      "Kur një vend i rajonit bllokon padrejtësisht mallrat shqiptare, Shqipëria mund ta çojë çështjen para një paneli me afate të përcaktuara, në vend të negociatave pa fund."
+    ],
+    "enables_en": [
+      "When a regional country unfairly blocks Albanian goods, Albania can take the case to a panel with fixed deadlines instead of open-ended talks."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 38/2026 \"Për ratifikimin e protokollit shtesë 7 për zgjidhjen e mosmarrëveshjeve ... CEFTA\"",
+      "number": "38/2026",
+      "adopted": "2026-04-16",
+      "in_force": "2026-05",
+      "gazette": "Fletorja Zyrtare nr. 97/2026 (11.5.2026)",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Domestic law in force 15 days after publication. The protocol's regional entry into force (needs enough ratifications) was not confirmed.",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 38/2026",
+        "url": "https://qbz.gov.al/eli/ligj/2026/04/16/38",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania Report 2026 (SWD(2026) 690)",
+        "url": "https://enlargement.ec.europa.eu/albania-report-2026_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "turkiye-fta-rules-of-origin-2026",
+    "cluster": 6,
+    "chapters": [
+      30,
+      29
+    ],
+    "areas": [
+      "business",
+      "tax-customs"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Rregulla të reja origjine për tregtinë pa doganë me Turqinë",
+    "title_en": "New rules of origin for duty-free trade with Türkiye",
+    "summary_sq": "Ligji nr. 33/2026 ratifikon vendimin 1/2025 të Komitetit të Përbashkët Shqipëri–Turqi që zëvendëson Protokollin II të marrëveshjes së tregtisë së lirë për 'produktet origjinuese' dhe bashkëpunimin administrativ.",
+    "summary_en": "Law 33/2026 ratifies Albania–Türkiye Joint Committee Decision 1/2025, replacing Protocol II of the free trade agreement on 'originating products' and administrative cooperation.",
+    "enables_sq": [
+      "Prodhuesit shqiptarë që eksportojnë në Turqi (ose përdorin lëndë të para turke) kanë rregulla të përditësuara për të provuar që malli është 'shqiptar' dhe të përfitojnë tarifë zero."
+    ],
+    "enables_en": [
+      "Albanian producers exporting to Türkiye (or using Turkish inputs) get updated rules to prove goods are 'Albanian' and qualify for zero duty."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 33/2026 \"Për ratifikimin e vendimit nr. 1/2025 të Komitetit të Përbashkët ... Shqipëri–Turqi ... duke zëvendësuar protokollin II\"",
+      "number": "33/2026",
+      "adopted": "2026-04-02",
+      "in_force": "2026-05",
+      "gazette": "Fletorja Zyrtare nr. 82/2026 (20.4.2026)",
+      "eu_act": "Pan-Euro-Mediterranean rules of origin (likely the revised PEM rules; not confirmed in text)"
+    },
+    "status": "in_force",
+    "status_note": "Whether the new Protocol II follows the revised PEM rules was not confirmed from the text.",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 33/2026",
+        "url": "https://qbz.gov.al/eli/ligj/2026/04/02/33",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania Report 2026 (SWD(2026) 690)",
+        "url": "https://enlargement.ec.europa.eu/albania-report-2026_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "common-transit-convention-accession",
+    "cluster": 3,
+    "chapters": [
+      29,
+      30
+    ],
+    "areas": [
+      "tax-customs",
+      "business",
+      "transport"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Një deklaratë tranziti dhe një garanci për kamionët deri në BE",
+    "title_en": "One transit declaration and one guarantee for trucks all the way into the EU",
+    "summary_sq": "Qeveria depozitoi në Kuvend (11.12.2026) projektligjet për aderimin në Konventën për Procedurën e Tranzitit të Përbashkët (Interlaken, 1987; sistemi NCTS) dhe në Konventën për thjeshtimin e formaliteteve në tregtinë e mallrave (DAU/SAD). Relacioni thotë se aderimi përafron plotësisht me konventën (CELEX 21987A0813(01)).",
+    "summary_en": "On 11 Dec 2026 the government sent Parliament draft laws to join the Common Transit Convention (Interlaken 1987; the NCTS system) and the Convention on the simplification of formalities in trade in goods (the Single Administrative Document). The explanatory report says this fully aligns with the convention (CELEX 21987A0813(01)).",
+    "enables_sq": [
+      "Transportuesit dhe eksportuesit shqiptarë do të mund të lëvizin mallra nëpër BE, EFTA dhe vendet e tjera palë me një deklaratë tranziti dhe një garanci të vetme.",
+      "Më pak ndalesa dhe formalitete doganore në çdo kufi, më pak kosto dhe kohë transporti."
+    ],
+    "enables_en": [
+      "Albanian hauliers and exporters will be able to move goods across the EU, EFTA and other parties with a single transit declaration and a single guarantee.",
+      "Fewer customs stops and formalities at each border, cutting cost and transit time."
+    ],
+    "law": {
+      "name_sq": "Projektligj \"Për aderimin e Republikës së Shqipërisë në Konventën për procedurën e tranzitit të përbashkët\" + Projektligj \"Për aderimin ... në Konventën 'Mbi thjeshtimin e formaliteteve në tregtinë e mallrave'\"",
+      "number": null,
+      "adopted": null,
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Convention on a common transit procedure of 20 May 1987 (OJ L 226, 13.8.1987); Convention on the simplification of formalities in trade in goods (SAD)"
+    },
+    "status": "in_parliament",
+    "status_note": "Deposited in Parliament 11.12.2026. After the law, accession takes effect on the first day of the second month after Albania deposits its instrument, following an invitation by the EU–CTC Joint Committee; practical use also needs NCTS connection.",
+    "sources": [
+      {
+        "title": "Kuvendi – regjistri i akteve (API publike)",
+        "url": "https://kuvendiapi.azurewebsites.net/api/aktet",
+        "kind": "official"
+      },
+      {
+        "title": "Kuvendi – Relacion, projektligji për aderimin në Konventën e Tranzitit të Përbashkët (PDF)",
+        "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202612141120205329RELACION%20-%20ADERIM%20-%20TRANZITI%20I%20PERBASHKET.pdf",
+        "kind": "official"
+      }
+    ],
+    "confidence": "high",
+    "notes": "Customs is Chapter 29 (cluster 3); included here because it is the biggest pending external-trade change. Lead may move it."
+  },
+  {
+    "id": "fdi-screening-regulation-2026",
+    "cluster": 6,
+    "chapters": [
+      30,
+      4
+    ],
+    "areas": [
+      "business",
+      "security"
+    ],
+    "who": [
+      "investors",
+      "businesses"
+    ],
+    "title_sq": "Kontroll i investimeve të huaja në infrastrukturë dhe teknologji kritike",
+    "title_en": "Screening of foreign investment in critical infrastructure and technology",
+    "summary_sq": "VKM nr. 226/2026 miraton rregulloren për vlerësimin dhe shqyrtimin e investimeve të huaja direkte që prekin infrastrukturën kritike, teknologjinë kritike, mallrat me përdorim të dyfishtë, të dhënat kritike, informacionin e ndjeshëm ose lirinë e medias, pas ndryshimit të ligjit për investimet e huaja në korrik 2025.",
+    "summary_en": "Government Decision 226/2026 adopts the procedure for screening foreign direct investment touching critical infrastructure, critical technology, dual-use goods, critical data, sensitive information or media freedom, following a July 2025 amendment to the foreign investment law.",
+    "enables_sq": [
+      "Investitorët e huaj në sektorë të ndjeshëm kanë një procedurë të shkruar dhe afate për miratim, si në BE.",
+      "Shteti mund të ndalojë blerje që rrezikojnë sigurinë, si shtetet e BE-së."
+    ],
+    "enables_en": [
+      "Foreign investors in sensitive sectors get a written procedure and timelines for approval, as in the EU.",
+      "The state can block takeovers that threaten security, like EU member states."
+    ],
+    "law": {
+      "name_sq": "VKM nr. 226, datë 1.4.2026 \"Për miratimin e rregullores 'Për procedurat për vlerësimin dhe shqyrtimin e investimeve të huaja direkte ...'\"",
+      "number": "VKM 226/2026",
+      "adopted": "2026-04-01",
+      "in_force": "2026-04-07",
+      "gazette": "Fletorja Zyrtare nr. 70/2026 (7.4.2026)",
+      "eu_act": "Regulation (EU) 2019/452 (FDI screening) – the Commission 2026 report asks Albania to align with the new 2026 EU screening rules"
+    },
+    "status": "in_force",
+    "status_note": "Entry into force assumed on publication (typical for VKMs; not checked). The amending foreign-investment law of July 2025 was not located in QBZ.",
+    "sources": [
+      {
+        "title": "qbz.gov.al – VKM 226/2026",
+        "url": "https://qbz.gov.al/eli/vendim/2026/04/01/226",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania Report 2026 (SWD(2026) 690)",
+        "url": "https://enlargement.ec.europa.eu/albania-report-2026_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "sanctions-law-restrictive-measures",
+    "cluster": 6,
+    "chapters": [
+      31
+    ],
+    "areas": [
+      "security",
+      "finance",
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "public-sector"
+    ],
+    "title_sq": "Sanksionet e BE-së zbatohen menjëherë në Shqipëri",
+    "title_en": "EU sanctions apply immediately in Albania",
+    "summary_sq": "Ligji nr. 72/2019 për masat shtrënguese ndërkombëtare, i ndryshuar me ligjin nr. 101/2023, lejon Shqipërinë të zbatojë sanksionet e OKB-së dhe BE-së, përfshirë ngrirjen e menjëhershme të aseteve pa akt të veçantë kombëtar. Shqipëria është plotësisht e përafruar me PJSP-në, përfshirë sanksionet ndaj Rusisë dhe Bjellorusisë.",
+    "summary_en": "Law 72/2019 on international restrictive measures, amended by Law 101/2023, lets Albania apply UN and EU sanctions, including immediate asset freezes without a separate national act. Albania is fully aligned with EU foreign policy (CFSP), including the Russia and Belarus sanctions.",
+    "enables_sq": [
+      "Bankat dhe bizneset shqiptare zbatojnë të njëjtat lista sanksionesh si në BE, gjë që thjeshton punën me partnerë dhe banka evropiane.",
+      "Asetet e personave të sanksionuar ngrihen 'pa vonesë dhe pa njoftim paraprak'; gjobat 50 000–10 000 000 lekë."
+    ],
+    "enables_en": [
+      "Albanian banks and businesses apply the same sanctions lists as the EU, which makes working with European partners and banks simpler.",
+      "Assets of listed persons are frozen 'without delay and without prior notice'; fines run from 50,000 to 10,000,000 lek."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 72/2019 \"Për masat shtrënguese ndërkombëtare në Republikën e Shqipërisë\", i ndryshuar me ligjin nr. 101/2023",
+      "number": "72/2019; 101/2023",
+      "adopted": "2019-10-17",
+      "in_force": "2019-11",
+      "gazette": "Fletorja Zyrtare nr. 150/2019 (7.11.2019); ndryshimi: FZ nr. 1/2024 (3.1.2024)",
+      "eu_act": "EU CFSP restrictive measures (Council decisions and regulations under Art. 29 TEU / 215 TFEU)"
+    },
+    "status": "in_force",
+    "status_note": "Committee on International Restrictive Measures (KMSHN) rules adopted March 2026; measures are listed by amending VKM 1128/2020.",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 72/2019",
+        "url": "https://qbz.gov.al/eli/ligj/2019/10/17/72",
+        "kind": "official"
+      },
+      {
+        "title": "qbz.gov.al – Ligji 101/2023",
+        "url": "https://qbz.gov.al/eli/ligj/2023/12/14/101",
+        "kind": "official"
+      },
+      {
+        "title": "MFA – Law 72/2019 consolidated English translation (PDF)",
+        "url": "https://punetejashtme.gov.al/wp-content/uploads/2025/07/Ligj-2019-10-17-72-i-perditesuar-1-EN.-.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania Report 2026 (SWD(2026) 690)",
+        "url": "https://enlargement.ec.europa.eu/albania-report-2026_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "An obligation rather than a new freedom; kept because it is the core Chapter 31 law and affects every bank and exporter."
+  },
+  {
+    "id": "dual-use-export-control-2026",
+    "cluster": 6,
+    "chapters": [
+      31,
+      30
+    ],
+    "areas": [
+      "security",
+      "business"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Eksporti i mallrave me përdorim të dyfishtë sipas rregullave të BE-së",
+    "title_en": "Export of dual-use goods under EU rules",
+    "summary_sq": "Ligji nr. 29/2026 ndryshon ligjin nr. 46/2018 për kontrollin e transferimeve të mallrave ushtarake dhe me përdorim të dyfishtë, duke krijuar një sistem të vetëm të përafruar me acquis (Rregullorja (BE) 2021/821, përfshirë artikujt e mbikëqyrjes kibernetike). Lista e BE-së e mallrave me përdorim të dyfishtë u miratua me VKM nr. 376/2026.",
+    "summary_en": "Law 29/2026 amends Law 46/2018 on control of transfers of military and dual-use goods, creating one system aligned with the EU acquis (Regulation (EU) 2021/821, incl. cyber-surveillance items). The EU dual-use list was adopted by Decision 376/2026.",
+    "enables_sq": [
+      "Eksportuesit e teknologjive (p.sh. elektronikë, softuer, kimikate) aplikojnë për licenca te AKSHE sipas të njëjtës listë dhe kritereve si në BE, nëpërmjet e-Albania.",
+      "Firmat e BE-së mund të punojnë me furnizues shqiptarë me më pak pasiguri për kontrollin e eksporteve."
+    ],
+    "enables_en": [
+      "Exporters of technology (e.g. electronics, software, chemicals) apply to AKSHE for licences under the same list and criteria as in the EU, via e-Albania.",
+      "EU firms can source from Albanian suppliers with less export-control uncertainty."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 29/2026 \"Për disa ndryshime dhe shtesa në ligjin nr. 46/2018 'Për kontrollin shtetëror të transferimeve ndërkombëtare të mallrave ushtarake dhe të artikujve e teknologjive me përdorim të dyfishtë'\"",
+      "number": "29/2026",
+      "adopted": "2026-03-05",
+      "in_force": "2026-04",
+      "gazette": "Fletorja Zyrtare nr. 64/2026 (27.3.2026)",
+      "eu_act": "Regulation (EU) 2021/821 (dual-use export controls)"
+    },
+    "status": "in_force",
+    "status_note": "In force 15 days after publication (Art. 18). Lists: VKM 596/2025 amended by VKM 376/2026 (FZ 110/2026). A risk-assessment instruction (Udhëzim 9648-2, 10.11.2026) followed.",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 29/2026",
+        "url": "https://qbz.gov.al/eli/ligj/2026/03/05/29",
+        "kind": "official"
+      },
+      {
+        "title": "qbz.gov.al – VKM 376/2026",
+        "url": "https://qbz.gov.al/eli/vendim/2026/05/25/376",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania Report 2026 (SWD(2026) 690)",
+        "url": "https://enlargement.ec.europa.eu/albania-report-2026_en",
+        "kind": "eu"
+      },
+      {
+        "title": "AKSHE – legislation",
+        "url": "https://www.akshe.gov.al/legjislacioni-draft/",
+        "kind": "official"
+      }
+    ],
+    "confidence": "high",
+    "notes": "EU act named from the 2025 draft's explanatory report (konsultimipublik RENJK 846); the final law text was not checked for the CELEX reference."
+  },
+  {
+    "id": "firearms-import-export-transit-2026",
+    "cluster": 6,
+    "chapters": [
+      31,
+      24
+    ],
+    "areas": [
+      "security",
+      "business"
+    ],
+    "who": [
+      "businesses",
+      "citizens"
+    ],
+    "title_sq": "Ligj i ri për importin, eksportin dhe tranzitin e armëve të zjarrit",
+    "title_en": "New law on import, export and transit of firearms",
+    "summary_sq": "Ligji nr. 13/2026 rregullon importin, eksportin dhe tranzitin e armëve të zjarrit, pjesëve kryesore dhe municioneve, me licencim nga AKSHE nëpërmjet e-Albania. Komisioni e vlerëson të përafruar me acquis dhe Protokollin e OKB-së për armët e zjarrit.",
+    "summary_en": "Law 13/2026 governs import, export and transit of firearms, their essential components and ammunition, with licensing by AKSHE through e-Albania. The Commission rates it aligned with the EU acquis and the UN Firearms Protocol.",
+    "enables_sq": [
+      "Gjuetarët, sportistët dhe tregtarët e licencuar kanë një procedurë të qartë online për të importuar ose eksportuar armë dhe municione.",
+      "Më shumë gjurmueshmëri e armëve, gjë që ndihmon luftën kundër trafikut."
+    ],
+    "enables_en": [
+      "Licensed hunters, sport shooters and dealers get a clear online procedure to import or export firearms and ammunition.",
+      "Better traceability of weapons, helping fight trafficking."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 13/2026 \"Për importin, eksportin dhe transitin e armëve të zjarrit, të komponentëve të tyre kryesorë dhe të municioneve\"",
+      "number": "13/2026",
+      "adopted": "2026-01-28",
+      "in_force": "2026-03",
+      "gazette": "Fletorja Zyrtare nr. 37/2026 (16.2.2026)",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "In force 15 days after publication (Art. 38).",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 13/2026",
+        "url": "https://qbz.gov.al/eli/ligj/2026/01/28/13",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania Report 2026 (SWD(2026) 690)",
+        "url": "https://enlargement.ec.europa.eu/albania-report-2026_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "The specific EU act (likely Regulation (EU) No 258/2012) was not named in the law text read; eu_act left null."
+  },
+  {
+    "id": "eu-security-defence-partnership-epf",
+    "cluster": 6,
+    "chapters": [
+      31
+    ],
+    "areas": [
+      "security"
+    ],
+    "who": [
+      "public-sector"
+    ],
+    "title_sq": "Partneriteti BE–Shqipëri për sigurinë dhe mbrojtjen dhe fondet e EPF",
+    "title_en": "EU–Albania security and defence partnership and Peace Facility funding",
+    "summary_sq": "Shqipëria ka një Partneritet Sigurie dhe Mbrojtjeje me BE-në (nënshkruar fund 2024) dhe ka marrë rreth 49 milionë euro nga Instrumenti Evropian për Paqen që nga 2024 (13 mln në 2024, 15 mln në 2025, rreth 21 mln në 2026). Merr pjesë në EUFOR Althea, EUNAVFOR Aspides dhe në Grupin Luftarak të BE-së.",
+    "summary_en": "Albania has a Security and Defence Partnership with the EU (signed late 2024) and has received about €49 million from the European Peace Facility since 2024 (€13m in 2024, €15m in 2025, about €21m in 2026). It takes part in EUFOR Althea, EUNAVFOR Aspides and an EU Battlegroup.",
+    "enables_sq": [
+      "Forcat e Armatosura marrin pajisje të financuara nga BE dhe stërviten me ushtritë e BE-së."
+    ],
+    "enables_en": [
+      "The Armed Forces receive EU-funded equipment and train alongside EU militaries."
+    ],
+    "law": {
+      "name_sq": "Partneriteti BE–Shqipëri për Sigurinë dhe Mbrojtjen (jo ligj); Vendimi (PPSP) 2025/1562 i Këshillit (EPF 2025)",
+      "number": null,
+      "adopted": "2024-11",
+      "in_force": null,
+      "gazette": null,
+      "eu_act": "Council Decision (CFSP) 2025/1562 (EPF assistance measure 2025)"
+    },
+    "status": "in_force",
+    "status_note": "Signing date: EEAS text dated 18.11.2024; Commission reports say December 2024 – unresolved. The 2026 tranche (~€21m) is derived from the €49m total.",
+    "sources": [
+      {
+        "title": "EEAS – EU–Albania Security and Defence Partnership (PDF)",
+        "url": "https://www.eeas.europa.eu/sites/default/files/documents/2024/EU-AL%20Security%20and%20Defence%20Partnership_online.pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "Council doc 10257/25 – EPF measure for Albania",
+        "url": "https://data.consilium.europa.eu/doc/document/ST-10257-2025-INIT/en/pdf",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania Report 2026 (SWD(2026) 690)",
+        "url": "https://enlargement.ec.europa.eu/albania-report-2026_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "Not a law; included as a Chapter 31 agreement. Low citizen impact."
+  },
+  {
+    "id": "growth-plan-reform-growth-facility",
+    "cluster": 0,
+    "chapters": [],
+    "areas": [
+      "finance",
+      "public-admin"
+    ],
+    "who": [
+      "citizens",
+      "businesses",
+      "public-sector"
+    ],
+    "title_sq": "Plani i Rritjes: deri në 922 milionë euro nga BE për reforma",
+    "title_en": "Growth Plan: up to €922 million from the EU for reforms",
+    "summary_sq": "Me ligjet nr. 18/2025 dhe 19/2025 Shqipëria ratifikoi marrëveshjen e huas dhe marrëveshjen e facilitetit të Instrumentit për Reformë dhe Rritje për Ballkanin Perëndimor. BE paguan çdo gjashtë muaj kur përmbushen hapat e Agjendës së Reformave (miratuar nga Komisioni më 23.10.2024). Deri më 4.12.2026 janë liruar 398.5 milionë euro nga 922.1 milionë.",
+    "summary_en": "With Laws 18/2025 and 19/2025 Albania ratified the loan and facility agreements of the Reform and Growth Facility for the Western Balkans. The EU pays every six months when Reform Agenda steps (approved by the Commission on 23 Oct 2024) are met. By 4 Dec 2026, €398.5 million of €922.1 million had been released.",
+    "enables_sq": [
+      "Para të BE-së për buxhetin dhe për investime (rrugë, energji, digjitalizim) nëpërmjet Kornizës së Investimeve për Ballkanin Perëndimor (WBIF).",
+      "Reforma të lidhura me tregun e vetëm të BE-së: SEPA, korridore të gjelbra doganore, tregti elektronike, roaming."
+    ],
+    "enables_en": [
+      "EU money for the budget and for investment (roads, energy, digital) through the Western Balkans Investment Framework (WBIF).",
+      "Reforms tied to EU single-market access: SEPA, customs green lanes, e-commerce, roaming."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 18/2025 (marrëveshja e huas) dhe Ligji nr. 19/2025 (marrëveshja e facilitetit) për Instrumentin për Reformë dhe Rritje për Ballkanin Perëndimor",
+      "number": "18/2025; 19/2025",
+      "adopted": "2025-03-13",
+      "in_force": "2025-03",
+      "gazette": "Fletorja Zyrtare nr. 53/2025 (17.3.2025)",
+      "eu_act": "Regulation (EU) 2024/1449 (Reform and Growth Facility for the Western Balkans)"
+    },
+    "status": "in_force",
+    "status_note": "Payments so far: €64.5m pre-financing (Mar 2025), €99.3m (Oct 2025), €49m (20 May 2026), €185.7m (4 Dec 2026). Commission: 33 of 66 steps due by Dec 2025 completed.",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 18/2025",
+        "url": "https://qbz.gov.al/eli/ligj/2025/03/13/18",
+        "kind": "official"
+      },
+      {
+        "title": "qbz.gov.al – Ligji 19/2025",
+        "url": "https://qbz.gov.al/eli/ligj/2025/03/13/19",
+        "kind": "official"
+      },
+      {
+        "title": "Commission – almost €338 million released (4.12.2026)",
+        "url": "https://enlargement.ec.europa.eu/news/almost-eur338-million-released-albania-montenegro-and-north-macedonia-under-eu-growth-plan-western-2026-12-04_en",
+        "kind": "eu"
+      },
+      {
+        "title": "Commission – €158.9 million released (20.5.2026)",
+        "url": "https://enlargement.ec.europa.eu/news/commission-releases-eu1589-million-albania-montenegro-and-north-macedonia-under-eu-growth-plan-2026-05-20_en",
+        "kind": "eu"
+      },
+      {
+        "title": "WeBalkans – Albania receives €64.5 million pre-financing",
+        "url": "https://webalkans.eu/en/albania-receives-e64-5-million-in-pre-financing-under-the-growth-plan/",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "The 66-step figure comes from the 2026 report summary (secondary). The €99.3m amount is from secondary sources and matches the €212.8m total."
+  },
+  {
+    "id": "sepa-membership",
+    "cluster": 0,
+    "chapters": [],
+    "areas": [
+      "finance",
+      "consumer"
+    ],
+    "who": [
+      "citizens",
+      "businesses",
+      "consumers"
+    ],
+    "title_sq": "Transferta në euro me BE-në: maksimumi 2 euro, të nesërmen",
+    "title_en": "Euro transfers with the EU: max €2, next business day",
+    "summary_sq": "Këshilli i Pagesave Evropiane pranoi Shqipërinë në zonën SEPA më 21.11.2024; transfertat SEPA nisën në tetor 2025 me 27 ofrues pagesash. Banka e Shqipërisë vendosi tavan tarifash. Ligjet nr. 102/2026 dhe 108/2026 përditësojnë ligjin për sistemin e pagesave dhe për shërbimet e pagesave (PSD2).",
+    "summary_en": "The European Payments Council admitted Albania to the SEPA area on 21 Nov 2024; SEPA transfers started in October 2025 with 27 payment providers. The Bank of Albania capped fees. Laws 102/2026 and 108/2026 update the payment-system and payment-services (PSD2) laws.",
+    "enables_sq": [
+      "Dërgon deri në 20 000 euro në një vend SEPA për maksimumi 2 euro (më parë 10–40 euro për 1 000 euro); marrja kushton maksimumi 3 euro.",
+      "Paratë mbërrijnë ditën e nesërme të punës, jo pas 3–4 ditësh; emigrantët dhe familjet kursejnë në remitanca."
+    ],
+    "enables_en": [
+      "You can send up to €20,000 to a SEPA country for at most €2 (previously €10–40 per €1,000); receiving costs at most €3.",
+      "Money arrives the next business day instead of 3–4 days; emigrants and families save on remittances."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 55/2020 \"Për shërbimet e pagesave\" (ndryshuar me ligjin nr. 108/2026); Ligji nr. 102/2026 (ndryshim i ligjit nr. 133/2013 \"Për sistemin e pagesave\")",
+      "number": "55/2020; 102/2026; 108/2026",
+      "adopted": "2020-04-30",
+      "in_force": "2025-10",
+      "gazette": "FZ nr. 231/2026 (28.10.2026) për 102/2026; FZ nr. 235/2026 (2.11.2026) për 108/2026",
+      "eu_act": "Directive (EU) 2015/2366 (PSD2); Regulation (EU) 260/2012 (SEPA)"
+    },
+    "status": "in_force",
+    "status_note": "SEPA Instant (the Bank of Albania's TIPS-based instant system) was due by November 2026; launch not confirmed.",
+    "sources": [
+      {
+        "title": "EU Delegation – Albania joins SEPA: sending money just got cheaper and faster",
+        "url": "https://www.eeas.europa.eu/delegations/albania/albania-joins-sepa-sending-money-and-albania-just-got-cheaper-and-faster_en",
+        "kind": "eu"
+      },
+      {
+        "title": "Bank of Albania – SEPA press release",
+        "url": "https://www.bankofalbania.org/Press/Press_Releases/SEPA_Commercial_banks_in_Albania_submit_applications_cross-border_transactions_starts_as_of_October_2025.html",
+        "kind": "official"
+      },
+      {
+        "title": "qbz.gov.al – Ligji 102/2026",
+        "url": "https://qbz.gov.al/eli/ligj/2026/10/09/102",
+        "kind": "official"
+      },
+      {
+        "title": "qbz.gov.al – Ligji 108/2026",
+        "url": "https://qbz.gov.al/eli/ligj/2026/10/22/108",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania Report 2026 (SWD(2026) 690)",
+        "url": "https://enlargement.ec.europa.eu/albania-report-2026_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high",
+    "notes": "'in_force' = SEPA operational start. Law 55/2020 adoption date 30.4.2020 is from the Bank of Albania page (medium)."
+  },
+  {
+    "id": "horizon-europe-association",
+    "cluster": 0,
+    "chapters": [],
+    "areas": [
+      "education"
+    ],
+    "who": [
+      "students",
+      "businesses",
+      "public-sector"
+    ],
+    "title_sq": "Shqipëria në programin e BE-së Horizont Evropa",
+    "title_en": "Albania takes part in the EU's Horizon Europe research programme",
+    "summary_sq": "Me ligjin nr. 47/2022 Shqipëria ratifikoi marrëveshjen me BE-në për pjesëmarrjen në programin Horizont Evropa.",
+    "summary_en": "With Law 47/2022 Albania ratified its agreement with the EU to take part in Horizon Europe research programme.",
+    "enables_sq": [
+      "Studiuesit, universitetet dhe firmat në Shqipëri aplikojnë për grante Horizont Evropa me të njëjtat kushte si në BE.",
+      "2025 ishte viti më i mirë: 15 grante, 3.78 milionë euro (raporti 2026)."
+    ],
+    "enables_en": [
+      "Researchers, universities and companies in Albania can apply for Horizon Europe grants on the same terms as EU applicants.",
+      "2025 was the best year yet: 15 grants, €3.78m (Commission 2026 report)."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 47/2022 për ratifikimin e marrëveshjes për pjesëmarrjen e Shqipërisë në programin Horizont Evropa",
+      "number": "47/2022",
+      "adopted": "2022-04-28",
+      "in_force": "2021-01-01",
+      "gazette": "Fletorja Zyrtare nr. 70/2022 (12.5.2022)",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Association agreement signed 10.2.2022, in force 30.5.2022, applies retroactively from 1.1.2021.",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 47/2022",
+        "url": "https://qbz.gov.al/eli/ligj/2022/04/28/47",
+        "kind": "official"
+      },
+      {
+        "title": "Commission – Albania completes Western Balkans association to Horizon Europe",
+        "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/albania-completes-western-balkans-association-horizon-europe-2022-02-10_en",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania Report 2026 (SWD(2026) 690)",
+        "url": "https://enlargement.ec.europa.eu/albania-report-2026_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "creative-europe",
+    "cluster": 0,
+    "chapters": [],
+    "areas": [
+      "education"
+    ],
+    "who": [
+      "citizens",
+      "businesses"
+    ],
+    "title_sq": "Shqipëria në programin e BE-së Evropa Krijuese (2021-2027)",
+    "title_en": "Albania takes part in the EU's Creative Europe programme",
+    "summary_sq": "Me ligjin nr. 22/2022 Shqipëria ratifikoi marrëveshjen me BE-në për pjesëmarrjen në programin Evropa Krijuese (2021-2027).",
+    "summary_en": "With Law 22/2022 Albania ratified its agreement with the EU to take part in Creative Europe programme.",
+    "enables_sq": [
+      "Artistët, organizatat kulturore dhe producentët shqiptarë të filmit/TV aplikojnë për fonde Evropa Krijuese (Kultura dhe MEDIA)."
+    ],
+    "enables_en": [
+      "Albanian artists, cultural organisations and film/TV producers can apply for Creative Europe Culture and MEDIA funding."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 22/2022 për ratifikimin e marrëveshjes për pjesëmarrjen e Shqipërisë në programin Evropa Krijuese (2021-2027)",
+      "number": "22/2022",
+      "adopted": "2022-03-10",
+      "in_force": "2021-01-01",
+      "gazette": "Fletorja Zyrtare nr. 48/2022 (30.3.2022)",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Full participation (Culture and MEDIA strands).",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 22/2022",
+        "url": "https://qbz.gov.al/eli/ligj/2022/03/10/22",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania Report 2026 (SWD(2026) 690)",
+        "url": "https://enlargement.ec.europa.eu/albania-report-2026_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "single-market-programme-sme",
+    "cluster": 0,
+    "chapters": [],
+    "areas": [
+      "business"
+    ],
+    "who": [
+      "businesses"
+    ],
+    "title_sq": "Shqipëria në programin e BE-së \"Programi i tregut të përbashkët për periudhën 2021-2027\"",
+    "title_en": "Albania takes part in the EU's Single Market Programme (SME strand)",
+    "summary_sq": "Me ligjin nr. 35/2024 Shqipëria ratifikoi marrëveshjen me BE-në për pjesëmarrjen në programin \"Programi i tregut të përbashkët për periudhën 2021-2027\".",
+    "summary_en": "With Law 35/2024 Albania ratified its agreement with the EU to take part in Single Market Programme (SME strand).",
+    "enables_sq": [
+      "NVM-të dhe organizatat e biznesit në Shqipëri marrin pjesë në thirrjet e BE-së për konkurrueshmërinë e NVM-ve dhe përdorin Rrjetin Enterprise Europe."
+    ],
+    "enables_en": [
+      "Albanian SMEs and business support organisations can join EU SME-competitiveness calls and use the Enterprise Europe Network for partners and advice."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 35/2024 për ratifikimin e marrëveshjes për pjesëmarrjen e Shqipërisë në programin \"Programi i tregut të përbashkët për periudhën 2021-2027\"",
+      "number": "35/2024",
+      "adopted": "2024-04-11",
+      "in_force": "2021-01-01",
+      "gazette": "Fletorja Zyrtare nr. 73/2024 (26.4.2024)",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Only the SME-competitiveness (ex-COSME) strand.",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 35/2024",
+        "url": "https://qbz.gov.al/eli/ligj/2024/04/11/35",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania Report 2026 (SWD(2026) 690)",
+        "url": "https://enlargement.ec.europa.eu/albania-report-2026_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "digital-europe-programme",
+    "cluster": 0,
+    "chapters": [],
+    "areas": [
+      "digital"
+    ],
+    "who": [
+      "businesses",
+      "students",
+      "public-sector"
+    ],
+    "title_sq": "Shqipëria në programin e BE-së \"Europa Digjitale\" (2021-2027)",
+    "title_en": "Albania takes part in the EU's Digital Europe Programme",
+    "summary_sq": "Me ligjin nr. 87/2023 Shqipëria ratifikoi marrëveshjen me BE-në për pjesëmarrjen në programin \"Europa Digjitale\" (2021-2027).",
+    "summary_en": "With Law 87/2023 Albania ratified its agreement with the EU to take part in Digital Europe Programme.",
+    "enables_sq": [
+      "Firmat, universitetet dhe institucionet shqiptare aplikojnë për fonde Europa Digjitale (IA, siguri kibernetike, aftësi digjitale)."
+    ],
+    "enables_en": [
+      "Albanian companies, universities and public bodies can apply for Digital Europe funding (AI, cybersecurity, digital skills); Albania's Safer Internet Centre is co-funded."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 87/2023 për ratifikimin e marrëveshjes për pjesëmarrjen e Shqipërisë në programin \"Europa Digjitale\" (2021-2027)",
+      "number": "87/2023",
+      "adopted": "2023-11-02",
+      "in_force": "2023-01-01",
+      "gazette": "Fletorja Zyrtare nr. 171/2023 (22.11.2023)",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Participation limited to Specific Objectives 1, 2, 4 and 5.",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 87/2023",
+        "url": "https://qbz.gov.al/eli/ligj/2023/11/02/87",
+        "kind": "official"
+      },
+      {
+        "title": "Commission – Digital Europe Programme opens to candidate countries (30.6.2023)",
+        "url": "https://enlargement.ec.europa.eu/news/digital-europe-programme-opens-candidate-countries-montenegro-north-macedonia-albania-and-serbia-2023-06-30_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "customs-programme",
+    "cluster": 0,
+    "chapters": [],
+    "areas": [
+      "tax-customs"
+    ],
+    "who": [
+      "public-sector",
+      "businesses"
+    ],
+    "title_sq": "Shqipëria në programin e BE-së \"Doganat\"",
+    "title_en": "Albania takes part in the EU's Customs programme",
+    "summary_sq": "Me ligjin nr. 32/2025 Shqipëria ratifikoi marrëveshjen me BE-në për pjesëmarrjen në programin \"Doganat\".",
+    "summary_en": "With Law 32/2025 Albania ratified its agreement with the EU to take part in Customs programme.",
+    "enables_sq": [
+      "Doganierët shqiptarë marrin pjesë në trajnimet dhe ekipet e ekspertëve të BE-së, gjë që shpejton procedurat për tregtarët."
+    ],
+    "enables_en": [
+      "Albanian customs officers join EU training, expert teams and IT cooperation, which speeds up border procedures for traders."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 32/2025 për ratifikimin e marrëveshjes për pjesëmarrjen e Shqipërisë në programin \"Doganat\"",
+      "number": "32/2025",
+      "adopted": "2025-06-05",
+      "in_force": null,
+      "gazette": "Fletorja Zyrtare nr. 109/2025 (24.6.2025)",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Fiscalis 2021–2027 participation not confirmed (Fiscalis 2020 was ratified by Law 1/2015).",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 32/2025",
+        "url": "https://qbz.gov.al/eli/ligj/2025/06/05/32",
+        "kind": "official"
+      },
+      {
+        "title": "European Commission – Albania Report 2026 (SWD(2026) 690)",
+        "url": "https://enlargement.ec.europa.eu/albania-report-2026_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "civil-protection-mechanism",
+    "cluster": 0,
+    "chapters": [],
+    "areas": [
+      "security",
+      "environment"
+    ],
+    "who": [
+      "citizens",
+      "public-sector"
+    ],
+    "title_sq": "Shqipëria në programin e BE-së Mekanizmi i Mbrojtjes Civile të Bashkimit",
+    "title_en": "Albania takes part in the EU's Union Civil Protection Mechanism",
+    "summary_sq": "Me ligjin nr. 7/2023 Shqipëria ratifikoi marrëveshjen me BE-në për pjesëmarrjen në programin Mekanizmi i Mbrojtjes Civile të Bashkimit.",
+    "summary_en": "With Law 7/2023 Albania ratified its agreement with the EU to take part in Union Civil Protection Mechanism.",
+    "enables_sq": [
+      "Në fatkeqësi (tërmet, zjarre, përmbytje) Shqipëria kërkon ndihmë direkt nga BE dhe dërgon ekipe si shtet pjesëmarrës."
+    ],
+    "enables_en": [
+      "In a disaster (earthquake, fires, floods) Albania can request EU help directly and contribute teams as a full participating state."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 7/2023 për ratifikimin e marrëveshjes për pjesëmarrjen e Shqipërisë në programin Mekanizmi i Mbrojtjes Civile të Bashkimit",
+      "number": "7/2023",
+      "adopted": "2023-02-02",
+      "in_force": "2023-01-01",
+      "gazette": "Fletorja Zyrtare nr. 27/2023 (22.2.2023)",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "Agreement signed 18.11.2022 in Tirana.",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 7/2023",
+        "url": "https://qbz.gov.al/eli/ligj/2023/02/02/7",
+        "kind": "official"
+      },
+      {
+        "title": "Commission – Albania joins the EU Civil Protection Mechanism (18.11.2022)",
+        "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/albania-joins-eu-civil-protection-mechanism-2022-11-18_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "cerv-programme",
+    "cluster": 0,
+    "chapters": [],
+    "areas": [
+      "rights"
+    ],
+    "who": [
+      "citizens",
+      "public-sector"
+    ],
+    "title_sq": "Shqipëria në programin e BE-së \"Qytetarët, barazia, të drejtat dhe vlerat\"",
+    "title_en": "Albania takes part in the EU's Citizens, Equality, Rights and Values (CERV) programme",
+    "summary_sq": "Me ligjin nr. 45/2024 Shqipëria ratifikoi marrëveshjen me BE-në për pjesëmarrjen në programin \"Qytetarët, barazia, të drejtat dhe vlerat\".",
+    "summary_en": "With Law 45/2024 Albania ratified its agreement with the EU to take part in Citizens, Equality, Rights and Values (CERV) programme.",
+    "enables_sq": [
+      "OJF-të dhe bashkitë shqiptare aplikojnë për fonde të BE-së për barazinë, të drejtat dhe pjesëmarrjen qytetare."
+    ],
+    "enables_en": [
+      "Albanian NGOs and municipalities can apply for EU funding on equality, rights, remembrance and citizen participation."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 45/2024 për ratifikimin e marrëveshjes për pjesëmarrjen e Shqipërisë në programin \"Qytetarët, barazia, të drejtat dhe vlerat\"",
+      "number": "45/2024",
+      "adopted": "2024-05-09",
+      "in_force": "2023-01-01",
+      "gazette": "Fletorja Zyrtare nr. 88/2024 (25.5.2024)",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": "All strands except Union Values.",
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 45/2024",
+        "url": "https://qbz.gov.al/eli/ligj/2024/05/09/45",
+        "kind": "official"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "justice-programme",
+    "cluster": 0,
+    "chapters": [],
+    "areas": [
+      "justice"
+    ],
+    "who": [
+      "public-sector"
+    ],
+    "title_sq": "Shqipëria në programin e BE-së e drejtësisë",
+    "title_en": "Albania takes part in the EU's Justice programme",
+    "summary_sq": "Me ligjin nr. 65/2024 Shqipëria ratifikoi marrëveshjen me BE-në për pjesëmarrjen në programin e drejtësisë.",
+    "summary_en": "With Law 65/2024 Albania ratified its agreement with the EU to take part in Justice programme.",
+    "enables_sq": [
+      "Gjykatat, profesionistët ligjorë dhe OJF-të shqiptare marrin pjesë në projektet e BE-së për trajnim dhe bashkëpunim gjyqësor."
+    ],
+    "enables_en": [
+      "Albanian courts, legal professionals and NGOs can join EU judicial-training and cooperation projects."
+    ],
+    "law": {
+      "name_sq": "Ligji nr. 65/2024 për ratifikimin e marrëveshjes për pjesëmarrjen e Shqipërisë në programin e drejtësisë",
+      "number": "65/2024",
+      "adopted": "2024-07-04",
+      "in_force": "2023-01-01",
+      "gazette": "Fletorja Zyrtare nr. 127/2024 (26.7.2024)",
+      "eu_act": null
+    },
+    "status": "in_force",
+    "status_note": null,
+    "sources": [
+      {
+        "title": "qbz.gov.al – Ligji 65/2024",
+        "url": "https://qbz.gov.al/eli/ligj/2024/07/04/65",
+        "kind": "official"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "visa-free-schengen-ees-etias",
+    "cluster": 0,
+    "chapters": [],
+    "areas": [
+      "migration-travel"
+    ],
+    "who": [
+      "citizens",
+      "travellers"
+    ],
+    "title_sq": "Pa vizë në Schengen; EES tashmë aktiv, ETIAS së shpejti",
+    "title_en": "Visa-free to Schengen; EES now live, ETIAS coming",
+    "summary_sq": "Shqiptarët me pasaportë biometrike udhëtojnë pa vizë në zonën Schengen që nga dhjetori 2010 (deri në 90 ditë në 180). Që nga 12.10.2025 sistemi EES regjistron hyrje-daljet me gjurmë gishtash dhe foto (plotësisht nga 10.4.2026). ETIAS (autorizim online 20 euro, 3 vjet) nuk ka ende datë nisjeje të konfirmuar.",
+    "summary_en": "Albanians with biometric passports have travelled visa-free to the Schengen area since December 2010 (up to 90 days in 180). Since 12 Oct 2025 the EES records entries and exits with fingerprints and a photo (fully from 10 Apr 2026). ETIAS (a €20 online authorisation valid 3 years) has no confirmed start date yet.",
+    "enables_sq": [
+      "Mund të udhëtosh për turizëm, vizita ose biznes në BE deri në 90 ditë pa vizë.",
+      "Në kufi nuk vulosen më pasaportat: EES regjistron automatikisht hyrjet."
+    ],
+    "enables_en": [
+      "You can travel to the EU for tourism, visits or business for up to 90 days without a visa.",
+      "Passports are no longer stamped at the border: EES records entries automatically."
+    ],
+    "law": {
+      "name_sq": "Rregullorja (BE) nr. 1091/2010 (heqja e vizave për Shqipërinë); Rregullorja (BE) 2017/2226 (EES); Rregullorja (BE) 2018/1240 (ETIAS)",
+      "number": null,
+      "adopted": "2010-11-24",
+      "in_force": "2010-12-15",
+      "gazette": null,
+      "eu_act": "Regulation (EU) No 1091/2010; Regulation (EU) 2017/2226 (EES); Regulation (EU) 2018/1240 (ETIAS)"
+    },
+    "status": "in_force",
+    "status_note": "Visa suspension mechanism: Commission's 8th report (19.12.2025) found Albania still meets requirements but asked it to cut unfounded asylum claims and align visa policy (Albania removed visa waivers for Indonesia, Oman, Thailand in March 2026). ETIAS start date not announced; secondary sources point to 2027.",
+    "sources": [
+      {
+        "title": "Commission – Albania country page (milestones)",
+        "url": "https://enlargement.ec.europa.eu/countries/albania_en",
+        "kind": "eu"
+      },
+      {
+        "title": "Commission – Entry/Exit System",
+        "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania Report 2026 (SWD(2026) 690)",
+        "url": "https://enlargement.ec.europa.eu/albania-report-2026_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "EU law, not Albanian law. Regulation 1091/2010 number and dates from general knowledge; the Commission page confirms 'December 2010'. ETIAS fee €20 from secondary source."
+  },
+  {
+    "id": "roaming-western-balkans-eu",
+    "cluster": 0,
+    "chapters": [],
+    "areas": [
+      "digital",
+      "consumer",
+      "migration-travel"
+    ],
+    "who": [
+      "citizens",
+      "travellers",
+      "consumers"
+    ],
+    "title_sq": "Roaming falas në rajon; bisedimet për 'Roam Like at Home' me BE-në kanë nisur",
+    "title_en": "Free roaming in the region; talks to join EU 'Roam Like at Home' have started",
+    "summary_sq": "Që nga 1.7.2021 roamingu në Ballkanin Perëndimor kushton si në vend (marrëveshja rajonale e roamingut, 2019). Çmimet BE–Ballkan u ulën vullnetarisht nga 1.10.2023. Komisioni propozoi më 25.2.2026 bisedime dhe i hapi ato me Shqipërinë më 6.11.2026 për ta përfshirë në zonën e roamingut të BE-së.",
+    "summary_en": "Since 1 July 2021 roaming within the Western Balkans costs the same as at home (regional roaming agreement, 2019). EU–Western Balkans prices were cut voluntarily from 1 Oct 2023. The Commission proposed talks on 25 Feb 2026 and opened them with Albania on 6 Nov 2026 to bring it into the EU roaming area.",
+    "enables_sq": [
+      "Tani: telefonata, SMS dhe internet në Kosovë, Maqedoni të Veriut, Mal të Zi, Serbi, Bosnjë me çmimet e Shqipërisë.",
+      "Më vonë (pasi të përfundojë marrëveshja dhe Shqipëria të përafrojë rregullat): roaming si në shtëpi edhe në BE."
+    ],
+    "enables_en": [
+      "Now: calls, SMS and data in Kosovo, North Macedonia, Montenegro, Serbia and Bosnia at Albanian prices.",
+      "Later (once the agreement is concluded and Albania aligns its rules): roam like at home in the EU too."
+    ],
+    "law": {
+      "name_sq": "Marrëveshja Rajonale e Roamingut (Beograd, 4.4.2019); bisedimet BE–Shqipëri për zonën e roamingut të BE-së (hapur më 6.11.2026)",
+      "number": null,
+      "adopted": "2019-04-04",
+      "in_force": "2021-07-01",
+      "gazette": null,
+      "eu_act": "Regulation (EU) 2022/612 (roaming) – target of alignment"
+    },
+    "status": "in_force",
+    "status_note": "Regional free roaming in force; EU roaming integration is at negotiation stage (no agreement yet). Albania's domestic act approving the 2019 regional agreement was not found.",
+    "sources": [
+      {
+        "title": "Commission – Roaming policy page",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/roaming",
+        "kind": "eu"
+      },
+      {
+        "title": "European Commission – Albania Report 2026 (SWD(2026) 690)",
+        "url": "https://enlargement.ec.europa.eu/albania-report-2026_en",
+        "kind": "eu"
+      }
+    ],
+    "confidence": "medium",
+    "notes": "2019/2021 regional dates and 2023 EU-WB declaration from secondary sources; 2026 steps from the Commission roaming page."
+  }
+]

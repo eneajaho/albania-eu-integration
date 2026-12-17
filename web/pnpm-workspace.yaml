@@ -1,0 +1,11 @@
+packages:
+  - '.'
+
+# Supply-chain guard: nothing released in the last 6 days gets installed (minutes).
+minimumReleaseAge: 8640
+
+allowBuilds:
+  '@parcel/watcher': false
+  esbuild: true
+  lmdb: false
+  msgpackr-extract: false

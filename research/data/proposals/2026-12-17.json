@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-17",
+  "window": {
+    "since": "2026-12-12",
+    "to": "2026-12-17"
+  },
+  "eu_side": "11th EU-Albania intergovernmental conference, Brussels, 15 December 2026: chapters 7 (intellectual property law) and 13 (fisheries and aquaculture) provisionally closed; 6 of 33 now closed. No date yet for the next conference. Council pages returned 403 to the fetcher, so the sources are the EWB report (quoting the Council) and ATA, the Albanian state news agency.",
+  "patches": [],
+  "additions": [],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "title_sq": "Mbyllen kapitujt 7 dhe 13",
+      "title_en": "Chapters 7 and 13 closed",
+      "detail_sq": "IGC i njëmbëdhjetë (Bruksel) mbyll përkohësisht kapitujt 7 (e drejta e pronësisë intelektuale) dhe 13 (peshkimi dhe akuakultura): 6 nga 33.",
+      "detail_en": "Eleventh IGC (Brussels) provisionally closes chapters 7 (intellectual property law) and 13 (fisheries and aquaculture): 6 of 33 closed.",
+      "kind": "chapter-closed",
+      "sources": [
+        {
+          "title": "European Western Balkans – Albania closes two more chapters in EU accession talks (15.12.2026)",
+          "url": "https://europeanwesternbalkans.com/2026/12/15/albania-closes-two-more-chapters-in-eu-accession-talks/",
+          "kind": "media"
+        },
+        {
+          "title": "ATA – Albania's EU journey: provisional closure of chapters (15.12.2026)",
+          "url": "https://en.ata.gov.al/2026/12/15/albanias-eu-journey-from-opening-accession-talks-to-provisional-closure-of-chapters/",
+          "kind": "official"
+        },
+        {
+          "title": "BTA – Albania Closes Two More Chapters in EU Accession Talks",
+          "url": "https://www.bta.bg/en/news/balkans/1267718-albania-closes-two-more-chapters-in-eu-accession-talks",
+          "kind": "media"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "progress": {
+    "as_of": "2026-12-17",
+    "chapters_closed": [
+      7,
+      13,
+      20,
+      25,
+      26,
+      30
+    ],
+    "next_event_sq": "Konferenca e radhës ndërqeveritare ende pa datë; qeveria synon mbylljen e negociatave deri në fund të 2027.",
+    "next_event_en": "No date yet for the next intergovernmental conference; the government aims to close negotiations by the end of 2027."
+  },
+  "rejected": [],
+  "applied": "2026-12-17",
+  "applied_ids": "all"
+}

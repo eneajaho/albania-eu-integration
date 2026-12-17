@@ -1,0 +1,1803 @@
+[
+ {
+  "id": "2026-12-14-1",
+  "date": "2026-12-14",
+  "kind": "research",
+  "source": "187882b",
+  "added": [
+   {
+    "id": "digital-europe-programme",
+    "title_sq": "Shqipëria në programin e BE-së \"Europa Digjitale\" (2021-2027)",
+    "title_en": "Albania takes part in the EU's Digital Europe Programme"
+   },
+   {
+    "id": "single-market-programme-sme",
+    "title_sq": "Shqipëria në programin e BE-së \"Programi i tregut të përbashkët për periudhën 2021-2027\"",
+    "title_en": "Albania takes part in the EU's Single Market Programme (SME strand)"
+   },
+   {
+    "id": "horizon-europe-association",
+    "title_sq": "Shqipëria në programin e BE-së Horizont Evropa",
+    "title_en": "Albania takes part in the EU's Horizon Europe research programme"
+   },
+   {
+    "id": "cerv-programme",
+    "title_sq": "Shqipëria në programin e BE-së \"Qytetarët, barazia, të drejtat dhe vlerat\"",
+    "title_en": "Albania takes part in the EU's Citizens, Equality, Rights and Values (CERV) programme"
+   },
+   {
+    "id": "civil-protection-mechanism",
+    "title_sq": "Shqipëria në programin e BE-së Mekanizmi i Mbrojtjes Civile të Bashkimit",
+    "title_en": "Albania takes part in the EU's Union Civil Protection Mechanism"
+   },
+   {
+    "id": "creative-europe",
+    "title_sq": "Shqipëria në programin e BE-së Evropa Krijuese (2021-2027)",
+    "title_en": "Albania takes part in the EU's Creative Europe programme"
+   },
+   {
+    "id": "customs-programme",
+    "title_sq": "Shqipëria në programin e BE-së \"Doganat\"",
+    "title_en": "Albania takes part in the EU's Customs programme"
+   },
+   {
+    "id": "growth-plan-reform-growth-facility",
+    "title_sq": "Plani i Rritjes: deri në 922 milionë euro nga BE për reforma",
+    "title_en": "Growth Plan: up to €922 million from the EU for reforms"
+   },
+   {
+    "id": "justice-programme",
+    "title_sq": "Shqipëria në programin e BE-së e drejtësisë",
+    "title_en": "Albania takes part in the EU's Justice programme"
+   },
+   {
+    "id": "roaming-western-balkans-eu",
+    "title_sq": "Roaming falas në rajon; bisedimet për 'Roam Like at Home' me BE-në kanë nisur",
+    "title_en": "Free roaming in the region; talks to join EU 'Roam Like at Home' have started"
+   },
+   {
+    "id": "visa-free-schengen-ees-etias",
+    "title_sq": "Pa vizë në Schengen; EES tashmë aktiv, ETIAS së shpejti",
+    "title_en": "Visa-free to Schengen; EES now live, ETIAS coming"
+   },
+   {
+    "id": "foreigners-law-2025-single-permit",
+    "title_sq": "Leje pune e qëndrimi më e thjeshtë për të huajt; qytetarët e BE-së pa leje",
+    "title_en": "Easier work and residence permits for foreigners; EU citizens need no permit"
+   },
+   {
+    "id": "aml-amendments-2026-beneficial-owners",
+    "title_sq": "Kontrolle më të forta kundër pastrimit të parave dhe aksionerëve 'fasadë'",
+    "title_en": "Tighter anti-money-laundering checks and 'front' shareholders"
+   },
+   {
+    "id": "new-aml-cft-law-2026-eu-package",
+    "title_sq": "Ligj i ri kundër pastrimit të parave sipas paketës së re të BE-së, edhe për kriptoasetet",
+    "title_en": "New anti-money-laundering law based on the new EU package, crypto included"
+   },
+   {
+    "id": "concessions-ppp-law-2025",
+    "title_sq": "Koncesionet dhe PPP-të vetëm me konkurrim të hapur",
+    "title_en": "Concessions and PPPs only through open competition"
+   },
+   {
+    "id": "public-procurement-amendments-2026-draft",
+    "title_sq": "Ndryshime të reja në prokurim për përafrim të plotë me BE-në",
+    "title_en": "New procurement amendments for full EU alignment"
+   },
+   {
+    "id": "public-procurement-e-communication-2024",
+    "title_sq": "Tenderat publikë plotësisht elektronikë",
+    "title_en": "Fully electronic public tenders"
+   },
+   {
+    "id": "e-government-law-e-albania",
+    "title_sq": "Shërbimet publike online përmes e-Albania",
+    "title_en": "Public services online through e-Albania"
+   },
+   {
+    "id": "media-ownership-transparency-avms-2026",
+    "title_sq": "Kush zotëron televizionet: regjistër publik i pronësisë",
+    "title_en": "Who owns TV channels: a public media-ownership register"
+   },
+   {
+    "id": "gender-equality-law-2025",
+    "title_sq": "Ligji i ri për barazinë gjinore",
+    "title_en": "New Gender Equality Law"
+   },
+   {
+    "id": "alternative-family-care-children",
+    "title_sq": "Kujdes në familje për fëmijët pa prindër, në vend të institucioneve",
+    "title_en": "Family-based care for children without parental care"
+   },
+   {
+    "id": "anti-discrimination-law-amendments-2026",
+    "title_sq": "Mbrojtje më e gjerë nga diskriminimi",
+    "title_en": "Wider protection from discrimination"
+   },
+   {
+    "id": "asset-recovery-office-law",
+    "title_sq": "Zyra për gjurmimin e pasurive kriminale, edhe jashtë vendit",
+    "title_en": "An office to trace criminal assets, including abroad"
+   },
+   {
+    "id": "conflict-of-interest-law-2026",
+    "title_sq": "Ligj i ri për konfliktin e interesit të zyrtarëve",
+    "title_en": "New conflict-of-interest law for officials"
+   },
+   {
+    "id": "criminal-procedure-code-revision-draft",
+    "title_sq": "Rishikim i Kodit të Procedurës Penale",
+    "title_en": "Revision of the Criminal Procedure Code"
+   },
+   {
+    "id": "donations-sponsorships-law-draft",
+    "title_sq": "Regjistër publik për sponsorizimet e institucioneve",
+    "title_en": "A public register of sponsorships to public bodies"
+   },
+   {
+    "id": "journalists-defamation-criminal-code-2026",
+    "title_sq": "Gazetarët e regjistruar nuk ndiqen penalisht për shpifje; sulmet ndaj tyre dënohen më rëndë",
+    "title_en": "Registered journalists exempt from criminal defamation; attacks on journalists punished harder"
+   },
+   {
+    "id": "judicial-councils-asset-background-checks-2026",
+    "title_sq": "Kontroll i pasurisë dhe figurës edhe për anëtarët jomagjistratë të Këshillave",
+    "title_en": "Asset and background checks for lay members of the judicial councils"
+   },
+   {
+    "id": "lobbying-law-public-register",
+    "title_sq": "Lobimi bëhet i ligjshëm dhe publik",
+    "title_en": "Lobbying becomes legal, registered and public"
+   },
+   {
+    "id": "national-minorities-protection-law",
+    "title_sq": "Të drejtat e pakicave kombëtare dhe vetëdeklarimi",
+    "title_en": "National minority rights and self-identification"
+   },
+   {
+    "id": "personal-data-protection-gdpr",
+    "title_sq": "Mbrojtja e të dhënave personale si në BE (GDPR)",
+    "title_en": "GDPR-level protection of your personal data"
+   },
+   {
+    "id": "right-to-information-law",
+    "title_sq": "E drejta për të marrë dokumente publike",
+    "title_en": "The right to get public documents"
+   },
+   {
+    "id": "state-guaranteed-free-legal-aid",
+    "title_sq": "Ndihmë juridike falas nga shteti",
+    "title_en": "Free state-guaranteed legal aid"
+   },
+   {
+    "id": "violence-against-women-domestic-violence-law-2026",
+    "title_sq": "Mbrojtje më e mirë nga dhuna në familje, përfshirë dhunën online",
+    "title_en": "Better protection from domestic violence, including online abuse"
+   },
+   {
+    "id": "whistleblower-protection-law-2025",
+    "title_sq": "Mbrojtje e fortë për sinjalizuesit e korrupsionit",
+    "title_en": "Stronger protection for whistleblowers"
+   },
+   {
+    "id": "asylum-law-2021",
+    "title_sq": "Procedurë azili sipas standardeve të BE-së",
+    "title_en": "EU-standard asylum procedure"
+   },
+   {
+    "id": "border-control-law-2025",
+    "title_sq": "Kalim kufiri më i shpejtë: 'Një ndalesë – një kontroll'",
+    "title_en": "Faster border crossings: 'one stop – one check'"
+   },
+   {
+    "id": "criminal-code-2026-organised-crime-alignment",
+    "title_sq": "Kodi Penal përafrohet me BE-në për krimin e organizuar",
+    "title_en": "Criminal Code aligned with the EU on organised crime"
+   },
+   {
+    "id": "medical-industrial-cannabis-licences",
+    "title_sq": "Kultivim i licencuar i kanabisit për qëllime mjekësore dhe industriale",
+    "title_en": "Licensed cannabis growing for medical and industrial use"
+   },
+   {
+    "id": "passenger-data-api-pnr-law",
+    "title_sq": "Rregulla të qarta për të dhënat e pasagjerëve (API/PNR)",
+    "title_en": "Clear rules on passenger data (API/PNR)"
+   },
+   {
+    "id": "civil-service-law-reform-draft",
+    "title_sq": "Më shumë vende pune në administratë për kandidatë nga jashtë",
+    "title_en": "More civil-service jobs open to outside candidates"
+   },
+   {
+    "id": "diaspora-postal-vote",
+    "title_sq": "Shqiptarët jashtë vendit votojnë me postë",
+    "title_en": "Albanians abroad can vote by post"
+   },
+   {
+    "id": "political-party-financing-law-draft",
+    "title_sq": "Rregulla të reja për financimin e partive dhe reklamat politike online",
+    "title_en": "New rules on party funding and online political ads"
+   },
+   {
+    "id": "state-administration-organisation-reform",
+    "title_sq": "Agjencitë shtetërore me përgjegjësi më të qarta",
+    "title_en": "Clearer accountability for state agencies"
+   },
+   {
+    "id": "territorial-reform-46-municipalities",
+    "title_sq": "Harta e re e bashkive: nga 61 në 46",
+    "title_en": "New municipal map: 61 municipalities become 46"
+   },
+   {
+    "id": "cefta-recognition-qualifications",
+    "title_sq": "Njohja e kualifikimeve profesionale në rajonin CEFTA",
+    "title_en": "Recognition of professional qualifications across CEFTA"
+   },
+   {
+    "id": "professional-qualifications-draft",
+    "title_sq": "Projektligj për njohjen e kualifikimeve profesionale sipas BE-së",
+    "title_en": "Draft law on recognising professional qualifications EU-style"
+   },
+   {
+    "id": "social-security-agreements",
+    "title_sq": "Marrëveshje për sigurimet shoqërore me Italinë, Poloninë dhe vende të tjera",
+    "title_en": "Social security agreements with Italy, Poland and others"
+   },
+   {
+    "id": "services-law-42-2026",
+    "title_sq": "Ligji për lirinë e vendosjes dhe ofrimit të shërbimeve: miratim në heshtje dhe leje pa afat",
+    "title_en": "Freedom of establishment and services law: tacit approval and open-ended permits"
+   },
+   {
+    "id": "instant-payments-ipsa",
+    "title_sq": "Pagesa të menjëhershme 24/7 në lekë dhe euro (IPSA)",
+    "title_en": "24/7 instant payments in lek and euro (IPSA)"
+   },
+   {
+    "id": "open-banking-payment-services-2020",
+    "title_sq": "Open banking: aplikacione që paguajnë dhe shohin llogaritë e tua bankare",
+    "title_en": "Open banking: apps that pay from and read your bank accounts"
+   },
+   {
+    "id": "payment-services-amendments-2026",
+    "title_sq": "Ligji i ri i pagesave: para elektronike më e sigurt, ankesa falas te Banka e Shqipërisë",
+    "title_en": "New payments rules: safer e-money, free complaints route at the Bank of Albania"
+   },
+   {
+    "id": "payment-system-financial-collateral-draft",
+    "title_sq": "Projektligj për sistemin e pagesave dhe kolateralin financiar",
+    "title_en": "Draft law on the payment system and financial collateral"
+   },
+   {
+    "id": "sepa-euro-transfers",
+    "title_sq": "Shqipëria në SEPA: transferta në euro më të lira dhe më të shpejta",
+    "title_en": "Albania in SEPA: cheaper, faster euro transfers"
+   },
+   {
+    "id": "accounting-law-amendments-2026",
+    "title_sq": "Ndryshime në ligjin e kontabilitetit sipas Direktivës së BE-së",
+    "title_en": "Accounting law amended along the EU Accounting Directive"
+   },
+   {
+    "id": "company-law-package-2026",
+    "title_sq": "Ligji për tregtarët dhe shoqëritë tregtare i përafruar me të drejtën e shoqërive të BE-së",
+    "title_en": "Company law aligned with EU company law"
+   },
+   {
+    "id": "cross-border-company-mobility",
+    "title_sq": "Shndërrimi, bashkimi dhe ndarja ndërkufitare e shoqërive",
+    "title_en": "Cross-border conversions, mergers and divisions of companies"
+   },
+   {
+    "id": "european-company-forms",
+    "title_sq": "Forma europiane të shoqërive: SE, kooperativa europiane dhe GEIE",
+    "title_en": "European company forms: SE, European cooperative and EEIG"
+   },
+   {
+    "id": "statutory-audit-amendments-2024",
+    "title_sq": "Auditim ligjor më i pavarur dhe më i mbikëqyrur",
+    "title_en": "More independent, better supervised statutory audit"
+   },
+   {
+    "id": "transparency-listed-issuers-2026",
+    "title_sq": "Ligji për kërkesat e transparencës për emetuesit e titujve",
+    "title_en": "Transparency requirements law for securities issuers"
+   },
+   {
+    "id": "copyright-amendments-2026",
+    "title_sq": "E drejta e autorit: platformat duhet të marrin leje, autorët marrin më shumë informacion",
+    "title_en": "Copyright: platforms need licences, authors get more transparency"
+   },
+   {
+    "id": "geographical-indications-crafts-2026",
+    "title_sq": "Emra gjeografikë të mbrojtur për produktet artizanale dhe industriale",
+    "title_en": "Protected geographical names for craft and industrial products"
+   },
+   {
+    "id": "industrial-designs-law-2026",
+    "title_sq": "Ligj i ri për disenjot (dizajnin industrial)",
+    "title_en": "New law on industrial designs"
+   },
+   {
+    "id": "patents-spc-law-2025",
+    "title_sq": "Ligji i ri për patentat dhe certifikatat e mbrojtjes shtesë për ilaçet",
+    "title_en": "New patents law with supplementary protection for medicines"
+   },
+   {
+    "id": "trade-secrets-amendments-2026",
+    "title_sq": "Mbrojtje më e fortë e sekreteve tregtare në gjykatë",
+    "title_en": "Stronger court protection for trade secrets"
+   },
+   {
+    "id": "trademarks-law-2025",
+    "title_sq": "Ligji i ri për markat tregtare: marka me tinguj, kundërshtim te DPPI, luftë ndaj falsifikimeve",
+    "title_en": "New trademarks law: sound marks, opposition at the IP office, action on fakes"
+   },
+   {
+    "id": "competition-block-exemptions-2025",
+    "title_sq": "Rregulla të qarta për marrëveshjet e shpërndarjes, specializimit dhe kërkimit",
+    "title_en": "Clear safe harbours for distribution, specialisation and R&D agreements"
+   },
+   {
+    "id": "capital-markets-law-2020",
+    "title_sq": "Ligji për tregjet e kapitalit: bursë, firma investimi dhe prospekt sipas BE-së",
+    "title_en": "Capital markets law: exchanges, investment firms and prospectuses on EU lines"
+   },
+   {
+    "id": "crypto-assets-mica-draft",
+    "title_sq": "Ligji për tregjet e kripto-aseteve (si MiCA e BE-së)",
+    "title_en": "Crypto-asset markets law (EU MiCA-style)"
+   },
+   {
+    "id": "financial-conglomerates-draft",
+    "title_sq": "Mbikëqyrje e përbashkët për grupet që kanë bankë dhe kompani sigurimesh",
+    "title_en": "Joint supervision of groups owning banks and insurers"
+   },
+   {
+    "id": "first-digital-bank",
+    "title_sq": "Banka e parë plotësisht digjitale në Shqipëri",
+    "title_en": "Albania's first fully digital bank"
+   },
+   {
+    "id": "insurance-solvency-ii-draft",
+    "title_sq": "Sigurimet sipas Solvency II: kompani më të qëndrueshme, informim më i mirë për klientin",
+    "title_en": "Insurance on Solvency II lines: sounder insurers, better customer information"
+   },
+   {
+    "id": "investment-funds-law-2020",
+    "title_sq": "Fondet e investimit: fonde publike dhe fonde alternative",
+    "title_en": "Investment funds: public funds and alternative funds"
+   },
+   {
+    "id": "private-pension-funds-law-2023",
+    "title_sq": "Fondet e pensionit privat: kursim shtesë për pension",
+    "title_en": "Private pension funds: extra saving for retirement"
+   },
+   {
+    "id": "consumer-protection-package-draft",
+    "title_sq": "Paketa e re për mbrojtjen e konsumatorit: e drejta për riparim, garancia dhe blerjet online",
+    "title_en": "New consumer protection package: right to repair, guarantees and online shopping"
+   },
+   {
+    "id": "late-payments-law-81-2026",
+    "title_sq": "Pagesa brenda 60 ditëve: ligji i ri për vonesat në pagesa",
+    "title_en": "Get paid within 60 days: new late-payments law"
+   },
+   {
+    "id": "ai-law-draft",
+    "title_sq": "Ligji për inteligjencën artificiale (sipas Aktit të BE-së për IA)",
+    "title_en": "Artificial intelligence law (modelled on the EU AI Act)"
+   },
+   {
+    "id": "cybersecurity-law-25-2024",
+    "title_sq": "Ligji i ri për sigurinë kibernetike",
+    "title_en": "New cybersecurity law"
+   },
+   {
+    "id": "cybersecurity-nis2-amendments-draft",
+    "title_sq": "Ndryshime në ligjin e sigurisë kibernetike për përafrim të plotë me NIS2",
+    "title_en": "Cybersecurity law amendments for full NIS2 alignment"
+   },
+   {
+    "id": "digital-services-law-draft",
+    "title_sq": "Ligji për shërbimet digjitale (sipas DSA-së)",
+    "title_en": "Digital services law (modelled on the EU Digital Services Act)"
+   },
+   {
+    "id": "eid-trust-services-digital-wallet-law-51-2026",
+    "title_sq": "Identiteti elektronik, firma elektronike e kualifikuar dhe portofoli digjital i identitetit",
+    "title_en": "Electronic ID, qualified e-signatures and a digital identity wallet"
+   },
+   {
+    "id": "electronic-communications-law-eecc",
+    "title_sq": "Ligj i ri për komunikimet elektronike sipas Kodit Evropian",
+    "title_en": "New electronic communications law based on the European Code"
+   },
+   {
+    "id": "gigabit-infrastructure-act-draft",
+    "title_sq": "Ligji për rrjetet gigabit: internet i shpejtë më lirë dhe pa kabllo në fasada",
+    "title_en": "Gigabit networks law: cheaper fast internet, fewer cables on façades"
+   },
+   {
+    "id": "roaming-like-at-home-eu-draft",
+    "title_sq": "Drejt roaming-ut si në shtëpi me BE-në",
+    "title_en": "Towards 'Roam Like at Home' with the EU"
+   },
+   {
+    "id": "vat-farmers-flat-rate-compensation",
+    "title_sq": "Fermerët marrin 10% kompensim TVSH-je kur shesin te grumbulluesit",
+    "title_en": "Farmers get a 10% VAT flat-rate compensation when selling to collectors"
+   },
+   {
+    "id": "dac7-digital-platform-reporting-draft",
+    "title_sq": "Platformat digjitale raportojnë të ardhurat e shitësve (DAC7)",
+    "title_en": "Digital platforms report sellers' income (DAC7)"
+   },
+   {
+    "id": "e-invoicing-fiscalisation",
+    "title_sq": "Fatura elektronike dhe fiskalizimi në kohë reale",
+    "title_en": "E-invoicing and real-time fiscalisation"
+   },
+   {
+    "id": "excise-tobacco-eu-minimum-path",
+    "title_sq": "Akcizat drejt minimumeve të BE-së për duhanin",
+    "title_en": "Excise duties on the path to EU tobacco minimums"
+   },
+   {
+    "id": "fiscal-package-2027-income-tax-dividends",
+    "title_sq": "Paketa fiskale 2027: më pak tatim për pagat e mesme, 15% për dividendët",
+    "title_en": "2027 fiscal package: lower tax on middle wages, 15% on dividends"
+   },
+   {
+    "id": "fiscal-peace-agreement-law-84-2025",
+    "title_sq": "Marrëveshja e Paqes Fiskale për bizneset",
+    "title_en": "Fiscal Peace Agreement for businesses"
+   },
+   {
+    "id": "income-tax-law-self-employment-2026",
+    "title_sq": "Tatimi mbi të ardhurat: 0% për bizneset e vogla dhe vetëdeklarimi i vetëpunësimit",
+    "title_en": "Income tax: 0% for small businesses and a self-employment declaration"
+   },
+   {
+    "id": "tax-debt-cancellation-law-86-2025",
+    "title_sq": "Fshirja e borxheve tatimore dhe doganore të vjetra",
+    "title_en": "Cancellation of old tax and customs debts"
+   },
+   {
+    "id": "tax-procedures-cash-limits-79-2025",
+    "title_sq": "Procedurat tatimore: kufij më të ulët për pagesat në para në dorë",
+    "title_en": "Tax procedures: lower limits on cash payments"
+   },
+   {
+    "id": "vat-2027-reduced-food-rate-threshold",
+    "title_sq": "TVSH 2027: 6% për ushqimet bazë, 21% norma standarde, prag regjistrimi 5 milionë lekë",
+    "title_en": "VAT 2027: 6% on basic food, 21% standard rate, ALL 5 million registration threshold"
+   },
+   {
+    "id": "bank-of-albania-law-2026",
+    "title_sq": "Ligji i ri për Bankën e Shqipërisë: pavarësi sipas standardeve të BE-së",
+    "title_en": "New Bank of Albania law: independence to EU standards"
+   },
+   {
+    "id": "digital-nomad-permit-and-tax-status",
+    "title_sq": "Nomadët digjitalë: punë në distancë nga Shqipëria me leje unike",
+    "title_en": "Digital nomads: work remotely from Albania with a single permit"
+   },
+   {
+    "id": "labour-code-annual-leave-22-days",
+    "title_sq": "Të paktën 22 ditë pune pushim vjetor me pagesë",
+    "title_en": "At least 22 working days of paid annual leave"
+   },
+   {
+    "id": "minimum-wage-50000-2026",
+    "title_sq": "Paga minimale 50 mijë lekë",
+    "title_en": "Minimum wage of ALL 50,000"
+   },
+   {
+    "id": "vet-dual-and-lifelong-qualifications",
+    "title_sq": "Arsim profesional dual dhe njohje e aftësive të fituara në punë",
+    "title_en": "Dual vocational training and recognition of skills learned at work"
+   },
+   {
+    "id": "youth-law-youth-guarantee",
+    "title_sq": "Garancia për Rininë shtrihet në gjithë vendin",
+    "title_en": "Youth Guarantee rolled out nationwide"
+   },
+   {
+    "id": "mountain-package-law-20-2025",
+    "title_sq": "Paketa Malore: 10 vjet pa taksa për investimet në zonat malore",
+    "title_en": "Mountain Package: 10 years of tax exemptions for investments in mountain areas"
+   },
+   {
+    "id": "startup-law-amendments-growth-plan",
+    "title_sq": "Ndryshime në ligjin për startup-et: grante, bashkë-investime dhe lehtësi tatimore",
+    "title_en": "Startup law amendments: grants, co-investment and tax breaks"
+   },
+   {
+    "id": "startup-law-status-and-support",
+    "title_sq": "Statusi 'startup' dhe mbështetja shtetërore për startup-et",
+    "title_en": "'Startup' status and state support for startups"
+   },
+   {
+    "id": "strategic-investor-status-ends-2026",
+    "title_sq": "Statusi i investitorit strategjik: afati i fundit 31 dhjetor 2026",
+    "title_en": "Strategic investor status: last deadline 31 December 2026"
+   },
+   {
+    "id": "tourism-law-83-2026-beach-access",
+    "title_sq": "Ligji i turizmit: plazh i hapur për të gjithë dhe regjistrim elektronik i mysafirëve",
+    "title_en": "Tourism law: beaches open to all and electronic guest registration"
+   },
+   {
+    "id": "education-agency-and-pre-university-law-2026",
+    "title_sq": "Agjencia Kombëtare e Shërbimeve Arsimore dhe ndryshime në ligjin për arsimin parauniversitar",
+    "title_en": "National Agency for Educational Services and pre-university education amendments"
+   },
+   {
+    "id": "eu-education-culture-programmes",
+    "title_sq": "Erasmus+ dhe Evropa Krijuese: studime, shkëmbime dhe fonde kulturore",
+    "title_en": "Erasmus+ and Creative Europe: study exchanges and culture funding"
+   },
+   {
+    "id": "authorised-economic-operator-programme",
+    "title_sq": "Operatori Ekonomik i Autorizuar (OEA): kalim më i shpejtë në doganë",
+    "title_en": "Authorised Economic Operator (AEO): faster customs clearance"
+   },
+   {
+    "id": "common-transit-convention-accession",
+    "title_sq": "Një deklaratë tranziti dhe një garanci për kamionët deri në BE",
+    "title_en": "One transit declaration and one guarantee for trucks all the way into the EU"
+   },
+   {
+    "id": "customs-code-amendments-2026",
+    "title_sq": "Ndryshime në Kodin Doganor sipas Kodit Doganor të BE-së",
+    "title_en": "Customs Code amendments aligned with the EU Customs Code"
+   },
+   {
+    "id": "air-code-96-2020-passenger-rights",
+    "title_sq": "Kodi Ajror: rregulla të BE-së për linjat ajrore dhe të drejtat e pasagjerëve",
+    "title_en": "Air Code: EU rules for airlines and air passenger rights"
+   },
+   {
+    "id": "durres-tirana-rinas-railway",
+    "title_sq": "Treni Durrës–Tiranë–Rinas dhe tenderi për operatorin e pasagjerëve",
+    "title_en": "Durrës–Tirana–Rinas train and the tender for a passenger operator"
+   },
+   {
+    "id": "e-cmr-digital-waybill-59-2025",
+    "title_sq": "Fletë-ngarkesa elektronike CMR për transportin ndërkombëtar rrugor",
+    "title_en": "Electronic CMR waybill for international road freight"
+   },
+   {
+    "id": "efti-electronic-freight-documents-60-2026",
+    "title_sq": "Dokumentet e transportit të mallrave në formë elektronike (eFTI)",
+    "title_en": "Electronic freight transport documents (eFTI)"
+   },
+   {
+    "id": "intelligent-transport-systems",
+    "title_sq": "Sisteme inteligjente trafiku dhe qendra kombëtare e monitorimit",
+    "title_en": "Intelligent transport systems and a national traffic monitoring centre"
+   },
+   {
+    "id": "maritime-code-amendment-84-2026",
+    "title_sq": "Kodi Detar: Administratë Detare e re dhe raportim elektronik i anijeve",
+    "title_en": "Maritime Code: new Maritime Administration and electronic ship reporting"
+   },
+   {
+    "id": "mediterranean-mou-port-state-control",
+    "title_sq": "Shqipëria anëtare e plotë e Memorandumit të Mesdheut për kontrollin e anijeve",
+    "title_en": "Albania joins the Mediterranean MoU on port state control"
+   },
+   {
+    "id": "rail-interoperability-standards",
+    "title_sq": "Standardet teknike të BE-së për binarët e rinj",
+    "title_en": "EU technical standards for new rail infrastructure"
+   },
+   {
+    "id": "railway-company-split-2024",
+    "title_sq": "Hekurudha Shqiptare ndahet: infrastruktura veç, operatori veç",
+    "title_en": "Albanian Railways split: track manager separate from train operator"
+   },
+   {
+    "id": "road-code-amendment-58-2026",
+    "title_sq": "Kodi Rrugor: zero alkool për shoferët e rinj, patentë deri 15 vjet",
+    "title_en": "Road Code: zero alcohol for new drivers, licences valid up to 15 years"
+   },
+   {
+    "id": "sea-passenger-rights-draft",
+    "title_sq": "Të drejtat e pasagjerëve në tragete (projektligj)",
+    "title_en": "Ferry passenger rights (draft law)"
+   },
+   {
+    "id": "ten-t-corridors-rail-road-financing",
+    "title_sq": "Korridori VIII hekurudhor dhe Korridori Adriatik-Jonian: financimi i ratifikuar",
+    "title_en": "Rail Corridor VIII and the Adriatic-Ionian corridor: financing ratified"
+   },
+   {
+    "id": "alpex-power-exchange-coupling",
+    "title_sq": "Bursa e energjisë ALPEX: tregtim ditor dhe brenda ditës, i bashkuar me Kosovën",
+    "title_en": "ALPEX power exchange: day-ahead and intraday trading, coupled with Kosovo"
+   },
+   {
+    "id": "biofuels-law-46-2025",
+    "title_sq": "Biokarburantet: një pjesë e karburantit në transport duhet të jetë e rinovueshme",
+    "title_en": "Biofuels: a share of transport fuel must be renewable"
+   },
+   {
+    "id": "buildings-energy-performance-37-2025",
+    "title_sq": "Certifikata e performancës energjetike për ndërtesat",
+    "title_en": "Energy performance certificates for buildings"
+   },
+   {
+    "id": "business-electricity-free-market",
+    "title_sq": "Bizneset e lidhura në tension të mesëm blejnë energji në tregun e lirë",
+    "title_en": "Businesses on medium voltage now buy power on the free market"
+   },
+   {
+    "id": "energy-communities-2026",
+    "title_sq": "Komunitetet e energjisë: fqinjët, bizneset dhe bashkitë prodhojnë energji bashkë",
+    "title_en": "Energy communities: neighbours, firms and municipalities can produce power together"
+   },
+   {
+    "id": "energy-efficiency-law-2026",
+    "title_sq": "Ligji i ri për eficiencën e energjisë dhe Fondi i Energjisë",
+    "title_en": "New energy efficiency law and an Energy Fund"
+   },
+   {
+    "id": "energy-labelling-52-2024",
+    "title_sq": "Etiketa energjetike A–G si në BE për pajisjet",
+    "title_en": "EU-style A–G energy labels on appliances"
+   },
+   {
+    "id": "guarantees-of-origin-electronic",
+    "title_sq": "Garancitë elektronike të origjinës: provë që energjia është e gjelbër",
+    "title_en": "Electronic guarantees of origin: proof that your power is green"
+   },
+   {
+    "id": "oil-security-stocks-law",
+    "title_sq": "Rezervat strategjike të naftës: 90 ditë furnizim për kriza",
+    "title_en": "Strategic oil stocks: 90 days of supply for emergencies"
+   },
+   {
+    "id": "power-sector-law-59-2026",
+    "title_sq": "Ligji i ri për energjinë elektrike: ndërrim falas i furnizuesit, bateri, agregatorë dhe karikim makinash",
+    "title_en": "New electricity law: free supplier switching, storage, aggregators and EV charging"
+   },
+   {
+    "id": "prosumers-net-billing-2026",
+    "title_sq": "Panele diellore në shtëpi ose biznes: tepricën e shet në rrjet me faturim neto",
+    "title_en": "Solar panels at home or work: sell your surplus to the grid with net billing"
+   },
+   {
+    "id": "renewable-auctions",
+    "title_sq": "Ankande për parqe diellore dhe me erë, së shpejti edhe me bateri",
+    "title_en": "Auctions for solar and wind parks, soon with battery storage"
+   },
+   {
+    "id": "renewables-law-24-2023",
+    "title_sq": "Ligji i ri për energjinë e rinovueshme: ankande, kontrata për diferencë dhe garanci origjine",
+    "title_en": "New renewables law: auctions, contracts for difference and guarantees of origin"
+   },
+   {
+    "id": "ten-e-energy-projects-fast-permits",
+    "title_sq": "Projektet rajonale të energjisë marrin leje brenda 42 muajve",
+    "title_en": "Regional energy projects get permits within 42 months"
+   },
+   {
+    "id": "air-quality-law-amendment-draft",
+    "title_sq": "Ligji për cilësinë e ajrit po ndryshohet sipas direktivës së re të BE-së",
+    "title_en": "Air quality law being amended to the new EU directive"
+   },
+   {
+    "id": "climate-law-mrv-ets-cbam",
+    "title_sq": "Matja e emisioneve sipas BE-së: fabrikat dhe centralet nisin monitorimin nga 2027 (gati për CBAM)",
+    "title_en": "EU-style emissions monitoring: plants start measuring in 2027 (CBAM readiness)"
+   },
+   {
+    "id": "environment-fund-and-public-consultation-drafts",
+    "title_sq": "Fondi Kombëtar i Mjedisit, Fondi i Pemëve të Gjelbra dhe konsultim më i mirë publik",
+    "title_en": "National Environmental Fund, Green Tree Fund and better public consultation"
+   },
+   {
+    "id": "extended-producer-responsibility-74-2025",
+    "title_sq": "Përgjegjësia e zgjeruar e prodhuesit: kush shet ambalazh, bateri, elektronikë ose makina paguan për riciklimin",
+    "title_en": "Extended producer responsibility: whoever sells packaging, batteries, electronics or cars pays for recycling"
+   },
+   {
+    "id": "inspire-spatial-data-2024",
+    "title_sq": "Të dhënat hapësinore sipas INSPIRE dhe Gjeoportali Kombëtar",
+    "title_en": "INSPIRE spatial data rules and the National Geoportal"
+   },
+   {
+    "id": "integrated-waste-law-57-2025",
+    "title_sq": "Ligji i ri për mbetjet: agjenci kombëtare, 10 zona rajonale, ndalim importi mbetjesh",
+    "title_en": "New waste law: national agency, 10 regional zones, ban on waste imports"
+   },
+   {
+    "id": "plastic-bags-ban",
+    "title_sq": "Ndalimi i qeseve të holla plastike",
+    "title_en": "Ban on thin plastic carrier bags"
+   },
+   {
+    "id": "protected-areas-amendments-21-2024",
+    "title_sq": "Ndryshimet e 2024 në ligjin për zonat e mbrojtura (të kontestuara nga BE)",
+    "title_en": "2024 changes to the protected areas law (contested by the EU)"
+   },
+   {
+    "id": "water-and-marine-laws-2024",
+    "title_sq": "Ujërat dhe deti: ligje të reja dhe plane për basenet lumore",
+    "title_en": "Water and sea: new laws and river basin plans"
+   },
+   {
+    "id": "agricultural-census-law",
+    "title_sq": "Ligji për censin e bujqësisë",
+    "title_en": "Agricultural census law"
+   },
+   {
+    "id": "agricultural-land-agrivoltaics-hydroponics",
+    "title_sq": "Toka bujqësore: lejohen hidroponia, akuaponia, agrovoltaiku dhe energjia e erës",
+    "title_en": "Farmland: hydroponics, aquaponics, agrivoltaics and wind now allowed"
+   },
+   {
+    "id": "agricultural-warehouse-receipts",
+    "title_sq": "Dëftesat tregtare: fermerët marrin kredi me prodhimin si kolateral",
+    "title_en": "Agricultural receipts: farmers can borrow against their harvest"
+   },
+   {
+    "id": "animal-identification-registration",
+    "title_sq": "Identifikimi i detyrueshëm i kafshëve (matrikullimi) dhe regjistri RUDA",
+    "title_en": "Mandatory animal identification (ear-tagging) and the RUDA register"
+   },
+   {
+    "id": "beekeeping-law-2023",
+    "title_sq": "Ligji për bletarinë: regjistrimi i bletarëve dhe standardet e mjaltit",
+    "title_en": "Beekeeping law: beekeeper registration and honey standards"
+   },
+   {
+    "id": "cadastre-digitisation",
+    "title_sq": "Kadastra digjitale: të gjitha titujt e pronësisë të digjitalizuar dhe shërbime online",
+    "title_en": "Digital cadastre: all ownership titles digitised and online services"
+   },
+   {
+    "id": "ipard-iii-rural-grants",
+    "title_sq": "Grantet IPARD III për fermat, përpunuesit dhe bizneset rurale",
+    "title_en": "IPARD III grants for farms, processors and rural businesses"
+   },
+   {
+    "id": "lpis-fsdn-farm-data",
+    "title_sq": "Harta e parcelave bujqësore (LPIS) dhe rrjeti i të dhënave për qëndrueshmërinë e fermave (FSDN)",
+    "title_en": "Land parcel map (LPIS) and farm sustainability data network (FSDN)"
+   },
+   {
+    "id": "national-support-scheme-2026",
+    "title_sq": "Skema Kombëtare e Mbështetjes 2026: subvencione për fermerët e regjistruar",
+    "title_en": "2026 National Support Scheme: subsidies for registered farmers"
+   },
+   {
+    "id": "organic-production-law-2024",
+    "title_sq": "Ligji i ri për prodhimin organik (biologjik), sipas rregullave të BE-së",
+    "title_en": "New organic production law in line with EU rules"
+   },
+   {
+    "id": "quality-schemes-geographical-indications",
+    "title_sq": "Skemat e cilësisë: regjistrimi i emërtimeve të origjinës dhe treguesve gjeografikë për ushqimet",
+    "title_en": "Quality schemes: registering protected origin names and geographical indications for food"
+   },
+   {
+    "id": "transitional-property-agricultural-land-20-2020",
+    "title_sq": "Përfundimi i proceseve kalimtare të pronësisë: regjistrimi i AMTP-ve dhe i tokës bujqësore",
+    "title_en": "Completing transitional ownership: registering land titles (AMTP) and farmland"
+   },
+   {
+    "id": "wine-law-86-2022",
+    "title_sq": "Ligji për vreshtarinë dhe verën: regjistri i vreshtave dhe emërtimet e origjinës",
+    "title_en": "Viticulture and wine law: vineyard register and protected origin names"
+   },
+   {
+    "id": "animal-by-products-law-56-2026",
+    "title_sq": "Ligji për nënproduktet me origjinë shtazore",
+    "title_en": "Animal by-products law"
+   },
+   {
+    "id": "animal-health-law-41-2025",
+    "title_sq": "Ligji i ri për shëndetin e kafshëve, sipas Rregullores së BE-së",
+    "title_en": "New animal health law aligned with the EU Animal Health Law"
+   },
+   {
+    "id": "eu-export-listing-eggs-finfish-2026",
+    "title_sq": "BE-ja e liston Shqipërinë për eksportin e vezëve të klasës A dhe të produkteve nga peshku",
+    "title_en": "EU lists Albania for exports of class A eggs and finfish products"
+   },
+   {
+    "id": "food-lot-identification",
+    "title_sq": "Kodi i lotit i detyrueshëm në çdo ushqim të paketuar",
+    "title_en": "Lot code mandatory on all pre-packed food"
+   },
+   {
+    "id": "general-food-law-draft-2026",
+    "title_sq": "Projektligji i ri \"Për ushqimin\": regjistrim në vend të licencës",
+    "title_en": "Draft new Food Law: registration instead of licensing"
+   },
+   {
+    "id": "official-controls-law-61-2026",
+    "title_sq": "Ligji për kontrollet zyrtare në zinxhirin ushqimor",
+    "title_en": "Official controls law for the food chain"
+   },
+   {
+    "id": "plant-health-law-40-2025",
+    "title_sq": "Ligji i ri për shëndetin e bimëve: mbrojtje nga dëmtuesit karantinorë",
+    "title_en": "New plant health law: protection against quarantine pests"
+   },
+   {
+    "id": "veterinary-medicinal-products-draft",
+    "title_sq": "Projektligji për produktet mjekësore veterinare: rregulla më të rrepta për antibiotikët dhe hormonet",
+    "title_en": "Draft law on veterinary medicinal products: tighter rules on antibiotics and hormones"
+   },
+   {
+    "id": "aquaculture-zones-contracts",
+    "title_sq": "Akuakultura: kontrata deri në 20 vjet në zonat detare të caktuara",
+    "title_en": "Aquaculture: up to 20-year contracts in designated marine zones"
+   },
+   {
+    "id": "fisheries-control-law-2026",
+    "title_sq": "Ndryshimet në ligjin për peshkimin: monitorim satelitor, kamera në bord dhe ndihmë shtetërore",
+    "title_en": "Fisheries law amendments: satellite tracking, on-board cameras and state aid"
+   },
+   {
+    "id": "eu-funds-management-system",
+    "title_sq": "Sistemi i menaxhimit të fondeve të BE-së: Autoriteti i Auditimit, mbajtja e stafit dhe deklarata e sigurisë",
+    "title_en": "EU funds management system: Audit Authority, staff retention and assurance declaration"
+   },
+   {
+    "id": "ipa-cross-border-programmes",
+    "title_sq": "Programet e BE-së për bashkëpunim ndërkufitar (IPA/Interreg) 2021–2027",
+    "title_en": "EU cross-border cooperation programmes (IPA/Interreg) 2021–2027"
+   },
+   {
+    "id": "regional-development-cohesion-law",
+    "title_sq": "Ligji për zhvillimin rajonal dhe kohezionin, dhe klasifikimi NUTS",
+    "title_en": "Regional development and cohesion law, and NUTS classification"
+   },
+   {
+    "id": "legalisation-informal-buildings",
+    "title_sq": "Legalizimi i ndërtimeve pa leje, përfshirë shtëpitë në fshat, deri në fund të 2028",
+    "title_en": "Legalising informal buildings, including village houses, by end-2028"
+   },
+   {
+    "id": "eu-budget-contribution-law-draft",
+    "title_sq": "Projektligji për kontributin e Shqipërisë në buxhetin e BE-së",
+    "title_en": "Draft law on Albania's contribution to the EU budget"
+   },
+   {
+    "id": "wb-recognition-doctors-dentists-architects",
+    "title_sq": "Mjekët, stomatologët dhe arkitektët punojnë në rajon me njohje automatike",
+    "title_en": "Doctors, dentists and architects work across the region with automatic recognition"
+   },
+   {
+    "id": "wb-recognition-nurses-midwives-pharmacists-vets",
+    "title_sq": "Infermierët, mamitë, farmacistët dhe veterinerët: njohje automatike në rajon",
+    "title_en": "Nurses, midwives, pharmacists and vets: automatic recognition in the region"
+   },
+   {
+    "id": "fdi-screening-regulation-2026",
+    "title_sq": "Kontroll i investimeve të huaja në infrastrukturë dhe teknologji kritike",
+    "title_en": "Screening of foreign investment in critical infrastructure and technology"
+   },
+   {
+    "id": "cefta-trips-decision-5-2024",
+    "title_sq": "Mbrojtje më e njëtrajtshme e markave dhe patentave në rajon",
+    "title_en": "More uniform protection of trademarks and patents across the region"
+   },
+   {
+    "id": "firearms-import-export-transit-2026",
+    "title_sq": "Ligj i ri për importin, eksportin dhe tranzitin e armëve të zjarrit",
+    "title_en": "New law on import, export and transit of firearms"
+   },
+   {
+    "id": "wb-higher-education-recognition",
+    "title_sq": "Diploma universitare e njohur shpejt në gjithë rajonin",
+    "title_en": "University degrees recognised quickly across the region"
+   },
+   {
+    "id": "dual-use-export-control-2026",
+    "title_sq": "Eksporti i mallrave me përdorim të dyfishtë sipas rregullave të BE-së",
+    "title_en": "Export of dual-use goods under EU rules"
+   },
+   {
+    "id": "turkiye-fta-rules-of-origin-2026",
+    "title_sq": "Rregulla të reja origjine për tregtinë pa doganë me Turqinë",
+    "title_en": "New rules of origin for duty-free trade with Türkiye"
+   },
+   {
+    "id": "cefta-ap6-trade-in-services",
+    "title_sq": "CEFTA: tregti më e lirë shërbimesh në rajon",
+    "title_en": "CEFTA: freer trade in services across the region"
+   },
+   {
+    "id": "cefta-ap7-dispute-settlement",
+    "title_sq": "CEFTA: gjykim i shpejtë i mosmarrëveshjeve tregtare ndërmjet shteteve",
+    "title_en": "CEFTA: a faster way to settle trade disputes between governments"
+   },
+   {
+    "id": "cefta-ecommerce-decision-2-2024",
+    "title_sq": "Blerje online më të lehta nga vendet e rajonit",
+    "title_en": "Easier online shopping across the region"
+   },
+   {
+    "id": "cefta-travel-agencies-decision-6-2024",
+    "title_sq": "Agjencitë turistike shqiptare punojnë më lehtë në rajon",
+    "title_en": "Albanian travel agencies and tour operators can work across the region more easily"
+   },
+   {
+    "id": "wb-id-card-travel",
+    "title_sq": "Udhëtim në Ballkanin Perëndimor vetëm me kartë identiteti",
+    "title_en": "Travel across the Western Balkans with just your ID card"
+   },
+   {
+    "id": "eu-security-defence-partnership-epf",
+    "title_sq": "Partneriteti BE–Shqipëri për sigurinë dhe mbrojtjen dhe fondet e EPF",
+    "title_en": "EU–Albania security and defence partnership and Peace Facility funding"
+   },
+   {
+    "id": "sanctions-law-restrictive-measures",
+    "title_sq": "Sanksionet e BE-së zbatohen menjëherë në Shqipëri",
+    "title_en": "EU sanctions apply immediately in Albania"
+   }
+  ],
+  "removed": [],
+  "changed": [],
+  "chapters_closed": [],
+  "timeline_added": [],
+  "total": 188
+ },
+ {
+  "id": "2026-12-14-2",
+  "date": "2026-12-14",
+  "kind": "fact-check",
+  "source": "ba9f107",
+  "added": [
+   {
+    "id": "lawyers-profession-convention-106-2026",
+    "title_sq": "Mbrojtje ndërkombëtare për avokatët dhe klientët e tyre",
+    "title_en": "International protection for lawyers and their clients"
+   },
+   {
+    "id": "hague-judgments-convention-122-2024",
+    "title_sq": "Vendimet gjyqësore civile e tregtare njihen edhe në BE",
+    "title_en": "Civil and commercial judgments recognised across the EU"
+   },
+   {
+    "id": "joint-border-north-macedonia-107-2026",
+    "title_sq": "Pika të përbashkëta kufitare me Maqedoninë e Veriut",
+    "title_en": "Joint border crossing points with North Macedonia"
+   },
+   {
+    "id": "public-sector-accounting-138-2026",
+    "title_sq": "Kontabilitet i njëjtë për gjithë sektorin publik",
+    "title_en": "One accounting standard for the whole public sector"
+   },
+   {
+    "id": "metre-convention-30-2026",
+    "title_sq": "Shqipëria në Konventën e Metrit",
+    "title_en": "Albania joins the Metre Convention"
+   },
+   {
+    "id": "marrakesh-treaty-67-2025",
+    "title_sq": "Libra në format të aksesueshëm për të verbërit",
+    "title_en": "Accessible-format books for blind and print-disabled people"
+   },
+   {
+    "id": "banking-law-amendments-101-2026",
+    "title_sq": "Ndryshime në ligjin për bankat",
+    "title_en": "Banking law amendments"
+   },
+   {
+    "id": "tobacco-ecigarettes-92-2024",
+    "title_sq": "Rregulla të BE-së për cigaret elektronike dhe duhanin e nxehur",
+    "title_en": "EU-style rules for e-cigarettes and heated tobacco"
+   },
+   {
+    "id": "coe-ai-convention-93-2026",
+    "title_sq": "Konventa për Inteligjencën Artificiale dhe të drejtat e njeriut",
+    "title_en": "Convention on AI and human rights ratified"
+   },
+   {
+    "id": "eco-convention-30-2025",
+    "title_sq": "Shqipëria në Zyrën Evropiane të Komunikimeve (ECO)",
+    "title_en": "Albania joins the European Communications Office (ECO)"
+   },
+   {
+    "id": "fiscal-council-115-2026",
+    "title_sq": "Këshilli Fiskal i pavarur",
+    "title_en": "An independent Fiscal Council"
+   },
+   {
+    "id": "pem-electronic-eur1-11-2025",
+    "title_sq": "Certifikata elektronike e origjinës EUR.1 për eksportet pa doganë",
+    "title_en": "Electronic EUR.1 origin certificates for duty-free exports"
+   }
+  ],
+  "removed": [],
+  "changed": [
+   {
+    "id": "aml-amendments-2026-beneficial-owners",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "new-aml-cft-law-2026-eu-package",
+    "fields": [
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "public-procurement-amendments-2026-draft",
+    "fields": [
+     "status",
+     "status_note",
+     "confidence"
+    ],
+    "status": [
+     "draft",
+     "in_parliament"
+    ]
+   },
+   {
+    "id": "public-procurement-e-communication-2024",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "e-government-law-e-albania",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "media-ownership-transparency-avms-2026",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "donations-sponsorships-law-draft",
+    "fields": [
+     "status",
+     "status_note",
+     "law",
+     "confidence"
+    ],
+    "status": [
+     "draft",
+     "adopted"
+    ]
+   },
+   {
+    "id": "journalists-defamation-criminal-code-2026",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "judicial-councils-asset-background-checks-2026",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "national-minorities-protection-law",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "right-to-information-law",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "state-guaranteed-free-legal-aid",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "violence-against-women-domestic-violence-law-2026",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "asylum-law-2021",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "criminal-code-2026-organised-crime-alignment",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "medical-industrial-cannabis-licences",
+    "fields": [
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "political-party-financing-law-draft",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "territorial-reform-46-municipalities",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "professional-qualifications-draft",
+    "fields": [
+     "status",
+     "status_note",
+     "confidence"
+    ],
+    "status": [
+     "draft",
+     "in_parliament"
+    ]
+   },
+   {
+    "id": "services-law-42-2026",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "payment-services-amendments-2026",
+    "fields": [
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "payment-system-financial-collateral-draft",
+    "fields": [
+     "title",
+     "summary",
+     "status",
+     "status_note",
+     "law",
+     "confidence"
+    ],
+    "status": [
+     "draft",
+     "in_force"
+    ]
+   },
+   {
+    "id": "accounting-law-amendments-2026",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "company-law-package-2026",
+    "fields": [
+     "status",
+     "status_note",
+     "law",
+     "confidence"
+    ],
+    "status": [
+     "adopted",
+     "in_force"
+    ]
+   },
+   {
+    "id": "cross-border-company-mobility",
+    "fields": [
+     "status",
+     "status_note",
+     "law",
+     "confidence"
+    ],
+    "status": [
+     "in_parliament",
+     "in_force"
+    ]
+   },
+   {
+    "id": "european-company-forms",
+    "fields": [
+     "status",
+     "law",
+     "confidence"
+    ],
+    "status": [
+     "adopted",
+     "in_force"
+    ]
+   },
+   {
+    "id": "statutory-audit-amendments-2024",
+    "fields": [
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "transparency-listed-issuers-2026",
+    "fields": [
+     "status",
+     "status_note",
+     "law",
+     "confidence"
+    ],
+    "status": [
+     "adopted",
+     "in_force"
+    ]
+   },
+   {
+    "id": "copyright-amendments-2026",
+    "fields": [
+     "status",
+     "law",
+     "confidence"
+    ],
+    "status": [
+     "adopted",
+     "in_force"
+    ]
+   },
+   {
+    "id": "geographical-indications-crafts-2026",
+    "fields": [
+     "status",
+     "law"
+    ],
+    "status": [
+     "adopted",
+     "in_force"
+    ]
+   },
+   {
+    "id": "industrial-designs-law-2026",
+    "fields": [
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "patents-spc-law-2025",
+    "fields": [
+     "status_note"
+    ]
+   },
+   {
+    "id": "trademarks-law-2025",
+    "fields": [
+     "status_note"
+    ]
+   },
+   {
+    "id": "crypto-assets-mica-draft",
+    "fields": [
+     "status",
+     "status_note",
+     "law",
+     "confidence"
+    ],
+    "status": [
+     "in_parliament",
+     "adopted"
+    ]
+   },
+   {
+    "id": "financial-conglomerates-draft",
+    "fields": [
+     "status",
+     "status_note",
+     "law",
+     "confidence"
+    ],
+    "status": [
+     "draft",
+     "adopted"
+    ]
+   },
+   {
+    "id": "insurance-solvency-ii-draft",
+    "fields": [
+     "status_note",
+     "law"
+    ]
+   },
+   {
+    "id": "private-pension-funds-law-2023",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "consumer-protection-package-draft",
+    "fields": [
+     "title",
+     "status",
+     "status_note",
+     "law",
+     "confidence"
+    ],
+    "status": [
+     "draft",
+     "adopted"
+    ]
+   },
+   {
+    "id": "late-payments-law-81-2026",
+    "fields": [
+     "title",
+     "summary",
+     "enables",
+     "status_note",
+     "law"
+    ]
+   },
+   {
+    "id": "cybersecurity-law-25-2024",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "cybersecurity-nis2-amendments-draft",
+    "fields": [
+     "status",
+     "status_note",
+     "confidence"
+    ],
+    "status": [
+     "draft",
+     "in_parliament"
+    ]
+   },
+   {
+    "id": "excise-tobacco-eu-minimum-path",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "fiscal-package-2027-income-tax-dividends",
+    "fields": [
+     "status_note",
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "fiscal-peace-agreement-law-84-2025",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "income-tax-law-self-employment-2026",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "tax-procedures-cash-limits-79-2025",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "vat-2027-reduced-food-rate-threshold",
+    "fields": [
+     "status_note",
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "bank-of-albania-law-2026",
+    "fields": [
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "labour-code-annual-leave-22-days",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "mountain-package-law-20-2025",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "startup-law-amendments-growth-plan",
+    "fields": [
+     "status",
+     "status_note",
+     "law",
+     "confidence"
+    ],
+    "status": [
+     "in_parliament",
+     "in_force"
+    ]
+   },
+   {
+    "id": "tourism-law-83-2026-beach-access",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "education-agency-and-pre-university-law-2026",
+    "fields": [
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "customs-code-amendments-2026",
+    "fields": [
+     "status_note",
+     "confidence"
+    ]
+   },
+   {
+    "id": "durres-tirana-rinas-railway",
+    "fields": [
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "e-cmr-digital-waybill-59-2025",
+    "fields": [
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "efti-electronic-freight-documents-60-2026",
+    "fields": [
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "maritime-code-amendment-84-2026",
+    "fields": [
+     "status",
+     "law",
+     "confidence"
+    ],
+    "status": [
+     "adopted",
+     "in_force"
+    ]
+   },
+   {
+    "id": "mediterranean-mou-port-state-control",
+    "fields": [
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "rail-interoperability-standards",
+    "fields": [
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "road-code-amendment-58-2026",
+    "fields": [
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "biofuels-law-46-2025",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "energy-communities-2026",
+    "fields": [
+     "status",
+     "status_note",
+     "law"
+    ],
+    "status": [
+     "draft",
+     "adopted"
+    ]
+   },
+   {
+    "id": "oil-security-stocks-law",
+    "fields": [
+     "status_note",
+     "confidence"
+    ]
+   },
+   {
+    "id": "prosumers-net-billing-2026",
+    "fields": [
+     "status_note"
+    ]
+   },
+   {
+    "id": "climate-law-mrv-ets-cbam",
+    "fields": [
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "inspire-spatial-data-2024",
+    "fields": [
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "plastic-bags-ban",
+    "fields": [
+     "status",
+     "law",
+     "confidence"
+    ],
+    "status": [
+     "adopted",
+     "in_force"
+    ]
+   },
+   {
+    "id": "protected-areas-amendments-21-2024",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "water-and-marine-laws-2024",
+    "fields": [
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "agricultural-census-law",
+    "fields": [
+     "status",
+     "law",
+     "confidence"
+    ],
+    "status": [
+     "adopted",
+     "in_force"
+    ]
+   },
+   {
+    "id": "agricultural-land-agrivoltaics-hydroponics",
+    "fields": [
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "agricultural-warehouse-receipts",
+    "fields": [
+     "status",
+     "law",
+     "confidence"
+    ],
+    "status": [
+     "adopted",
+     "in_force"
+    ]
+   },
+   {
+    "id": "animal-by-products-law-56-2026",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "aquaculture-zones-contracts",
+    "fields": [
+     "status_note"
+    ]
+   },
+   {
+    "id": "fisheries-control-law-2026",
+    "fields": [
+     "law",
+     "confidence"
+    ]
+   },
+   {
+    "id": "ipa-cross-border-programmes",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "regional-development-cohesion-law",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "legalisation-informal-buildings",
+    "fields": [
+     "status_note",
+     "law"
+    ]
+   },
+   {
+    "id": "wb-recognition-nurses-midwives-pharmacists-vets",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "fdi-screening-regulation-2026",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "cefta-trips-decision-5-2024",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "wb-higher-education-recognition",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "turkiye-fta-rules-of-origin-2026",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "cefta-ecommerce-decision-2-2024",
+    "fields": [
+     "confidence"
+    ]
+   },
+   {
+    "id": "cefta-travel-agencies-decision-6-2024",
+    "fields": [
+     "confidence"
+    ]
+   }
+  ],
+  "chapters_closed": [],
+  "timeline_added": [],
+  "total": 200
+ },
+ {
+  "id": "2026-12-17-1",
+  "date": "2026-12-17",
+  "kind": "weekly",
+  "source": "731f8b3",
+  "added": [
+   {
+    "id": "defence-security-procurement-law-draft",
+    "title_sq": "Ligj i ri për prokurimet e mbrojtjes dhe sigurisë sipas BE-së",
+    "title_en": "New defence and security procurement law on the EU model"
+   },
+   {
+    "id": "juvenile-criminal-justice-eu-safeguards-draft",
+    "title_sq": "Fëmijët në procesin penal: avokat që në fillim, vlerësim individual, pyetje të regjistruara",
+    "title_en": "Children in criminal proceedings: a lawyer from the start, individual assessment, recorded questioning"
+   },
+   {
+    "id": "refugee-visa-waiver-ets31-ratification",
+    "title_sq": "Refugjatët udhëtojnë pa vizë drejt shteteve palë (marrëveshja ETS 31 e Këshillit të Evropës)",
+    "title_en": "Refugees travel visa-free to other parties (Council of Europe agreement ETS 31)"
+   },
+   {
+    "id": "cultural-goods-export-import-licences-draft",
+    "title_sq": "Licenca eksporti dhe importi për objektet kulturore sipas rregullave të BE-së",
+    "title_en": "Export and import licences for cultural objects under EU rules"
+   },
+   {
+    "id": "eu-citizens-notaries-mediators-insolvency-draft",
+    "title_sq": "Shtetasit e BE-së mund të bëhen noterë, ndërmjetës dhe administratorë falimentimi (nga anëtarësimi)",
+    "title_en": "EU citizens can become notaries, mediators and insolvency administrators (from accession)"
+   },
+   {
+    "id": "mining-metrology-permits-services-directive-draft",
+    "title_sq": "Leje minerare edhe për persona fizikë; autorizime më të qarta në metrologji",
+    "title_en": "Mining permits for individuals too; clearer authorisations in metrology"
+   },
+   {
+    "id": "beneficial-owners-and-accounts-registers-aml-draft",
+    "title_sq": "Regjistër i ri i pronarëve përfitues dhe regjistër më i gjerë i llogarive, sipas paketës AML të BE-së",
+    "title_en": "New beneficial-ownership register and a wider accounts register, per the EU AML package"
+   },
+   {
+    "id": "state-aid-control-competition-authority-draft",
+    "title_sq": "Kontrolli i ndihmës shtetërore kalon te Autoriteti i Konkurrencës",
+    "title_en": "State-aid control moves to the Competition Authority"
+   },
+   {
+    "id": "deposit-insurance-law-2026-draft",
+    "title_sq": "Sigurim më i lartë i depozitave: deri në 6 milionë lekë nga korriku 2027",
+    "title_en": "Higher deposit insurance: up to ALL 6 million from July 2027"
+   },
+   {
+    "id": "dora-financial-digital-resilience-draft",
+    "title_sq": "Bankat dhe siguruesit duhet t'u bëjnë ballë incidenteve kibernetike (DORA)",
+    "title_en": "Banks and insurers must withstand cyber incidents (DORA)"
+   },
+   {
+    "id": "dd2-700mhz-release-5g-draft",
+    "title_sq": "Brezi 700 MHz lirohet nga televizioni për rrjetet 5G",
+    "title_en": "The 700 MHz band is freed from TV for 5G networks"
+   },
+   {
+    "id": "customs-national-single-window-draft",
+    "title_sq": "Dritarja e Vetme Kombëtare për Doganat: dokumentet e importit dhe eksportit një herë, online",
+    "title_en": "National Customs Single Window: import and export papers once, online"
+   },
+   {
+    "id": "national-road-vignette-draft",
+    "title_sq": "Vinjetë për rrugët kombëtare, edhe për makinat e huaja",
+    "title_en": "A vignette for national roads, foreign cars included"
+   }
+  ],
+  "removed": [],
+  "changed": [
+   {
+    "id": "professional-qualifications-draft",
+    "fields": [
+     "status_note",
+     "law",
+     "sources"
+    ]
+   }
+  ],
+  "chapters_closed": [
+   7,
+   13
+  ],
+  "timeline_added": [
+   {
+    "date": "2026-12-15",
+    "title_sq": "Mbyllen kapitujt 7 dhe 13",
+    "title_en": "Chapters 7 and 13 closed",
+    "kind": "chapter-closed"
+   }
+  ],
+  "total": 213
+ }
+]

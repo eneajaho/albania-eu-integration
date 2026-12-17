@@ -1,0 +1,26 @@
+name: Gabim në të dhëna / Data correction
+description: Një ndryshim është i gabuar, ka ndryshuar statusi, ose mungon një ligj. / An entry is wrong, its status changed, or a law is missing.
+labels: [data]
+body:
+  - type: input
+    id: change
+    attributes:
+      label: Ndryshimi / Change
+      description: Lidhja te faqja e ndryshimit në sit, ose "mungon" për një ligj të ri. / Link to the change on the site, or "missing" for a new law.
+      placeholder: https://albania-eu-integration.netlify.app/change/...
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Çfarë duhet ndryshuar? / What should change?
+      description: P.sh. numri i ligjit, data e hyrjes në fuqi, statusi, kush përfiton. / E.g. law number, in-force date, status, who benefits.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Burimi / Source
+      description: Fletorja Zyrtare (qbz.gov.al), Kuvendi (parlament.al), Komisioni Evropian ose një burim tjetër zyrtar. / An official source, please.
+    validations:
+      required: true

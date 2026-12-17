@@ -17,6 +17,12 @@
   },
   "private": true,
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eneajaho/albania-eu-integration.git",
+    "directory": "web"
+  },
+  "homepage": "https://albania-eu-integration.netlify.app",
   "packageManager": "pnpm@10.33.0",
   "dependencies": {
     "@angular/cdk": "22.3.0",

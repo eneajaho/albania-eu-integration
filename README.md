@@ -1,5 +1,7 @@
 # Albania EU Integration
 
+[![CI](https://github.com/eneajaho/albania-eu-integration/actions/workflows/ci.yml/badge.svg)](https://github.com/eneajaho/albania-eu-integration/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **What Albania's EU-accession laws make possible for you, now and soon.**
 
 Live: https://albania-eu-integration.netlify.app

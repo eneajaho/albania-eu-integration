@@ -539,6 +539,32 @@
     "confidence": "high"
   },
   {
+    "date": "2026-12-18",
+    "title_sq": "Mbyllet kapitulli 21",
+    "title_en": "Chapter 21 closed",
+    "detail_sq": "IGC i dymbëdhjetë (Bruksel) mbyll përkohësisht kapitullin 21 (rrjetet trans-evropiane: transport, energji, telekomunikacion): 7 nga 33.",
+    "detail_en": "Twelfth IGC (Brussels) provisionally closes chapter 21 (trans-European networks: transport, energy, telecommunications): 7 of 33 closed.",
+    "kind": "chapter-closed",
+    "sources": [
+      {
+        "title": "Council of the EU – Enlargement: EU and Albania provisionally close negotiations on trans-European networks (18.12.2026)",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-and-albania-provisionally-close-negotiations-on-trans-european-networks/",
+        "kind": "official"
+      },
+      {
+        "title": "ATA – Hoxha: Closing Chapter 21 will strengthen Albania's links with European networks (18.12.2026)",
+        "url": "https://en.ata.gov.al/2026/12/18/hoxha-closing-chapter-21-will-strengthen-albanias-links-with-european-networks/",
+        "kind": "official"
+      },
+      {
+        "title": "ATA – Albania secures provisional closure of EU accession chapter on trans-European networks (17.12.2026)",
+        "url": "https://en.ata.gov.al/2026/12/17/albania-secures-provisional-closure-of-eu-accession-chapter-on-trans-european-networks/",
+        "kind": "official"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
     "date": "2027-12",
     "title_sq": "Objektivi: mbyllja e negociatave deri në fund të 2027",
     "title_en": "Target: close negotiations by end-2027",

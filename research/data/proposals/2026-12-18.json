@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-18",
+  "window": {
+    "since": "2026-12-17",
+    "to": "2026-12-18"
+  },
+  "eu_side": "12th EU-Albania intergovernmental conference, Brussels, 18 December 2026: chapter 21 (trans-European networks) provisionally closed; 7 of 33 now closed. Member states gave formal approval on 17 December. The Council page blocks automated readers (browser check), so the details are confirmed through ATA, the Albanian state news agency.",
+  "patches": [],
+  "additions": [],
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "title_sq": "Mbyllet kapitulli 21",
+      "title_en": "Chapter 21 closed",
+      "detail_sq": "IGC i dymbëdhjetë (Bruksel) mbyll përkohësisht kapitullin 21 (rrjetet trans-evropiane: transport, energji, telekomunikacion): 7 nga 33.",
+      "detail_en": "Twelfth IGC (Brussels) provisionally closes chapter 21 (trans-European networks: transport, energy, telecommunications): 7 of 33 closed.",
+      "kind": "chapter-closed",
+      "sources": [
+        {
+          "title": "Council of the EU – Enlargement: EU and Albania provisionally close negotiations on trans-European networks (18.12.2026)",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-and-albania-provisionally-close-negotiations-on-trans-european-networks/",
+          "kind": "official"
+        },
+        {
+          "title": "ATA – Hoxha: Closing Chapter 21 will strengthen Albania's links with European networks (18.12.2026)",
+          "url": "https://en.ata.gov.al/2026/12/18/hoxha-closing-chapter-21-will-strengthen-albanias-links-with-european-networks/",
+          "kind": "official"
+        },
+        {
+          "title": "ATA – Albania secures provisional closure of EU accession chapter on trans-European networks (17.12.2026)",
+          "url": "https://en.ata.gov.al/2026/12/17/albania-secures-provisional-closure-of-eu-accession-chapter-on-trans-european-networks/",
+          "kind": "official"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "progress": {
+    "as_of": "2026-12-18",
+    "chapters_closed": [
+      7,
+      13,
+      20,
+      21,
+      25,
+      26,
+      30
+    ]
+  },
+  "rejected": [],
+  "applied": "2026-12-18",
+  "applied_ids": "all"
+}

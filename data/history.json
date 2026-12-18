@@ -1799,5 +1799,26 @@
    }
   ],
   "total": 213
+ },
+ {
+  "id": "2026-12-18-1",
+  "date": "2026-12-18",
+  "kind": "weekly",
+  "source": "research/data/proposals/2026-12-18.json",
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "chapters_closed": [
+   21
+  ],
+  "timeline_added": [
+   {
+    "date": "2026-12-18",
+    "title_sq": "Mbyllet kapitulli 21",
+    "title_en": "Chapter 21 closed",
+    "kind": "chapter-closed"
+   }
+  ],
+  "total": 213
  }
 ]
